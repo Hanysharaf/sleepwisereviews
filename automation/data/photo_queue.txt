@@ -260,3 +260,58 @@ IG-090
 SAVE TO: images/instagram/ig-090/s1.png
 PROMPT: Premium lifestyle advertising photography for a luxury sleep wellness brand. Beautiful radiant woman in her late 20s sitting up in bed with perfect posture, glowing skin, cup of tea, morning light, the picture of sleep wellness achieved. Hero advertising photograph, aspirational final image. No text, no logos. Square 1:1 crop.
 
+IG-092
+SAVE TO: images/instagram/ig-092/s1.png
+PROMPT: Calm minimalist bedroom at night, a single warm bedside lamp glowing, a notebook and a cup of herbal tea on the nightstand, neatly made bed with white linen, soft moody light, editorial lifestyle photograph
+
+IG-093
+SAVE TO: images/instagram/ig-093/s1.png
+PROMPT: Open notebook with a handwritten list and a pen resting on a wooden nightstand beside a softly lit lamp, tidy bed with linen bedding in the background, warm evening light, shallow depth of field
+
+IG-094
+SAVE TO: images/instagram/ig-094/s1.png
+PROMPT: Quiet living room corner at night, a cozy armchair with a knitted throw and an open book under a dim lamp, warm low light, peaceful atmosphere, lifestyle editorial photograph
+
+IG-095
+SAVE TO: images/instagram/ig-095/s1.png
+PROMPT: Serene bathroom with a white tub filled with warm water and gentle steam, a folded towel and a small candle, soft evening light, spa-like calm
+
+IG-096
+SAVE TO: images/instagram/ig-096/s1.png
+PROMPT: Bedside table with an analog alarm clock, a window with soft sunrise light spilling across a white linen bed, autumn leaves outside the window, peaceful morning
+
+IG-097
+SAVE TO: images/instagram/ig-097/s1.png
+PROMPT: Calm bedroom nightstand with a glass of water and a small green plant, bed with white linen, moonlight through sheer curtains, minimalist still life
+
+IG-098
+SAVE TO: images/instagram/ig-098/s1.png
+PROMPT: Bedroom at dusk lit only by a warm dim table lamp with a lampshade, cream linen bedding, soft golden glow, cozy and restful, lifestyle photograph
+
+IG-099
+SAVE TO: images/instagram/ig-099/s1.png
+PROMPT: Cup of coffee on a wooden desk in warm afternoon light beside a window, steam rising, a notebook nearby, calm lifestyle photograph
+
+IG-100
+SAVE TO: images/instagram/ig-100/s1.png
+PROMPT: Glass of water on a bedside table in a dark calm bedroom with a soft night light glowing, white linen bedding, quiet atmosphere
+
+IG-101
+SAVE TO: images/instagram/ig-101/s1.png
+PROMPT: Quiet bedroom in soft morning light, rumpled white linen bedding, a sheer curtain, a cup of tea on the nightstand, gentle calm mood
+
+IG-102
+SAVE TO: images/instagram/ig-102/s1.png
+PROMPT: Cozy bedroom with a white linen bed, a green plant and a glass of water on the nightstand, soft morning sunlight, healthy calm lifestyle photograph
+
+IG-103
+SAVE TO: images/instagram/ig-103/s1.png
+PROMPT: Healthy breakfast on a table in morning light, a bowl of oatmeal with berries and a glass of water, bright airy kitchen, wholesome lifestyle photograph
+
+IG-104
+SAVE TO: images/instagram/ig-104/s1.png
+PROMPT: Neatly made bed with a medium-firm mattress and white linen sheets in a bright minimalist bedroom, side view showing mattress thickness, soft natural light
+
+IG-105
+SAVE TO: images/instagram/ig-105/s1.png
+PROMPT: Two plump white pillows stacked on a neatly made bed with linen bedding, soft morning light, minimalist bedroom, product lifestyle photograph

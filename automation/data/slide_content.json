@@ -781,5 +781,130 @@
       "🔬 The basics still win | Morning light, fixed wake times, cool dark room — these free interventions consistently outperform $500+ gadgets in controlled comparisons. The fundamentals haven't changed"
     ],
     "cta": "Full review -> sleepwisereviews.com"
+  },  "IG-092": {
+    "hook": "Chronic insomnia? The recommended first treatment isn't a pill",
+    "points": [
+      "🧠 CBT-I is the first-line treatment | Guidelines recommend cognitive behavioral therapy for insomnia before sleep medication for chronic insomnia",
+      "🔄 It targets what keeps you awake | It works on the habits and thoughts that sustain insomnia, not just the symptoms",
+      "👩‍⚕️ Ask your doctor about it | Many providers offer CBT-I, including digital programs, so ask about your options"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-093": {
+    "hook": "Mind racing at bedtime? Write tomorrow's to-do list",
+    "points": [
+      "✍️ Write it down, 5 minutes before bed | In a Baylor University sleep-lab study, people who wrote a to-do list fell asleep faster",
+      "📝 Tasks beat a diary | Listing what you still need to do worked better than writing what you already finished",
+      "🧠 It gets tasks out of your head | Putting unfinished tasks on paper may leave less to think about once the lights are off"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-094": {
+    "hook": "Awake in bed for 20 minutes? Get up",
+    "points": [
+      "🛏️ Lying awake trains the wrong link | Your brain starts to connect your bed with being awake",
+      "💡 Move somewhere dim and calm | Read something quiet or stretch. Keep the lights low and skip the phone",
+      "😴 Go back only when sleepy | Repeat if needed. This is a standard CBT-I technique called stimulus control"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-095": {
+    "hook": "A warm bath before bed can help you fall asleep faster",
+    "points": [
+      "🛁 Time it 1 to 2 hours before bed | A meta-analysis of 13 studies found the best results with that timing",
+      "🌡️ Warm, not scalding | The studies used water around 104 to 108°F (40 to 42.5°C)",
+      "❄️ The cool-down helps the signal | Your body temperature drops after you get out, which fits with falling asleep sooner"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-096": {
+    "hook": "Clocks go back this weekend. Here's how to ease in",
+    "points": [
+      "⏰ US daylight saving time ends Sunday, Nov 1 | Clocks fall back one hour at 2 a.m.",
+      "🕒 Shift gradually | Move bedtime and wake time by about 15 minutes over a few days instead of all at once",
+      "☀️ Anchor with morning light | Get outside soon after waking to help your body clock adjust"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-097": {
+    "hook": "Mouth taping for sleep: what the research actually says",
+    "points": [
+      "📉 Evidence for benefit is limited | A 2025 review of 10 studies found little proof it helps",
+      "⚠️ It can be unsafe for some people | Nasal blockage or sleep apnea make covering your mouth risky",
+      "🩺 Snoring or mouth breathing? See a doctor | Find the cause instead of taping over it"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-098": {
+    "hook": "Dim the lights an hour before bed. Here's why",
+    "points": [
+      "💡 Ordinary room light affects melatonin | In a lab study of healthy adults, evening room light delayed melatonin onset in almost everyone",
+      "🕯️ Go dim in the evening | Switch to lamps or warm, low lighting in the hours before bed",
+      "📱 Lower screen brightness too | Screens add light on top of what the room already gives you"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-099": {
+    "hook": "Coffee at 3 p.m. can still cost you sleep at night",
+    "points": [
+      "☕ Caffeine 6 hours before bed still hurt sleep | In a small study of 12 healthy adults, a 400 mg dose 6 hours before bed disturbed sleep versus placebo",
+      "😴 You may not notice | Participants were often unaware their sleep had been disturbed",
+      "⏰ Set a caffeine cutoff | The authors suggest avoiding substantial caffeine for at least 6 hours before bed"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-100": {
+    "hook": "Waking at night to pee? Here's what to check first",
+    "points": [
+      "🥤 Move fluids earlier in the day | Drink more in the morning and afternoon, less in the last hours before bed",
+      "☕ Cut evening caffeine and alcohol | Both can increase urine output",
+      "🩺 Two or more trips a night, regularly? | Mention it to a doctor. It can have medical causes"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-101": {
+    "hook": "One sleepless night can raise next-day anxiety",
+    "points": [
+      "🧠 Up to 30% higher anxiety | In a 2019 study, healthy adults were more anxious after a night without sleep",
+      "😟 Deep sleep calms the brain | People with more slow-wave sleep showed lower anxiety the next day",
+      "🛌 Protect sleep before big days | A stressful week is when sleep matters most"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-102": {
+    "hook": "Sleep now counts on the American Heart Association's health checklist",
+    "points": [
+      "❤️ Added to Life's Essential 8 in 2022 | Sleep joined diet, activity, nicotine, weight, cholesterol, blood sugar and blood pressure",
+      "⏰ The target for adults is 7 to 9 hours | Children and teens need more",
+      "🔍 Sleep is a health habit, not a luxury | Give it the same priority as the others"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-103": {
+    "hook": "One short night can change how your body handles sugar",
+    "points": [
+      "🍬 Insulin sensitivity dropped | In 9 healthy volunteers, one night of about 4 hours of sleep lowered it compared with a normal night",
+      "📉 It was a small, short study | It shows the direction, not a diagnosis",
+      "🛌 Consistent sleep supports steady energy | Make the basics a habit"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-104": {
+    "hook": "Is a firmer mattress better for back pain? A trial says no",
+    "points": [
+      "🛏️ Medium-firm beat firm | In a randomized trial of 313 adults with chronic low back pain, medium-firm did better on pain and disability",
+      "🔍 Comfort still matters | Pick what lets your spine stay neutral and your muscles relax",
+      "🩺 Ongoing back pain? See a clinician | A mattress will not fix every cause"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
+  },
+  "IG-105": {
+    "hook": "How to tell it's time to replace your pillow",
+    "points": [
+      "🧪 The fold test | Fold it in half. If it does not spring back, it has lost its support",
+      "📅 Lifespan depends on the fill | Down and feather: about 1 to 3 years. Memory foam: about 2 to 3 years",
+      "😣 Waking with neck pain? | A worn-out pillow is worth checking"
+    ],
+    "cta": "Full review -> sleepwisereviews.com"
   }
 }
