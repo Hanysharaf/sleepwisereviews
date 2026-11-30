@@ -190,3 +190,4 @@ Template reference: `sleep-stages-explained.html` (has breadcrumb, likes, TOC, s
 | 183 | wrong-insomnia-cbt-stimulus-control.html | Wrong: How You Handle Insomnia at Night. Right: CBT-I Stimulus Control Explained | Wrong vs Right | Nov 2026 |
 | 184 | black-friday-sleep-deals-2026.html | Black Friday Sleep Deals 2026: The Best Mattresses, Pillows, and Sleep Gear on Sale | Seasonal | Nov 2026 |
 | 185 | sleep-myth-stay-in-bed.html | Sleep Myth: You Should Stay in Bed If You Cannot Sleep | Sleep Myths | Nov 2026 |
+| 186 | wrong-new-year-sleep-resolutions.html | Wrong: New Year Sleep Resolutions Done Wrong. Right: The One Change That Actually Moves the Needle | Wrong vs Right | Nov 2026 |
