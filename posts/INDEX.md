@@ -191,3 +191,5 @@ Template reference: `sleep-stages-explained.html` (has breadcrumb, likes, TOC, s
 | 184 | black-friday-sleep-deals-2026.html | Black Friday Sleep Deals 2026: The Best Mattresses, Pillows, and Sleep Gear on Sale | Seasonal | Nov 2026 |
 | 185 | sleep-myth-stay-in-bed.html | Sleep Myth: You Should Stay in Bed If You Cannot Sleep | Sleep Myths | Nov 2026 |
 | 186 | wrong-new-year-sleep-resolutions.html | Wrong: New Year Sleep Resolutions Done Wrong. Right: The One Change That Actually Moves the Needle | Wrong vs Right | Nov 2026 |
+| 187 | holiday-gift-guide-sleep-2026.html | The Ultimate Holiday Gift Guide for Better Sleep 2026 | Seasonal | Dec 2026 |
+| 188 | gifts-that-improve-sleep.html | Gifts That Actually Improve Sleep: What to Buy (and What to Skip) | Seasonal | Dec 2026 |
