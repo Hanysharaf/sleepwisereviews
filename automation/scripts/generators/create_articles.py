@@ -953,8 +953,8 @@ def generate_article_html(article):
     <div class="author-box">
       <div class="author-avatar">😴</div>
       <div class="author-info">
-        <div class="author-name">By <a href="../pages/about.html">Harry Soul</a> - SleepWiseReviews</div>
-        <div class="author-role">Independent Sleep Researcher - {datetime.strptime(article["date"], "%Y-%m-%d").strftime("%B %Y")}</div>
+        <div class="author-name">By <a href="../pages/about.html">SleepWise Reviews</a></div>
+        <div class="author-role">Independent publication - {datetime.strptime(article["date"], "%Y-%m-%d").strftime("%B %Y")} &middot; <a href="../pages/how-we-test.html">How we test</a></div>
       </div>
     </div>
 

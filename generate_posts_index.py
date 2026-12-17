@@ -170,10 +170,9 @@ article_schema = {
     "datePublished": "2025-01-01T00:00:00+00:00",
     "dateModified": date_modified,
     "author": {
-        "@type": "Person",
-        "name": "Harry Soul",
+        "@type": "Organization",
+        "name": "SleepWise Reviews",
         "url": "https://sleepwisereviews.com/pages/about.html",
-        "jobTitle": "Independent Sleep Researcher",
     },
     "publisher": {
         "@type": "Organization",
@@ -202,10 +201,9 @@ AUTHOR_BOX = (
     '        <div class="author-avatar" style="font-size:2rem;">\U0001f634</div>\n'
     '        <div class="author-info">\n'
     '          <div class="author-name" style="color:#F0E6C8;font-weight:500;font-size:0.95rem;">'
-    'By <a href="../pages/about.html" style="color:#C9A84C;text-decoration:none;">Harry Soul</a>'
-    ' - SleepWiseReviews</div>\n'
+    'By <a href="../pages/about.html" style="color:#C9A84C;text-decoration:none;">SleepWise Reviews</a></div>\n'
     '          <div class="author-role" style="color:#7A85A0;font-size:0.82rem;">'
-    'Independent Sleep Researcher</div>\n'
+    'Independent publication &middot; <a href="../pages/how-we-test.html" style="color:#7A85A0;text-decoration:underline;">How we test</a></div>\n'
     '        </div>\n'
     '      </div>'
 )
