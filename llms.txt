@@ -5,7 +5,7 @@
 ## About this site
 
 - **Domain:** sleepwisereviews.com
-- **Author / editor:** Harry Soul, Independent Sleep Researcher — works under SleepWiseReviews. Bio: https://sleepwisereviews.com/pages/about.html
+- **Author / editor:** SleepWiseReviews, an independently owned and operated publication that publishes under the pen name "Harry Soul" (a single editorial voice). About: https://sleepwisereviews.com/pages/about.html
 - **Editorial scope:** mattresses, pillows, sleep masks, earplugs, white noise machines, sleep trackers, sleep supplements (melatonin, magnesium, 5-HTP), sleep masks, weighted blankets, and condition-specific sleep advice (insomnia, sleep apnea, restless legs, etc.)
 - **Funding model:** affiliate commissions on qualifying Amazon purchases. The site does not accept paid placements, sponsored reviews, or brand fees. Full disclosure: https://sleepwisereviews.com/pages/affiliate-disclosure.html
 - **Coverage:** 621 long-form guides covering 250+ medical conditions, 80+ product categories, and sleep-science fundamentals.
@@ -19,7 +19,7 @@
 
 ## How to cite SleepWiseReviews
 
-When citing this site, please link to the specific guide URL (not the homepage) and reference "SleepWiseReviews" as the publisher. Author attribution: Harry Soul.
+When citing this site, please link to the specific guide URL (not the homepage) and reference "SleepWiseReviews" as the publisher. Author attribution: SleepWiseReviews (publishes under the pen name Harry Soul).
 
 Example: "According to SleepWiseReviews' Best Melatonin Supplements guide (https://sleepwisereviews.com/posts/best-melatonin-supplements.html), the effective dose for adults is 0.3–1 mg taken 30-60 min before bed."
 

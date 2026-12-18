@@ -10,19 +10,19 @@ import glob
 POSTS_DIR = r"O:\MyFiles\Projects\SleepReviewes\posts"
 
 BYLINE_BLOCK = '''<div class="byline" style="margin-top:18px;padding:14px 18px;background:rgba(255,255,255,0.04);border-left:3px solid #c9a84c;border-radius:4px;display:flex;align-items:center;gap:14px;font-size:0.88rem;line-height:1.5;max-width:680px;">
-<img src="/images/authors/harry-soul.svg" alt="Harry Soul" width="44" height="44" style="border-radius:50%;flex-shrink:0;" />
+<img src="/images/authors/harry-soul.svg" alt="SleepWise Reviews" width="44" height="44" style="border-radius:50%;flex-shrink:0;" />
 <div>
-<div>By <a href="/pages/about.html" rel="author" style="color:#c9a84c;text-decoration:none;font-weight:600;">Harry Soul</a> &middot; Independent Sleep Reviewer</div>
-<div style="opacity:0.75;font-size:0.82rem;margin-top:2px;">Reviewed for clinical accuracy by SleepWise Editorial Team &middot; Updated May 26, 2026</div>
+<div>By <a href="/pages/about.html" rel="author" style="color:#c9a84c;text-decoration:none;font-weight:600;">SleepWise Reviews</a> &middot; Independent publication</div>
+<div style="opacity:0.75;font-size:0.82rem;margin-top:2px;">Updated May 26, 2026</div>
 <div style="opacity:0.65;font-size:0.78rem;margin-top:4px;font-style:italic;">Educational content only. Not medical advice. Consult your physician before changing sleep equipment that affects your condition.</div>
 </div>
 </div>
 '''
 
 # Author JSON-LD upgrades
-AUTHOR_PERSON = '"author":{"@type":"Person","name":"Harry Soul","url":"https://sleepwisereviews.com/pages/about.html","jobTitle":"Independent Sleep Product Reviewer"},"reviewedBy":{"@type":"Organization","name":"SleepWise Editorial Team"},"publisher"'
-AUTHOR_PERSON_SPACED_6 = '"author": {"@type": "Person", "name": "Harry Soul", "url": "https://sleepwisereviews.com/pages/about.html", "jobTitle": "Independent Sleep Product Reviewer"},\n      "reviewedBy": {"@type": "Organization", "name": "SleepWise Editorial Team"},\n      "publisher"'
-AUTHOR_PERSON_SPACED_2 = '"author": {"@type": "Person", "name": "Harry Soul", "url": "https://sleepwisereviews.com/pages/about.html", "jobTitle": "Independent Sleep Product Reviewer"},\n  "reviewedBy": {"@type": "Organization", "name": "SleepWise Editorial Team"},\n  "publisher"'
+AUTHOR_PERSON = '"author":{"@type":"Organization","name":"SleepWise Reviews","url":"https://sleepwisereviews.com/pages/about.html"},"publisher"'
+AUTHOR_PERSON_SPACED_6 = '"author": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com/pages/about.html"},\n      "publisher"'
+AUTHOR_PERSON_SPACED_2 = '"author": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com/pages/about.html"},\n  "publisher"'
 
 # Patterns to replace
 OLD_AUTHOR_COMPACT = '"author":{"@type":"Organization","name":"SleepWise Reviews"},"publisher"'

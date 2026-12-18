@@ -1,8 +1,8 @@
 import glob
 
-OLD = '<div class="author-role" style="color:#7A85A0;font-size:0.82rem;">Independent Sleep Researcher</div>'
+OLD = '<div class="author-role" style="color:#7A85A0;font-size:0.82rem;">Independent publication</div>'
 NEW = ('<div class="author-role" style="color:#7A85A0;font-size:0.82rem;">'
-       'Independent Sleep Researcher &middot; '
+       'Independent publication &middot; '
        '<a href="../pages/how-we-test.html" style="color:#7A85A0;text-decoration:underline;">How we test</a>'
        '</div>')
 
