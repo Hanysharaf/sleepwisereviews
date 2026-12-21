@@ -193,3 +193,4 @@ Template reference: `sleep-stages-explained.html` (has breadcrumb, likes, TOC, s
 | 186 | wrong-new-year-sleep-resolutions.html | Wrong: New Year Sleep Resolutions Done Wrong. Right: The One Change That Actually Moves the Needle | Wrong vs Right | Nov 2026 |
 | 187 | holiday-gift-guide-sleep-2026.html | The Ultimate Holiday Gift Guide for Better Sleep 2026 | Seasonal | Dec 2026 |
 | 188 | gifts-that-improve-sleep.html | Gifts That Actually Improve Sleep: What to Buy (and What to Skip) | Seasonal | Dec 2026 |
+| 189 | sleeping-through-holidays.html | Sleeping Through the Holidays: How to Protect Your Sleep When Your Schedule Breaks Down | Practical | Dec 2026 |
