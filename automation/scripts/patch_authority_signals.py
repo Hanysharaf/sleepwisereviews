@@ -24,8 +24,8 @@ BYLINE_HTML = '''
     <div class="author-box" style="display:flex;align-items:center;gap:1rem;margin:1rem 0 1.5rem;padding:1rem;background:rgba(26,34,56,0.5);border:1px solid rgba(201,168,76,0.2);border-radius:8px;font-family:sans-serif;">
       <div class="author-avatar" style="font-size:2rem;">\U0001F634</div>
       <div class="author-info">
-        <div class="author-name" style="color:#F0E6C8;font-weight:500;font-size:0.95rem;">By <a href="../pages/about.html" style="color:#C9A84C;text-decoration:none;">Harry Soul</a> - SleepWiseReviews</div>
-        <div class="author-role" style="color:#7A85A0;font-size:0.82rem;">Independent Sleep Researcher</div>
+        <div class="author-name" style="color:#F0E6C8;font-weight:500;font-size:0.95rem;">By <a href="../pages/about.html" style="color:#C9A84C;text-decoration:none;">SleepWise Reviews</a></div>
+        <div class="author-role" style="color:#7A85A0;font-size:0.82rem;">Independent publication &middot; <a href="../pages/how-we-test.html" style="color:#7A85A0;text-decoration:underline;">How we test</a></div>
       </div>
     </div>
 '''.rstrip("\n")
@@ -50,10 +50,9 @@ def build_article_schema(title: str, description: str, canonical: str, modified_
         "datePublished": "2025-01-01T00:00:00+00:00",
         "dateModified": modified_iso,
         "author": {
-            "@type": "Person",
-            "name": "Harry Soul",
+            "@type": "Organization",
+            "name": "SleepWise Reviews",
             "url": "https://sleepwisereviews.com/pages/about.html",
-            "jobTitle": "Independent Sleep Researcher",
         },
         "publisher": {
             "@type": "Organization",
