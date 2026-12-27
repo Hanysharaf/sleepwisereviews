@@ -319,7 +319,7 @@ html = f'''<!DOCTYPE html>
 
     <!-- Product 5 -->
     <div class="product-card">
-      <span class="badge">#5 Best Natural/Organic</span>
+      <span class="badge">#5 Avocado Green</span>
       <h3>Avocado Green Mattress</h3>
       <div class="specs">
         <span class="spec-chip">GOLS organic latex</span>
@@ -357,7 +357,7 @@ html = f'''<!DOCTYPE html>
 
     <!-- Product 6 -->
     <div class="product-card">
-      <span class="badge">#6 Best Adjustable Firmness</span>
+      <span class="badge">#6 Smart Bed</span>
       <h3>Sleep Number i8 Smart Bed</h3>
       <div class="specs">
         <span class="spec-chip">Dual-zone air chamber</span>
@@ -395,7 +395,7 @@ html = f'''<!DOCTYPE html>
 
     <!-- Product 7 -->
     <div class="product-card">
-      <span class="badge">#7 Best Deep Conforming</span>
+      <span class="badge">#7 TEMPUR Foam</span>
       <h3>Tempur-Pedic TEMPUR-Adapt</h3>
       <div class="specs">
         <span class="spec-chip">TEMPUR material (denser than standard memory foam)</span>
@@ -431,7 +431,7 @@ html = f'''<!DOCTYPE html>
 
     <div class="verdict-box">
       <h2>Bottom Line</h2>
-      <p><strong>Best overall:</strong> Saatva Classic Luxury Firm for lumbar support, white glove delivery, and lifetime warranty. <strong>Best for arthritis:</strong> Helix Midnight Luxe for zoned joint relief. <strong>Best pressure relief:</strong> Purple RestorePlus for clinical-grade zero-pressure performance. <strong>Best organic:</strong> Avocado Green for certified-clean materials and 25-year longevity. <strong>Best adjustable:</strong> Sleep Number i8 for seniors whose needs shift with condition or treatment changes.</p>
+      <p><strong>Best overall:</strong> Saatva Classic Luxury Firm for lumbar support, white glove delivery, and lifetime warranty. <strong>Best for arthritis:</strong> Helix Midnight Luxe for zoned joint relief. <strong>Best pressure relief:</strong> Purple RestorePlus for clinical-grade zero-pressure performance.</p>
     </div>
 
     <h2>Frequently Asked Questions</h2>
