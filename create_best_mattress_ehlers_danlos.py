@@ -6,15 +6,15 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Ehlers-Danlos Syndrome 2025 &mdash; 7 Picks for hEDS Joint Instability &amp; Hypermobility | SleepWise Reviews</title>
+<title>Best Mattress for Ehlers-Danlos Syndrome &mdash; 7 Picks for hEDS Joint Instability &amp; Hypermobility | SleepWise Reviews</title>
 <meta name="description" content="7 mattresses for Ehlers-Danlos syndrome (EDS/hEDS) -- medium-firm support for hypermobile joints, proprioception deficit guide, and joint positioning system for side sleepers.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-ehlers-danlos.html">
-<meta property="og:title" content="Best Mattress for Ehlers-Danlos Syndrome 2025 &mdash; 7 EDS/hEDS Picks">
+<meta property="og:title" content="Best Mattress for Ehlers-Danlos Syndrome &mdash; 7 EDS/hEDS Picks">
 <meta property="og:description" content="7 mattresses for EDS -- medium-firm for joint stability, proprioception deficit guide, joint positioning system. Why soft mattresses worsen EDS.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-ehlers-danlos.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Ehlers-Danlos Syndrome 2025 -- 7 EDS Picks">
+<meta name="twitter:title" content="Best Mattress for Ehlers-Danlos Syndrome -- 7 EDS Picks">
 <meta name="twitter:description" content="7 mattresses for EDS/hEDS -- joint stability, proprioception guide, joint positioning system.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Ehlers-Danlos Syndrome 2025 -- 7 Picks for hEDS Joint Instability and Hypermobility",
+      "headline": "Best Mattress for Ehlers-Danlos Syndrome -- 7 Picks for hEDS Joint Instability and Hypermobility",
       "description": "7 mattresses for EDS/hEDS with proprioception deficit guide, joint positioning system, and EDS type vs priority table.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-ehlers-danlos.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Ehlers-Danlos Syndrome 2025",
+      "name": "Best Mattresses for Ehlers-Danlos Syndrome",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Casper Wave Hybrid", "url": "https://www.amazon.com/s?k=Casper+Wave+Hybrid+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Purple Restore Hybrid", "url": "https://www.amazon.com/s?k=Purple+Restore+Hybrid+mattress&tag=sleepwiserevi-20"},
@@ -151,7 +151,7 @@ footer a{color:var(--gold);text-decoration:none}
 
 <div class="hero">
   <span class="cat-badge">Health Conditions</span>
-  <h1>Best Mattress for Ehlers-Danlos Syndrome 2025 &mdash; 7 Picks for hEDS Joint Instability &amp; Hypermobility</h1>
+  <h1>Best Mattress for Ehlers-Danlos Syndrome &mdash; 7 Picks for hEDS Joint Instability &amp; Hypermobility</h1>
   <p class="subtitle">Medium-firm support for hypermobile joints, proprioception deficit explained, and a joint positioning system for side sleepers. Why the instinct to buy soft is the biggest EDS mattress mistake.</p>
 
   <div class="toc">

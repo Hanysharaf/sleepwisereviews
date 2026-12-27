@@ -3,19 +3,19 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Adjustable Mattress 2025 — 7 Top Picks for Customizable Sleep</title>
+  <title>Best Adjustable Mattress — 7 Top Picks for Customizable Sleep</title>
   <meta name="description" content="Adjustable mattresses let you dial in firmness, elevation, and support on demand. 7 top picks ranked by customization range, smart features, and long-term value. Sleep Number, Saatva Solaire, Tempur-Ergo tested.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-adjustable-mattress.html">
   <!-- Open Graph -->
-  <meta property="og:title" content="Best Adjustable Mattress 2025 — 7 Top Picks for Customizable Sleep">
+  <meta property="og:title" content="Best Adjustable Mattress — 7 Top Picks for Customizable Sleep">
   <meta property="og:description" content="Adjustable mattresses let you dial in firmness, elevation, and support on demand. 7 top picks ranked by customization range, smart features, and long-term value.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-adjustable-mattress.html">
   <meta property="og:site_name" content="SleepWise Reviews">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Adjustable Mattress 2025 — 7 Top Picks for Customizable Sleep">
+  <meta name="twitter:title" content="Best Adjustable Mattress — 7 Top Picks for Customizable Sleep">
   <meta name="twitter:description" content="Adjustable mattresses let you dial in firmness, elevation, and support on demand. 7 top picks ranked by customization range, smart features, and long-term value.">
   <script type="application/ld+json">
   {
@@ -23,7 +23,7 @@ html = '''<!DOCTYPE html>
     "@graph": [
       {
         "@type": "Article",
-        "headline": "Best Adjustable Mattress 2025 — 7 Top Picks for Customizable Sleep",
+        "headline": "Best Adjustable Mattress — 7 Top Picks for Customizable Sleep",
         "description": "Adjustable mattresses let you dial in firmness, elevation, and support on demand. 7 top picks ranked by customization range, smart features, and long-term value.",
         "author": {"@type": "Organization", "name": "SleepWise Reviews"},
         "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -36,12 +36,12 @@ html = '''<!DOCTYPE html>
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com/"},
           {"@type": "ListItem", "position": 2, "name": "All Articles", "item": "https://sleepwisereviews.com/posts/"},
-          {"@type": "ListItem", "position": 3, "name": "Best Adjustable Mattress 2025", "item": "https://sleepwisereviews.com/posts/best-adjustable-mattress.html"}
+          {"@type": "ListItem", "position": 3, "name": "Best Adjustable Mattress", "item": "https://sleepwisereviews.com/posts/best-adjustable-mattress.html"}
         ]
       },
       {
         "@type": "ItemList",
-        "name": "Best Adjustable Mattresses 2025",
+        "name": "Best Adjustable Mattresses",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Sleep Number 360 i8 Smart Bed"},
           {"@type": "ListItem", "position": 2, "name": "Saatva Solaire Adjustable"},
@@ -177,7 +177,7 @@ html = '''<!DOCTYPE html>
 
 <div class="hero">
   <div class="badge">Mattresses &amp; Bedding</div>
-  <h1>Best Adjustable Mattress 2025 — 7 Top Picks for Customizable Sleep</h1>
+  <h1>Best Adjustable Mattress — 7 Top Picks for Customizable Sleep</h1>
   <p>Fixed firmness never works for everyone. Adjustable mattresses let you dial in exact support — per side, per night, per need. We ranked 7 models by customization range, smart features, and durability.</p>
   <div class="hero-meta">
     <span>&#9733; 7 Products Reviewed</span>

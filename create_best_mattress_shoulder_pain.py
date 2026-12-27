@@ -3,16 +3,16 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Shoulder Pain 2025: 7 Picks for Side Sleepers & Rotator Cuff</title>
+<title>Best Mattress for Shoulder Pain: 7 Picks for Side Sleepers & Rotator Cuff</title>
 <meta name="description" content="Shoulder pain ruining your sleep? We tested 7 mattresses specifically for shoulder pressure relief, side sleeper support, and rotator cuff recovery. Helix Midnight, Purple, Saatva reviewed.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-shoulder-pain.html">
-<meta property="og:title" content="Best Mattress for Shoulder Pain 2025: 7 Picks for Side Sleepers & Rotator Cuff">
+<meta property="og:title" content="Best Mattress for Shoulder Pain: 7 Picks for Side Sleepers & Rotator Cuff">
 <meta property="og:description" content="Shoulder pain ruining your sleep? We tested 7 mattresses for shoulder pressure relief, side sleeper support, and rotator cuff recovery.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-shoulder-pain.html">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Shoulder Pain 2025: 7 Picks for Side Sleepers & Rotator Cuff">
+<meta name="twitter:title" content="Best Mattress for Shoulder Pain: 7 Picks for Side Sleepers & Rotator Cuff">
 <meta name="twitter:description" content="Shoulder pain ruining your sleep? We tested 7 mattresses for shoulder pressure relief and rotator cuff recovery.">
 <script type="application/ld+json">
 {
@@ -20,7 +20,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Shoulder Pain 2025: 7 Picks for Side Sleepers & Rotator Cuff",
+      "headline": "Best Mattress for Shoulder Pain: 7 Picks for Side Sleepers & Rotator Cuff",
       "description": "Shoulder pain ruining your sleep? We tested 7 mattresses specifically for shoulder pressure relief, side sleeper support, and rotator cuff recovery.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-shoulder-pain.html",
       "datePublished": "2025-05-01",
@@ -38,7 +38,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Shoulder Pain 2025",
+      "name": "Best Mattresses for Shoulder Pain",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Helix Midnight Luxe — Best Overall for Shoulder Pain"},
         {"@type": "ListItem", "position": 2, "name": "Purple Restore Hybrid — Best for Shoulder Pressure Points"},
@@ -168,7 +168,7 @@ footer a{color:var(--muted)}
 <main class="container">
 <section class="hero">
 <div class="badge">Health Conditions</div>
-<h1>Best Mattress for Shoulder Pain 2025: 7 Picks for Side Sleepers &amp; Rotator Cuff</h1>
+<h1>Best Mattress for Shoulder Pain: 7 Picks for Side Sleepers &amp; Rotator Cuff</h1>
 <p class="lead">The shoulder is the most vulnerable joint for side sleepers. A mattress that is too firm compresses the rotator cuff tendon and bursa against a hard surface for 7-8 hours. We tested 7 mattresses for shoulder pressure mapping, zoned support, and pain reduction in side sleepers.</p>
 <div class="update-bar"><strong>Last updated:</strong> May 2025 &nbsp;|&nbsp; <strong>Mattresses reviewed:</strong> 7 &nbsp;|&nbsp; <strong>Conditions covered:</strong> Rotator cuff, bursitis, impingement, general shoulder pain</div>
 </section>

@@ -320,7 +320,7 @@ footer .disclaimer{max-width:700px;margin:.75rem auto 0;line-height:1.6}
       <li><a href="/posts/category/life-stages.html">&#8594; Life Stages</a></li>
       <li><a href="/posts/best-mattress-petite-sleeper.html">&#8594; Best Mattress for Petite Sleepers 2026 &mdash; 7 Picks for Lightweight Frames Under 130 lbs</a></li>
       <li><a href="/posts/best-mattress-platform-bed.html">&#8594; Best Mattress for Platform Beds 2026 &mdash; 7 Expert Picks</a></li>
-      <li><a href="/posts/best-mattress-under-300.html">&#8594; Best Mattress Under $300 (2025): 7 Picks That Don't Suck</a></li>
+      <li><a href="/posts/best-mattress-under-300.html">&#8594; Best Mattress Under $300: 7 Picks That Don&#x27;t Suck</a></li>
     </ul>
   </section>
 </div>

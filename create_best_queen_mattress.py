@@ -3,15 +3,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Queen Mattress 2025 — Top Picks for Every Sleeper Type</title>
-<meta name="description" content="Queen is the most popular mattress size in America. We tested 7 top queen mattresses across every sleeper type, budget, and material — here are the best picks for 2025.">
+<title>Best Queen Mattress — Top Picks for Every Sleeper Type</title>
+<meta name="description" content="Queen is the most popular mattress size in America. We tested 7 top queen mattresses across every sleeper type, budget, and material — here are the best picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-queen-mattress.html">
-<meta property="og:title" content="Best Queen Mattress 2025 — Top Picks for Every Sleeper Type">
+<meta property="og:title" content="Best Queen Mattress — Top Picks for Every Sleeper Type">
 <meta property="og:description" content="7 top queen mattresses tested across every sleeper type and budget. Find the right one for you.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-queen-mattress.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Queen Mattress 2025">
+<meta name="twitter:title" content="Best Queen Mattress">
 <meta name="twitter:description" content="7 queen mattresses — every sleeper type, every budget covered.">
 <script type="application/ld+json">
 {
@@ -19,7 +19,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Queen Mattress 2025 — Top Picks for Every Sleeper Type",
+      "headline": "Best Queen Mattress — Top Picks for Every Sleeper Type",
       "description": "Comprehensive queen mattress guide covering the top 7 picks tested across all sleeper types and budgets.",
       "url": "https://sleepwisereviews.com/posts/best-queen-mattress.html",
       "datePublished": "2025-01-01",
@@ -37,7 +37,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Queen Mattresses 2025",
+      "name": "Best Queen Mattresses",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic"},
         {"@type": "ListItem", "position": 2, "name": "Casper Original Hybrid"},
@@ -149,7 +149,7 @@ html = """<!DOCTYPE html>
 <div class="container">
 
 <span class="badge">Mattresses &amp; Bedding</span>
-<h1>Best Queen Mattress 2025 — Top Picks for Every Sleeper Type</h1>
+<h1>Best Queen Mattress — Top Picks for Every Sleeper Type</h1>
 <p class="subtitle">Queen is the most popular mattress size in America — and the most searched. Whether you're buying for yourself, upgrading a master bedroom, or equipping a guest room, here are the 7 best queen mattresses we've tested across every budget and sleeper type.</p>
 
 <div class="toc">

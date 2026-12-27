@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-mattress-combination-
 card = (
     '        <a class="article-card" href="posts/best-mattress-lower-back-pain-side-sleepers.html">\n'
     '          <div class="card-cat">Health Conditions</div>\n'
-    '          <h3>Best Mattress for Lower Back Pain Side Sleepers 2025</h3>\n'
+    '          <h3>Best Mattress for Lower Back Pain Side Sleepers</h3>\n'
     '          <p>Side sleeping with lower back pain needs shoulder relief AND lumbar support. 7 zoned hybrids ranked for this dual requirement. Helix Midnight Luxe, Saatva, Casper Wave tested.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

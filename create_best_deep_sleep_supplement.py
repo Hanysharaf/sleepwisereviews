@@ -4,17 +4,17 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Deep Sleep Supplement 2025: Top 7 Picks for More Restorative Sleep</title>
+<title>Best Deep Sleep Supplement: Top 7 Picks for More Restorative Sleep</title>
 <meta name="description" content="Struggling to reach deep, restorative sleep? We reviewed the best deep sleep supplements for slow-wave sleep support, relaxation, and waking refreshed.">
-<meta name="keywords" content="best deep sleep supplement, supplements for deep sleep, slow wave sleep supplement, restorative sleep supplement, deep sleep aid 2025">
+<meta name="keywords" content="best deep sleep supplement, supplements for deep sleep, slow wave sleep supplement, restorative sleep supplement, deep sleep aid">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-deep-sleep-supplement.html">
-<meta property="og:title" content="Best Deep Sleep Supplement 2025: Top 7 Picks for More Restorative Sleep">
+<meta property="og:title" content="Best Deep Sleep Supplement: Top 7 Picks for More Restorative Sleep">
 <meta property="og:description" content="We reviewed 7 deep sleep supplements for slow-wave sleep support, relaxation, and waking refreshed.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-deep-sleep-supplement.html">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Deep Sleep Supplement 2025: Top 7 Picks for More Restorative Sleep">
+<meta name="twitter:title" content="Best Deep Sleep Supplement: Top 7 Picks for More Restorative Sleep">
 <meta name="twitter:description" content="Reviewed: 7 top deep sleep supplements for slow-wave sleep, waking refreshed, and genuine recovery.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Deep Sleep Supplement 2025: Top 7 Picks for More Restorative Sleep",
+      "headline": "Best Deep Sleep Supplement: Top 7 Picks for More Restorative Sleep",
       "description": "We reviewed the best deep sleep supplements for slow-wave sleep support, relaxation, and waking refreshed.",
       "author": {"@type": "Organization", "name": "SleepWise Reviews"},
       "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Deep Sleep Supplements 2025",
+      "name": "Best Deep Sleep Supplements",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Thorne Magnesium Bisglycinate"},
         {"@type": "ListItem", "position": 2, "name": "Momentous Huberman Lab Sleep Pack"},
@@ -163,8 +163,8 @@ html = """<!DOCTYPE html>
 </header>
 
 <section class="hero">
-  <div class="badge">2025 Expert Review</div>
-  <h1>Best Deep Sleep Supplement 2025: Top 7 Picks for More Restorative Sleep</h1>
+  <div class="badge">Expert Review</div>
+  <h1>Best Deep Sleep Supplement: Top 7 Picks for More Restorative Sleep</h1>
   <p>Shallow sleep doesn't restore. We identified the supplements with real evidence behind slow-wave sleep support, and ranked the top 7.</p>
   <div class="meta">
     <span>7 Supplements Reviewed</span>

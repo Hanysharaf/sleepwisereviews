@@ -3,16 +3,16 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Kids 2025: 7 Safe, Durable Picks for Every Age</title>
+<title>Best Mattress for Kids: 7 Safe, Durable Picks for Every Age</title>
 <meta name="description" content="Shopping for your child's first mattress? We tested 7 kids mattresses for safety certifications, firmness by age, durability, and value. Saatva Youth, Nest, Purple reviewed.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-kids.html">
-<meta property="og:title" content="Best Mattress for Kids 2025: 7 Safe, Durable Picks for Every Age">
+<meta property="og:title" content="Best Mattress for Kids: 7 Safe, Durable Picks for Every Age">
 <meta property="og:description" content="Shopping for your child's first mattress? We tested 7 kids mattresses for safety certifications, firmness by age, durability, and value.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-kids.html">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Kids 2025: 7 Safe, Durable Picks for Every Age">
+<meta name="twitter:title" content="Best Mattress for Kids: 7 Safe, Durable Picks for Every Age">
 <meta name="twitter:description" content="Shopping for your child's first mattress? We tested 7 kids mattresses for safety certifications, firmness, and durability.">
 <script type="application/ld+json">
 {
@@ -20,7 +20,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Kids 2025: 7 Safe, Durable Picks for Every Age",
+      "headline": "Best Mattress for Kids: 7 Safe, Durable Picks for Every Age",
       "description": "Shopping for your child's first mattress? We tested 7 kids mattresses for safety certifications, firmness by age, durability, and value.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-kids.html",
       "datePublished": "2025-05-01",
@@ -38,7 +38,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Kids 2025",
+      "name": "Best Mattresses for Kids",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Youth — Best Overall Kids Mattress"},
         {"@type": "ListItem", "position": 2, "name": "Nest Bedding Owl — Best for Growing Children"},
@@ -169,7 +169,7 @@ footer a{color:var(--muted)}
 <main class="container">
 <section class="hero">
 <div class="badge">Life Stages</div>
-<h1>Best Mattress for Kids 2025: 7 Safe, Durable Picks for Every Age</h1>
+<h1>Best Mattress for Kids: 7 Safe, Durable Picks for Every Age</h1>
 <p class="lead">Children's growing spines need proper support and safety-certified materials. We evaluated 7 kids mattresses across firmness by age, safety certifications, durability, and value — from toddler to teen.</p>
 <div class="update-bar"><strong>Last updated:</strong> May 2025 &nbsp;|&nbsp; <strong>Mattresses reviewed:</strong> 7 &nbsp;|&nbsp; <strong>Ages covered:</strong> 3 to 17</div>
 </section>

@@ -4,17 +4,17 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress Topper for Side Sleepers 2025: Top 7 for Pressure Relief</title>
+<title>Best Mattress Topper for Side Sleepers: Top 7 for Pressure Relief</title>
 <meta name="description" content="Side sleepers need pressure relief at the shoulder and hip. We reviewed the 7 best mattress toppers for side sleeping — memory foam, latex, and down options.">
-<meta name="keywords" content="best mattress topper for side sleepers, mattress topper side sleeper, pressure relief mattress topper, hip pain mattress topper, shoulder pain mattress topper 2025">
+<meta name="keywords" content="best mattress topper for side sleepers, mattress topper side sleeper, pressure relief mattress topper, hip pain mattress topper, shoulder pain mattress topper">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-topper-side-sleepers.html">
-<meta property="og:title" content="Best Mattress Topper for Side Sleepers 2025: Top 7 for Pressure Relief">
+<meta property="og:title" content="Best Mattress Topper for Side Sleepers: Top 7 for Pressure Relief">
 <meta property="og:description" content="We reviewed the 7 best mattress toppers for side sleeping — memory foam, latex, and down options for shoulder and hip pressure relief.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-topper-side-sleepers.html">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress Topper for Side Sleepers 2025: Top 7 for Pressure Relief">
+<meta name="twitter:title" content="Best Mattress Topper for Side Sleepers: Top 7 for Pressure Relief">
 <meta name="twitter:description" content="Side sleepers: we ranked the 7 best mattress toppers for shoulder and hip pressure relief.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress Topper for Side Sleepers 2025: Top 7 for Pressure Relief",
+      "headline": "Best Mattress Topper for Side Sleepers: Top 7 for Pressure Relief",
       "description": "We reviewed the 7 best mattress toppers for side sleeping — memory foam, latex, and down options for shoulder and hip pressure relief.",
       "author": {"@type": "Organization", "name": "SleepWise Reviews"},
       "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattress Toppers for Side Sleepers 2025",
+      "name": "Best Mattress Toppers for Side Sleepers",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Tempur-Pedic TEMPUR-Topper Supreme"},
         {"@type": "ListItem", "position": 2, "name": "Saatva Graphite Memory Foam Topper"},
@@ -162,8 +162,8 @@ html = """<!DOCTYPE html>
 </header>
 
 <section class="hero">
-  <div class="badge">2025 Expert Review</div>
-  <h1>Best Mattress Topper for Side Sleepers 2025: Top 7 for Pressure Relief</h1>
+  <div class="badge">Expert Review</div>
+  <h1>Best Mattress Topper for Side Sleepers: Top 7 for Pressure Relief</h1>
   <p>Side sleepers need pressure relief at the shoulder and hip. We tested 7 toppers to find the best options in memory foam, latex, and down.</p>
   <div class="meta">
     <span>7 Toppers Reviewed</span>

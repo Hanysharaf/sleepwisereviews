@@ -7,13 +7,13 @@ html = r'''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Best Latex Mattress Toppers 2025 — Natural Bounce, Cooling, and Durability</title>
+<title>Best Latex Mattress Toppers — Natural Bounce, Cooling, and Durability</title>
 <meta name="description" content="The best latex mattress toppers reviewed. Natural Dunlop vs Talalay latex compared for firmness, cooling, and durability. Top picks for side, back, and hot sleepers.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-latex-mattress-topper.html">
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
-<meta property="og:title" content="Best Latex Mattress Toppers 2025 — Natural Bounce, Cooling, and Durability">
+<meta property="og:title" content="Best Latex Mattress Toppers — Natural Bounce, Cooling, and Durability">
 <meta property="og:description" content="Dunlop vs Talalay latex compared. Seven toppers reviewed for bounce, cooling, and durability — the only material that outlasts memory foam by years.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-latex-mattress-topper.html">
 <meta property="og:site_name" content="SleepWiseReviews">
@@ -24,7 +24,7 @@ html = r'''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Latex Mattress Toppers 2025">
+<meta name="twitter:title" content="Best Latex Mattress Toppers">
 <meta name="twitter:description" content="Natural bounce, better cooling than memory foam, and 8-10 year lifespan. Seven latex toppers reviewed by material, firmness, and use case.">
 <meta name="twitter:image" content="https://sleepwisereviews.com/assets/images/best-latex-mattress-topper.jpg">
 
@@ -34,7 +34,7 @@ html = r'''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Latex Mattress Toppers 2025",
+      "headline": "Best Latex Mattress Toppers",
       "description": "The best latex mattress toppers reviewed for Dunlop vs Talalay, firmness, cooling, and durability.",
       "url": "https://sleepwisereviews.com/posts/best-latex-mattress-topper.html",
       "datePublished": "2025-05-25",
@@ -47,12 +47,12 @@ html = r'''<!DOCTYPE html>
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
         {"@type": "ListItem", "position": 2, "name": "Mattresses & Bedding", "item": "https://sleepwisereviews.com/posts/index.html"},
-        {"@type": "ListItem", "position": 3, "name": "Best Latex Mattress Toppers 2025", "item": "https://sleepwisereviews.com/posts/best-latex-mattress-topper.html"}
+        {"@type": "ListItem", "position": 3, "name": "Best Latex Mattress Toppers", "item": "https://sleepwisereviews.com/posts/best-latex-mattress-topper.html"}
       ]
     },
     {
       "@type": "ItemList",
-      "name": "Best Latex Mattress Toppers 2025",
+      "name": "Best Latex Mattress Toppers",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Sleep On Latex Pure Green Topper"},
         {"@type": "ListItem", "position": 2, "name": "Latex for Less Natural Latex Topper"},
@@ -182,7 +182,7 @@ tr:last-child td{border-bottom:none}
 </header>
 
 <div class="hero">
-  <h1>Best <span>Latex Mattress Toppers</span> 2025</h1>
+  <h1>Best <span>Latex Mattress Toppers</span></h1>
   <p class="sub">Natural bounce, cooler sleep than memory foam, and 8-10 year lifespan. Seven latex toppers reviewed for Dunlop vs. Talalay, firmness, and use case.</p>
   <div class="meta">
     <span>7 Toppers Reviewed</span>

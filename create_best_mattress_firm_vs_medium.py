@@ -347,7 +347,7 @@ html = f'''<!DOCTYPE html>
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/mattresses-bedding.html">Mattresses &amp; Bedding</a></li>
 <li><a href="/posts/best-mattress-stomach-sleepers-lower-back-pain.html">Best Mattress for Stomach Sleepers with Lower Back Pain (2026): 7 Firm Picks</a></li>
-<li><a href="/posts/best-mattress-back-sleepers.html">Best Mattress for Back Sleepers 2025: 7 Reviewed for Lumbar Support</a></li>
+<li><a href="/posts/best-mattress-back-sleepers.html">Best Mattress for Back Sleepers: 7 Reviewed for Lumbar</a></li>
 <li><a href="/posts/best-mattress-spinal-stenosis.html">Best Mattress for Spinal Stenosis 2026 — 7 Picks to Reduce Nerve Pain at Night</a></li>
 </ul>
 </main>

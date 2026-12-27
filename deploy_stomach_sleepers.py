@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-mattress-side-sleeper
 card = (
     '        <a class="article-card" href="posts/best-mattress-stomach-sleepers-back-pain.html">\n'
     '          <div class="card-cat">Health &amp; Sleep</div>\n'
-    '          <h3>Best Mattress for Stomach Sleepers with Back Pain 2025</h3>\n'
+    '          <h3>Best Mattress for Stomach Sleepers with Back Pain</h3>\n'
     '          <p>Stomach sleeping hyperextends the lumbar spine. 7 firm mattresses ranked for hip alignment and back pain relief. Saatva, Purple, Helix, WinkBed, DreamCloud tested.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

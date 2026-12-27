@@ -3,16 +3,16 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress Under $200 in 2025: 7 Budget Picks That Are Actually Good</title>
+<title>Best Mattress Under $200: 7 Budget Picks That Are Actually Good</title>
 <meta name="description" content="The best mattresses under $200 actually tested. We found 7 picks that don't cut corners on safety certifications or basic comfort. Zinus, Linenspa, Modway reviewed.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-under-200.html">
-<meta property="og:title" content="Best Mattress Under $200 in 2025: 7 Budget Picks That Are Actually Good">
+<meta property="og:title" content="Best Mattress Under $200: 7 Budget Picks That Are Actually Good">
 <meta property="og:description" content="The best mattresses under $200 actually tested. 7 picks that don't cut corners on safety certifications or basic comfort.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-under-200.html">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress Under $200 in 2025: 7 Budget Picks That Are Actually Good">
+<meta name="twitter:title" content="Best Mattress Under $200: 7 Budget Picks That Are Actually Good">
 <meta name="twitter:description" content="7 mattresses under $200 that don't cut corners on safety or basic comfort.">
 <script type="application/ld+json">
 {
@@ -20,7 +20,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress Under $200 in 2025: 7 Budget Picks That Are Actually Good",
+      "headline": "Best Mattress Under $200: 7 Budget Picks That Are Actually Good",
       "description": "The best mattresses under $200 actually tested. We found 7 picks that don't cut corners on safety certifications or basic comfort.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-under-200.html",
       "datePublished": "2025-05-01",
@@ -38,7 +38,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses Under $200 in 2025",
+      "name": "Best Mattresses Under $200",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Zinus Green Tea 8-Inch — Best Overall Under $200"},
         {"@type": "ListItem", "position": 2, "name": "Linenspa 8-Inch Hybrid — Best Hybrid Under $200"},
@@ -159,7 +159,7 @@ footer a{color:var(--muted)}
 <main class="container">
 <section class="hero">
 <div class="badge">Budget Guide</div>
-<h1>Best Mattress Under $200 in 2025: 7 Budget Picks That Are Actually Good</h1>
+<h1>Best Mattress Under $200: 7 Budget Picks That Are Actually Good</h1>
 <p class="lead">Most mattresses under $200 are junk — uncertified foam, false thickness claims, and materials that compress within a year. We filtered out the garbage and found 7 picks with CertiPUR-US certified foam, honest specs, and use cases where they genuinely deliver value.</p>
 <div class="update-bar"><strong>Last updated:</strong> May 2025 &nbsp;|&nbsp; <strong>Mattresses reviewed:</strong> 7 &nbsp;|&nbsp; <strong>All prices:</strong> Under $200 for Twin or Queen</div>
 </section>

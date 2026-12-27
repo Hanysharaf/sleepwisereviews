@@ -331,7 +331,7 @@ html = """<!DOCTYPE html>
       <li><a href="/posts/category/life-stages.html" style="color:#93c5fd;text-decoration:none;font-size:.9rem">Life Stages</a></li>
       <li><a href="/posts/best-mattress-twin-xl.html" style="color:#93c5fd;text-decoration:none;font-size:.9rem">Best Twin XL Mattress 2026 &mdash; 7 Picks for Dorms, Adjustable Bases &amp; Tall Sleepers</a></li>
       <li><a href="/posts/best-mattress-heavy-people.html" style="color:#93c5fd;text-decoration:none;font-size:.9rem">Best Mattresses for Heavy People (2026): Durable Support for Sleepers Over 250 lbs</a></li>
-      <li><a href="/posts/best-mattress-newlyweds.html" style="color:#93c5fd;text-decoration:none;font-size:.9rem">Best Mattress for Newlyweds 2025 &mdash; 7 Picks for Your First Bed Together, Wedding Registry &amp; Budget</a></li>
+      <li><a href="/posts/best-mattress-newlyweds.html" style="color:#93c5fd;text-decoration:none;font-size:.9rem">Best Mattress for Newlyweds - 7 Picks for a First Bed</a></li>
     </ul>
   </section>
 

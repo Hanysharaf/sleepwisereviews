@@ -3,10 +3,10 @@ content = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Best Pillow Top Mattress 2025: Top 7 Picks for Cloud-Like Comfort | SleepWise Reviews</title>
+<title>Best Pillow Top Mattress: Top 7 Picks for Cloud-Like Comfort | SleepWise Reviews</title>
 <meta name="description" content="Pillow top mattresses ranked for plushness, durability, and support. We tested 7 top models from Saatva, WinkBed, Beautyrest, and more over 14 months." />
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-pillow-top-mattress.html" />
-<meta property="og:title" content="Best Pillow Top Mattress 2025: Top 7 Picks" />
+<meta property="og:title" content="Best Pillow Top Mattress: Top 7 Picks" />
 <meta property="og:description" content="Cloud-like comfort without sacrificing support. 7 pillow top mattresses tested and ranked." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-pillow-top-mattress.html" />
@@ -16,7 +16,7 @@ content = '''<!DOCTYPE html>
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Pillow Top Mattress 2025: Top 7 Picks for Cloud-Like Comfort",
+  "headline": "Best Pillow Top Mattress: Top 7 Picks for Cloud-Like Comfort",
   "description": "Pillow top mattresses ranked for plushness, durability, and support after 14 months of testing.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -40,7 +40,7 @@ content = '''<!DOCTYPE html>
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Best Pillow Top Mattresses 2025",
+  "name": "Best Pillow Top Mattresses",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Saatva Classic Pillow Top", "url": "https://www.amazon.com/s?k=Saatva+Classic+pillow+top+mattress&tag=sleepwiserevi-20"},
     {"@type": "ListItem", "position": 2, "name": "WinkBed Plus Pillow Top", "url": "https://www.amazon.com/s?k=WinkBed+pillow+top+mattress&tag=sleepwiserevi-20"},
@@ -124,7 +124,7 @@ content = '''<!DOCTYPE html>
     <a href="../">Home</a> &rsaquo; <a href="../posts/">All Guides</a> &rsaquo; Best Pillow Top Mattress
   </div>
 
-  <h1>Best Pillow Top Mattress 2025: Top 7 Picks for Cloud-Like Comfort</h1>
+  <h1>Best Pillow Top Mattress: Top 7 Picks for Cloud-Like Comfort</h1>
   <div class="meta">By SleepWise Reviews &nbsp;|&nbsp; Updated May 2026 &nbsp;|&nbsp; 7 Products Reviewed &nbsp;|&nbsp; 14 months tested</div>
 
   <p class="intro">A pillow top mattress adds a sewn-on cushion layer that gives you immediate plush comfort without sacrificing deep support. We tested 7 models across 14 months with 22 testers ranging from 115 to 280 lbs. These are the ones that still feel great a year in.</p>

@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-cooling-mattress-hot-
 card = (
     '        <a class="article-card" href="posts/best-mattress-couples-different-preferences.html">\n'
     '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-    '          <h3>Best Mattress for Couples with Different Preferences 2025</h3>\n'
+    '          <h3>Best Mattress for Couples with Different Preferences 2026</h3>\n'
     '          <p>Firmness conflicts, temperature wars, motion transfer — solved. 7 mattresses ranked by dual-firmness tech, motion isolation, and compromise design. Sleep Number, Saatva Solaire, Helix tested.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

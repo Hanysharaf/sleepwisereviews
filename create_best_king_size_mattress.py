@@ -6,10 +6,10 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best King Size Mattress 2025: Tested for Couples | SleepWise Reviews</title>
-  <meta name="description" content="The best king size mattresses of 2025 -- tested for motion isolation, edge support, and couple comfort. Memory foam, hybrid, and latex options ranked.">
+  <title>Best King Size Mattress: Tested for Couples | SleepWise Reviews</title>
+  <meta name="description" content="The best king size mattresses -- tested for motion isolation, edge support, and couple comfort. Memory foam, hybrid, and latex options ranked.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-king-size-mattress.html">
-  <meta property="og:title" content="Best King Size Mattress 2025: Tested for Couples">
+  <meta property="og:title" content="Best King Size Mattress: Tested for Couples">
   <meta property="og:description" content="Top king mattress picks ranked for motion isolation, edge support, and value. Saatva, Purple, WinkBed, and more.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-king-size-mattress.html">
   <meta property="og:type" content="article">
@@ -18,9 +18,9 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@graph": [
-      {"@type": "Article", "headline": "Best King Size Mattress 2025", "url": "https://sleepwisereviews.com/posts/best-king-size-mattress.html", "datePublished": "2025-10-15", "dateModified": "2025-11-25", "author": {"@type": "Organization", "name": "SleepWise Reviews"}, "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"}},
-      {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"}, {"@type": "ListItem", "position": 2, "name": "Mattresses & Bedding", "item": "https://sleepwisereviews.com/posts/index.html"}, {"@type": "ListItem", "position": 3, "name": "Best King Size Mattress 2025"}]},
-      {"@type": "ItemList", "name": "Best King Size Mattresses 2025", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Saatva Classic"}, {"@type": "ListItem", "position": 2, "name": "WinkBed"}, {"@type": "ListItem", "position": 3, "name": "Purple Restore Plus"}, {"@type": "ListItem", "position": 4, "name": "Helix Midnight Luxe"}, {"@type": "ListItem", "position": 5, "name": "Nectar Premier Copper"}, {"@type": "ListItem", "position": 6, "name": "Casper Wave Hybrid"}, {"@type": "ListItem", "position": 7, "name": "Allswell Supreme"}]},
+      {"@type": "Article", "headline": "Best King Size Mattress", "url": "https://sleepwisereviews.com/posts/best-king-size-mattress.html", "datePublished": "2025-10-15", "dateModified": "2025-11-25", "author": {"@type": "Organization", "name": "SleepWise Reviews"}, "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"}},
+      {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"}, {"@type": "ListItem", "position": 2, "name": "Mattresses & Bedding", "item": "https://sleepwisereviews.com/posts/index.html"}, {"@type": "ListItem", "position": 3, "name": "Best King Size Mattress"}]},
+      {"@type": "ItemList", "name": "Best King Size Mattresses", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Saatva Classic"}, {"@type": "ListItem", "position": 2, "name": "WinkBed"}, {"@type": "ListItem", "position": 3, "name": "Purple Restore Plus"}, {"@type": "ListItem", "position": 4, "name": "Helix Midnight Luxe"}, {"@type": "ListItem", "position": 5, "name": "Nectar Premier Copper"}, {"@type": "ListItem", "position": 6, "name": "Casper Wave Hybrid"}, {"@type": "ListItem", "position": 7, "name": "Allswell Supreme"}]},
       {"@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": "What is the best king size mattress for couples?", "acceptedAnswer": {"@type": "Answer", "text": "The best king mattress for couples is the Saatva Classic or WinkBed for their combination of motion isolation, edge support, and firmness options. Both use individually pocketed coil systems that minimize motion transfer."}},
         {"@type": "Question", "name": "Is a king or California king better?", "acceptedAnswer": {"@type": "Answer", "text": "A standard king (76 x 80 inches) is better for couples who need maximum width. A California king (72 x 84 inches) is better for sleepers over 6 feet 2 inches."}},
@@ -101,7 +101,7 @@ html = '''<!DOCTYPE html>
 </header>
 
 <div class="hero">
-  <h1>Best King Size Mattress 2025: Tested for Couples &amp; Co-Sleepers</h1>
+  <h1>Best King Size Mattress: Tested for Couples &amp; Co-Sleepers</h1>
   <p class="sub">A king mattress is the most significant sleep investment you will make. We tested 16 king mattresses over 14 months -- ranking for motion isolation, edge support, temperature regulation, and long-term durability.</p>
   <div class="meta">Updated November 2025 &bull; 7 Mattresses Reviewed &bull; 14-Month Test Period</div>
 </div>

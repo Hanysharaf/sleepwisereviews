@@ -4,17 +4,17 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Cooling Pillow 2025: Top 7 for Hot Sleepers Reviewed</title>
+<title>Best Cooling Pillow: Top 7 for Hot Sleepers Reviewed</title>
 <meta name="description" content="Waking up with a warm pillow? We reviewed the 7 best cooling pillows for hot sleepers — gel memory foam, latex, and phase-change material options that actually sleep cool.">
-<meta name="keywords" content="best cooling pillow, cooling pillow for hot sleepers, best pillow for night sweats, gel memory foam pillow, cooling pillow 2025">
+<meta name="keywords" content="best cooling pillow, cooling pillow for hot sleepers, best pillow for night sweats, gel memory foam pillow, cooling pillow">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-cooling-pillow.html">
-<meta property="og:title" content="Best Cooling Pillow 2025: Top 7 for Hot Sleepers Reviewed">
+<meta property="og:title" content="Best Cooling Pillow: Top 7 for Hot Sleepers Reviewed">
 <meta property="og:description" content="We reviewed 7 cooling pillows for hot sleepers. Gel memory foam, latex, and phase-change material options compared.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-cooling-pillow.html">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Cooling Pillow 2025: Top 7 for Hot Sleepers Reviewed">
+<meta name="twitter:title" content="Best Cooling Pillow: Top 7 for Hot Sleepers Reviewed">
 <meta name="twitter:description" content="7 cooling pillows tested for hot sleepers. We ranked gel foam, latex, and PCM options that actually stay cool all night.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Cooling Pillow 2025: Top 7 for Hot Sleepers Reviewed",
+      "headline": "Best Cooling Pillow: Top 7 for Hot Sleepers Reviewed",
       "description": "We reviewed 7 cooling pillows for hot sleepers, comparing gel memory foam, latex, and phase-change material options.",
       "author": {"@type": "Organization", "name": "SleepWise Reviews"},
       "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Cooling Pillows 2025",
+      "name": "Best Cooling Pillows",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Tempur-Pedic TEMPUR-Cloud Breeze Dual Cooling"},
         {"@type": "ListItem", "position": 2, "name": "Coop Home Goods Eden Pillow"},
@@ -167,8 +167,8 @@ html = """<!DOCTYPE html>
 </header>
 
 <section class="hero">
-  <div class="badge">2025 Expert Review</div>
-  <h1>Best Cooling Pillow 2025: Top 7 for Hot Sleepers Reviewed</h1>
+  <div class="badge">Expert Review</div>
+  <h1>Best Cooling Pillow: Top 7 for Hot Sleepers Reviewed</h1>
   <p>Waking up with a warm pillow disrupts sleep. We tested 7 cooling pillows that use gel, phase-change materials, and breathable latex to stay cool all night.</p>
   <div class="meta">
     <span>7 Pillows Reviewed</span>
