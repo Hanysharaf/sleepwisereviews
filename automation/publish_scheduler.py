@@ -151,6 +151,7 @@ def main():
     data_rows = all_rows[1:]
 
     published_count = 0
+    published_files = []
 
     for row_offset, row in enumerate(data_rows):
         # Pad row to ensure all columns exist
@@ -210,11 +211,21 @@ def main():
         send_telegram(title, filename, today_iso)
 
         published_count += 1
+        published_files.append(filename)
 
     if published_count == 0:
         print("No articles scheduled for today.")
     else:
         print(f"Done. Published {published_count} article(s).")
+
+    # feed.xml and pin images: a failure here must never block the publish commit
+    if published_files:
+        try:
+            from build_feed import update_feed
+
+            update_feed(published_files)
+        except Exception as e:
+            print(f"  WARN: feed.xml not updated: {e}")
 
 
 if __name__ == "__main__":
