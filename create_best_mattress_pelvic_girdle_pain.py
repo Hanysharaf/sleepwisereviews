@@ -395,7 +395,7 @@ nav.breadcrumb span{color:var(--gold)}
 
 </div>
 <footer>
-<p>&copy; 2025 SleepWise Reviews &bull; <a href="../index.html">Home</a> &bull; <a href="index.html">All Reviews</a></p>
+<p>&copy; 2026 SleepWise Reviews &bull; <a href="../index.html">Home</a> &bull; <a href="index.html">All Reviews</a></p>
 <p style="margin-top:8px;font-size:.8rem">Amazon affiliate links &mdash; we may earn a commission at no extra cost to you.</p>
 </footer>
 </body>

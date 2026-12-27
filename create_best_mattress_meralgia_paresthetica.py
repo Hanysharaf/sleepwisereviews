@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for meralgia paresthetica focusing on lateral femoral cutaneous nerve decompression at the inguinal ligament, hip pressure relief below 32 mmHg, and temperature-neutral surfaces that reduce burning anterolateral thigh dysesthesia during sleep.",
+  "description":"Mattress picks for meralgia paresthetica focusing on lateral femoral cutaneous nerve decompression at the inguinal ligament, hip pressure relief below 32 mmHg, and temperature-neutral surfaces that reduce burning anterolateral thigh dysesthesia during sleep.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

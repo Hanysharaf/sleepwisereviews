@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for Stiff Person Syndrome focusing on rare autoimmune-driven progressive muscle rigidity and episodic spasm attacks triggered by external stimuli including touch, noise, and emotional stress during sleep. Covers surface texture and friction-triggered spasm risk, repositioning safety, noise isolation from mattress materials, firmness balance for position changes, and the amplifying effect of co-morbid anxiety on stimulus sensitivity at night. Distinct from Parkinson's rigidity, ALS motor neuron disease, and MS spasticity.",
+  "description":"Mattress picks for Stiff Person Syndrome focusing on rare autoimmune-driven progressive muscle rigidity and episodic spasm attacks triggered by external stimuli including touch, noise, and emotional stress during sleep. Covers surface texture and friction-triggered spasm risk, repositioning safety, noise isolation from mattress materials, firmness balance for position changes, and the amplifying effect of co-morbid anxiety on stimulus sensitivity at night. Distinct from Parkinson's rigidity, ALS motor neuron disease, and MS spasticity.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

@@ -19,7 +19,7 @@ html = '''<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"Best Mattress for Stress Fracture Recovery",
-  "description":"Expert-reviewed mattress picks for stress fracture recovery &mdash; cortical bone fatigue failure at tibial, femoral, and metatarsal sites &mdash; with guidance on weight-off-loading the fracture site during sleep, boot and cast accommodation, preventing fracture-site pressure from mattress surface, elevation for bone edema management, and return-to-sport timeline context. Distinct from shin splints (periosteal MTSS), compartment syndrome, and general bone pain.",
+  "description":"Mattress picks for stress fracture recovery &mdash; cortical bone fatigue failure at tibial, femoral, and metatarsal sites &mdash; with guidance on weight-off-loading the fracture site during sleep, boot and cast accommodation, preventing fracture-site pressure from mattress surface, elevation for bone edema management, and return-to-sport timeline context. Distinct from shin splints (periosteal MTSS), compartment syndrome, and general bone pain.",
   "author":{"@type":"Organization","name":"SleepWiseReviews"},
   "publisher":{"@type":"Organization","name":"SleepWiseReviews","logo":{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}},
   "datePublished":"2026-05-26",

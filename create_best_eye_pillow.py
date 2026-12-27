@@ -91,7 +91,7 @@ html = f"""<!DOCTYPE html>
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-eye-pillow.html" />
   <meta property="og:title" content="Best Eye Pillows 2026 — Lavender, Weighted, and Sleep Picks" />
-  <meta property="og:description" content="7 expert-reviewed eye pillows: lavender flaxseed, weighted, silk, and heated options for sleep, yoga, and migraine relief." />
+  <meta property="og:description" content="7 eye pillows: lavender flaxseed, weighted, silk, and heated options for sleep, yoga, and migraine relief." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-eye-pillow.html" />
   <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.png" />
@@ -169,7 +169,7 @@ html = f"""<!DOCTYPE html>
     </nav>
 
     <h1>Best Eye Pillows 2026</h1>
-    <p class="meta">Updated May 2026 &nbsp;|&nbsp; 7 picks &nbsp;|&nbsp; Expert-reviewed by SleepWise Reviews</p>
+    <p class="meta">Updated May 2026 &nbsp;|&nbsp; 7 picks</p>
 
     <div class="affiliate-note">
       Some links are affiliate links. We earn a commission at no extra cost to you. All products independently reviewed.

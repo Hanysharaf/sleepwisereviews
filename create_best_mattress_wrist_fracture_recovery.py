@@ -451,7 +451,7 @@ nav.breadcrumb span{color:var(--gold)}
 
 </div>
 <footer>
-<p>&copy; 2025 SleepWise Reviews &bull; <a href="../index.html">Home</a> &bull; <a href="index.html">All Posts</a></p>
+<p>&copy; 2026 SleepWise Reviews &bull; <a href="../index.html">Home</a> &bull; <a href="index.html">All Posts</a></p>
 <p style="margin-top:8px">Affiliate disclosure: SleepWise Reviews earns a commission on qualifying Amazon purchases at no extra cost to you.</p>
 </footer>
 </body>

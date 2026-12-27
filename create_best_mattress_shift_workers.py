@@ -283,7 +283,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <li><a href="/posts/best-mattress-night-terrors.html">Best Mattress for Night Terrors (Sleep Terror Disorder) 2026</a></li>
 </ul>
 <footer>
-  <p>&copy; 2025 SleepWise Reviews &bull; <a href="/pages/privacy-policy.html">Privacy Policy</a> &bull; <a href="/pages/affiliate-disclosure.html">Affiliate Disclosure</a></p>
+  <p>&copy; 2026 SleepWise Reviews &bull; <a href="/pages/privacy-policy.html">Privacy Policy</a> &bull; <a href="/pages/affiliate-disclosure.html">Affiliate Disclosure</a></p>
   <p style="margin-top:8px;font-size:.75rem">We may earn a commission from Amazon links at no extra cost to you.</p>
 </footer>
 </body>

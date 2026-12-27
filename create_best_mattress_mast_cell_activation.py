@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for mast cell activation syndrome (MCAS) focusing on VOC off-gassing from foam triggering mast cell mediator release, temperature fluctuation during sleep cycles, fabric chemical sensitivity requiring organic and low-VOC covers, dust mite allergen amplification in MCAS patients, and pressure-induced histamine release &mdash; distinct from general allergies, with POTS co-morbidity guidance and EDS overlap considerations.",
+  "description":"Mattress picks for mast cell activation syndrome (MCAS) focusing on VOC off-gassing from foam triggering mast cell mediator release, temperature fluctuation during sleep cycles, fabric chemical sensitivity requiring organic and low-VOC covers, dust mite allergen amplification in MCAS patients, and pressure-induced histamine release &mdash; distinct from general allergies, with POTS co-morbidity guidance and EDS overlap considerations.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

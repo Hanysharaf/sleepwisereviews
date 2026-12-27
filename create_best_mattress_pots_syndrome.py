@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for POTS (Postural Orthostatic Tachycardia Syndrome) focusing on head-of-bed elevation at 15&ndash;30 degrees to shift fluid toward the legs, morning waking protocol for slow repositioning to avoid orthostatic crisis, avoiding excessive memory foam sinkage that makes standing up difficult, and temperature regulation to manage autonomic sleep disruption &mdash; distinct from general dysautonomia, vasovagal syncope, and EDS/MCAS co-morbidities.",
+  "description":"Mattress picks for POTS (Postural Orthostatic Tachycardia Syndrome) focusing on head-of-bed elevation at 15&ndash;30 degrees to shift fluid toward the legs, morning waking protocol for slow repositioning to avoid orthostatic crisis, avoiding excessive memory foam sinkage that makes standing up difficult, and temperature regulation to manage autonomic sleep disruption &mdash; distinct from general dysautonomia, vasovagal syncope, and EDS/MCAS co-morbidities.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

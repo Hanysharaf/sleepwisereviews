@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for patellar tendinopathy (jumper's knee) &mdash; overuse injury of the patellar tendon from repetitive eccentric loading &mdash; with guidance on reducing knee extension loading from bedding weight, avoiding prone sleeping with ankle dorsiflexion that loads the patellar tendon insertion, managing side-sleeping knee flexion angle, protecting the patellar tendon insertion point from direct pressure, and reducing morning gel-phenomenon stiffness &mdash; distinct from patellofemoral pain syndrome (PFS), knee osteoarthritis (cartilage), and total knee replacement (surgical).",
+  "description":"Mattress picks for patellar tendinopathy (jumper's knee) &mdash; overuse injury of the patellar tendon from repetitive eccentric loading &mdash; with guidance on reducing knee extension loading from bedding weight, avoiding prone sleeping with ankle dorsiflexion that loads the patellar tendon insertion, managing side-sleeping knee flexion angle, protecting the patellar tendon insertion point from direct pressure, and reducing morning gel-phenomenon stiffness &mdash; distinct from patellofemoral pain syndrome (PFS), knee osteoarthritis (cartilage), and total knee replacement (surgical).",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

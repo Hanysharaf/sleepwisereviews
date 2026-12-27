@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for piriformis syndrome focusing on sciatic nerve decompression at the deep gluteal space, hip position control, and sleep position management distinct from lumbar sciatica.",
+  "description":"Mattress picks for piriformis syndrome focusing on sciatic nerve decompression at the deep gluteal space, hip position control, and sleep position management distinct from lumbar sciatica.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

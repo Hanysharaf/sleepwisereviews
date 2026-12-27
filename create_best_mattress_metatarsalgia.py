@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for metatarsalgia focusing on forefoot pressure reduction, metatarsal head load distribution, toe splay freedom from bedding weight, ankle-neutral positioning, and sleep-specific forefoot inflammation management distinct from plantar fasciitis, tarsal tunnel syndrome, and Morton's neuroma.",
+  "description":"Mattress picks for metatarsalgia focusing on forefoot pressure reduction, metatarsal head load distribution, toe splay freedom from bedding weight, ankle-neutral positioning, and sleep-specific forefoot inflammation management distinct from plantar fasciitis, tarsal tunnel syndrome, and Morton's neuroma.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

@@ -19,7 +19,7 @@ html = """<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"Best Mattress for Sleep Paralysis 2026",
-  "description":"Expert-reviewed mattress picks for isolated sleep paralysis (ISP). Sleep paralysis occurs during the REM-wake transition when motor atonia persists into wakefulness. Supine sleeping increases episode frequency by up to 80%. Focuses on mattresses that make side sleeping comfortable enough to sustain all night, preventing supine rollback, with supporting roles for REM-phase cooling, shoulder pressure relief, and partner motion isolation. Clinically distinct from narcolepsy-associated sleep paralysis, PTSD nightmares, and NREM night terrors.",
+  "description":"Mattress picks for isolated sleep paralysis (ISP). Sleep paralysis occurs during the REM-wake transition when motor atonia persists into wakefulness. Supine sleeping increases episode frequency by up to 80%. Focuses on mattresses that make side sleeping comfortable enough to sustain all night, preventing supine rollback, with supporting roles for REM-phase cooling, shoulder pressure relief, and partner motion isolation. Clinically distinct from narcolepsy-associated sleep paralysis, PTSD nightmares, and NREM night terrors.",
   "author":{"@type":"Organization","name":"SleepWiseReviews"},
   "publisher":{"@type":"Organization","name":"SleepWiseReviews","logo":{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}},
   "datePublished":"2026-05-26",

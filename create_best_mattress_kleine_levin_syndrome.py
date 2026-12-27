@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for Kleine-Levin Syndrome (KLS) &mdash; rare episodic hypersomnia with 16&ndash;20 hours of sleep per day during episodes, pressure injury risk from multi-day immobility, temperature dysregulation during prolonged sleep episodes, and accelerated mattress wear from extended continuous use &mdash; distinct from narcolepsy (chronic, no full remission between attacks), idiopathic hypersomnia (persistent without discrete episodes), and depression-related hypersomnia (not associated with cognitive impairment or hyperphagia during sleep periods).",
+  "description":"Mattress picks for Kleine-Levin Syndrome (KLS) &mdash; rare episodic hypersomnia with 16&ndash;20 hours of sleep per day during episodes, pressure injury risk from multi-day immobility, temperature dysregulation during prolonged sleep episodes, and accelerated mattress wear from extended continuous use &mdash; distinct from narcolepsy (chronic, no full remission between attacks), idiopathic hypersomnia (persistent without discrete episodes), and depression-related hypersomnia (not associated with cognitive impairment or hyperphagia during sleep periods).",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

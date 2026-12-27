@@ -542,7 +542,7 @@ main{max-width:900px;margin:0 auto;padding:36px 20px 60px}
 </main>
 
 <footer class="site-footer">
-  <p>&copy; 2025 SleepWiseReviews &mdash; <a href="https://sleepwisereviews.com">Home</a> &bull; <a href="https://sleepwisereviews.com/posts/index.html">All Reviews</a></p>
+  <p>&copy; 2026 SleepWiseReviews &mdash; <a href="https://sleepwisereviews.com">Home</a> &bull; <a href="https://sleepwisereviews.com/posts/index.html">All Reviews</a></p>
   <p style="margin-top:8px;font-size:.78rem">SleepWiseReviews participates in the Amazon Services LLC Associates Program. Amazon and the Amazon logo are trademarks of Amazon.com, Inc.</p>
 </footer>
 

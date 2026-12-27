@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for burning mouth syndrome (BMS) &mdash; idiopathic or secondary oral burning and dysgeusia that worsens in the horizontal sleep position, with guidance on head elevation to reduce oral tissue congestion, pillow-face contact irritation, avoiding memory foam VOC off-gassing that aggravates oral mucosa, and dry air from CPAP therapy exacerbating burning &mdash; distinct from GERD esophageal reflux, TMJ jaw joint pain, trigeminal neuralgia episodic lancinating pain, and drug-induced dry mouth.",
+  "description":"Mattress picks for burning mouth syndrome (BMS) &mdash; idiopathic or secondary oral burning and dysgeusia that worsens in the horizontal sleep position, with guidance on head elevation to reduce oral tissue congestion, pillow-face contact irritation, avoiding memory foam VOC off-gassing that aggravates oral mucosa, and dry air from CPAP therapy exacerbating burning &mdash; distinct from GERD esophageal reflux, TMJ jaw joint pain, trigeminal neuralgia episodic lancinating pain, and drug-induced dry mouth.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",
