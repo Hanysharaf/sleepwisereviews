@@ -373,6 +373,8 @@ HTML = r"""<!DOCTYPE html>
 </body>
 </html>"""
 
+if os.path.exists(OUT):
+    raise SystemExit("Not written: %s exists and was edited by hand. This old template would overwrite it." % OUT)
 with open(OUT, 'w', encoding='utf-8') as f:
     f.write(HTML)
 print(f'Written: {OUT}')

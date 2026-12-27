@@ -215,6 +215,9 @@ header = '''<!DOCTYPE html>
 </body>
 </html>'''
 
+import os
+if os.path.exists('posts/best-mattress-seniors.html'):
+    raise SystemExit("Not written: %s exists and was edited by hand. This old template would overwrite it." % 'posts/best-mattress-seniors.html')
 with open('posts/best-mattress-seniors.html', 'w', encoding='utf-8') as f:
     f.write(header)
 print('Written: posts/best-mattress-seniors.html')

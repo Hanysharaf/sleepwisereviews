@@ -595,6 +595,9 @@ footer a{color:var(--muted)}
 </body>
 </html>'''
 
+import os
+if os.path.exists('posts/best-pillow-for-side-sleepers-shoulder-pain.html'):
+    raise SystemExit("Not written: %s exists and was edited by hand. This old template would overwrite it." % 'posts/best-pillow-for-side-sleepers-shoulder-pain.html')
 with open('posts/best-pillow-for-side-sleepers-shoulder-pain.html', 'w', encoding='utf-8') as f:
     f.write(html)
 print('Written: posts/best-pillow-for-side-sleepers-shoulder-pain.html')

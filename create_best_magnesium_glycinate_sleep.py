@@ -537,6 +537,8 @@ html = '''<!DOCTYPE html>
 </html>'''
 
 out_path = os.path.join(os.path.dirname(__file__), 'posts', 'best-magnesium-glycinate-sleep.html')
+if os.path.exists(out_path):
+    raise SystemExit("Not written: %s exists and was edited by hand. This old template would overwrite it." % out_path)
 with open(out_path, 'w', encoding='utf-8') as f:
     f.write(html)
 print(f'Written: {out_path}')
