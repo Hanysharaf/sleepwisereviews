@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for lower crossed syndrome (LCS) &mdash; a postural imbalance pattern with tight hip flexors and lumbar erectors and weak glutes and abdominals producing anterior pelvic tilt and lumbar hyperlordosis, with guidance on avoiding prone sleeping that worsens the lordotic curve, lumbar zoned support for supine sleeping, hip flexor decompression positioning, pillow under abdomen for prone sleepers who cannot change position, and morning lumbar stiffness management &mdash; distinct from sciatica radicular nerve compression, disc herniation structural failure, and non-specific general lower back pain.",
+  "description":"Mattress picks for lower crossed syndrome (LCS) &mdash; a postural imbalance pattern with tight hip flexors and lumbar erectors and weak glutes and abdominals producing anterior pelvic tilt and lumbar hyperlordosis, with guidance on avoiding prone sleeping that worsens the lordotic curve, lumbar zoned support for supine sleeping, hip flexor decompression positioning, pillow under abdomen for prone sleepers who cannot change position, and morning lumbar stiffness management &mdash; distinct from sciatica radicular nerve compression, disc herniation structural failure, and non-specific general lower back pain.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

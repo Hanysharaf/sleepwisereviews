@@ -11,7 +11,7 @@ html = '''<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"Best Mattress for Hip Labral Tear",
-  "description":"Expert-reviewed mattress picks for acetabular labral tear (hip labrum damage) &mdash; cartilaginous ring lining the acetabular socket &mdash; with guidance on avoiding deep hip flexion during sleep that loads the labral-acetabular junction, preventing mattress sinkage that drives femoral head anterior translation and worsens femoroacetabular impingement, managing side-lying position to protect the superior labrum from compression, and reducing overnight acetabular rim loading &mdash; distinct from hip osteoarthritis, avascular necrosis (osteonecrosis), trochanteric bursitis, and IT band syndrome.",
+  "description":"Mattress picks for acetabular labral tear (hip labrum damage) &mdash; cartilaginous ring lining the acetabular socket &mdash; with guidance on avoiding deep hip flexion during sleep that loads the labral-acetabular junction, preventing mattress sinkage that drives femoral head anterior translation and worsens femoroacetabular impingement, managing side-lying position to protect the superior labrum from compression, and reducing overnight acetabular rim loading &mdash; distinct from hip osteoarthritis, avascular necrosis (osteonecrosis), trochanteric bursitis, and IT band syndrome.",
   "author":{"@type":"Organization","name":"SleepWiseReviews"},
   "publisher":{"@type":"Organization","name":"SleepWiseReviews","logo":{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}},
   "datePublished":"2026-05-26",

@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for central sensitization focusing on CNS upregulation and amplified pain processing, full-body allodynia from surface contact, thermal dysregulation caused by amplified thermal stimuli, noise and vibration sensitivity during sleep, and avoiding foam heat-retention pressure-hot-spots &mdash; distinct from fibromyalgia-specific diagnostic criteria, CRPS regional pain, and general chronic pain management.",
+  "description":"Mattress picks for central sensitization focusing on CNS upregulation and amplified pain processing, full-body allodynia from surface contact, thermal dysregulation caused by amplified thermal stimuli, noise and vibration sensitivity during sleep, and avoiding foam heat-retention pressure-hot-spots &mdash; distinct from fibromyalgia-specific diagnostic criteria, CRPS regional pain, and general chronic pain management.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

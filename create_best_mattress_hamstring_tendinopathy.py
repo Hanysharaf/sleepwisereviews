@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for proximal hamstring tendinopathy (PHT) &mdash; ischial tuberosity origin inflammation from direct compression or overuse &mdash; with guidance on reducing ischial tuberosity pressure in supine sleeping, managing lateral sleeping hip flexion angle that loads the proximal tendon, avoiding deep hip flexion that compresses the origin, distributing ischial loading through mattress surface properties, and reducing morning gel-phenomenon stiffness &mdash; distinct from hamstring muscle strain (acute, muscle belly), sciatica (nerve root), and piriformis syndrome.",
+  "description":"Mattress picks for proximal hamstring tendinopathy (PHT) &mdash; ischial tuberosity origin inflammation from direct compression or overuse &mdash; with guidance on reducing ischial tuberosity pressure in supine sleeping, managing lateral sleeping hip flexion angle that loads the proximal tendon, avoiding deep hip flexion that compresses the origin, distributing ischial loading through mattress surface properties, and reducing morning gel-phenomenon stiffness &mdash; distinct from hamstring muscle strain (acute, muscle belly), sciatica (nerve root), and piriformis syndrome.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

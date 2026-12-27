@@ -156,7 +156,7 @@ html = '''<!DOCTYPE html>
 
 <div class="hero">
   <h1>Best Magnesium Glycinate for Sleep (2026)</h1>
-  <p class="sub">The most bioavailable magnesium form for sleep support — without the laxative effect. 7 expert-reviewed supplements for deep sleep, anxiety relief, and muscle relaxation.</p>
+  <p class="sub">The most bioavailable magnesium form for sleep support — without the laxative effect. 7 supplements for deep sleep, anxiety relief, and muscle relaxation.</p>
   <div class="badge-row">
     <span class="badge">7 Supplements Reviewed</span>
     <span class="badge">Updated May 2026</span>

@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for Periodic Limb Movement Disorder (PLMD) focusing on involuntary repetitive leg movements during sleep, motion isolation to prevent partner disturbance from repetitive kicks, leg and ankle pressure relief during cyclical limb movements, surface properties that minimize sleep fragmentation and arousals, and clear distinction from restless legs syndrome (urge-based, awake) and sleep apnea-related arousals.",
+  "description":"Mattress picks for Periodic Limb Movement Disorder (PLMD) focusing on involuntary repetitive leg movements during sleep, motion isolation to prevent partner disturbance from repetitive kicks, leg and ankle pressure relief during cyclical limb movements, surface properties that minimize sleep fragmentation and arousals, and clear distinction from restless legs syndrome (urge-based, awake) and sleep apnea-related arousals.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

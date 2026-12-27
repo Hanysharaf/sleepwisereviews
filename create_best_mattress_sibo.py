@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for SIBO (Small Intestinal Bacterial Overgrowth) focusing on left lateral sleep positioning to reduce gastric pressure on the small intestine, head elevation to minimize gas reflux into the esophagus, avoiding mattresses that create abdominal compression in prone sleeping, and managing bloating-triggered arousals that fragment sleep architecture &mdash; distinct from IBS (functional, no bacterial cause), GERD/acid reflux (esophageal), and Crohn&apos;s disease (transmural inflammation).",
+  "description":"Mattress picks for SIBO (Small Intestinal Bacterial Overgrowth) focusing on left lateral sleep positioning to reduce gastric pressure on the small intestine, head elevation to minimize gas reflux into the esophagus, avoiding mattresses that create abdominal compression in prone sleeping, and managing bloating-triggered arousals that fragment sleep architecture &mdash; distinct from IBS (functional, no bacterial cause), GERD/acid reflux (esophageal), and Crohn&apos;s disease (transmural inflammation).",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

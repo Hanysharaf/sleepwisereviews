@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for syringomyelia focusing on CSF pressure position-sensitivity, cervical and thoracic alignment to prevent syrinx enlargement, asymmetric pain and weakness pressure management, and central sensitization heat sensitivity.",
+  "description":"Mattress picks for syringomyelia focusing on CSF pressure position-sensitivity, cervical and thoracic alignment to prevent syrinx enlargement, asymmetric pain and weakness pressure management, and central sensitization heat sensitivity.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

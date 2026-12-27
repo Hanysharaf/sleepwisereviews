@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for arachnoiditis focusing on spinal membrane pathology, central sensitization pressure management, position intolerance cycling, heat sensitivity, and compatibility with SCS and intrathecal drug delivery systems.",
+  "description":"Mattress picks for arachnoiditis focusing on spinal membrane pathology, central sensitization pressure management, position intolerance cycling, heat sensitivity, and compatibility with SCS and intrathecal drug delivery systems.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

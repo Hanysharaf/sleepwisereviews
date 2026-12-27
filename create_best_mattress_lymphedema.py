@@ -23,7 +23,7 @@ html = """<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"Best Mattress for Lymphedema (2026)",
-  "description":"7 expert-reviewed mattress picks for primary and secondary lymphedema, focused on gravity-dependent lymphatic drainage, arm vs. leg elevation angles, compression garment surface compatibility, and overnight lymphatic flow optimization.",
+  "description":"7 mattress picks for primary and secondary lymphedema, focused on gravity-dependent lymphatic drainage, arm vs. leg elevation angles, compression garment surface compatibility, and overnight lymphatic flow optimization.",
   "author":{"@type":"Organization","name":"SleepWiseReviews"},
   "publisher":{"@type":"Organization","name":"SleepWiseReviews","logo":{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}},
   "datePublished":"2026-05-26",

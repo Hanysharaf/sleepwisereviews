@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for idiopathic hypersomnia &mdash; excessive daytime sleepiness with prolonged nocturnal and daytime sleep (10&ndash;12+ hours), severe sleep inertia and confusional arousal on waking, durable support for extended sleep duration, and avoiding deep-sinkage surfaces that trap the body and make safe standing on waking harder &mdash; distinct from narcolepsy type 1 (cataplexy, low CSF orexin), narcolepsy type 2 (no cataplexy but confirmed low orexin), and obstructive sleep apnea (EDS driven by respiratory arousal fragmentation).",
+  "description":"Mattress picks for idiopathic hypersomnia &mdash; excessive daytime sleepiness with prolonged nocturnal and daytime sleep (10&ndash;12+ hours), severe sleep inertia and confusional arousal on waking, durable support for extended sleep duration, and avoiding deep-sinkage surfaces that trap the body and make safe standing on waking harder &mdash; distinct from narcolepsy type 1 (cataplexy, low CSF orexin), narcolepsy type 2 (no cataplexy but confirmed low orexin), and obstructive sleep apnea (EDS driven by respiratory arousal fragmentation).",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

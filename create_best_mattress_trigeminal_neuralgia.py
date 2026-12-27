@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for trigeminal neuralgia focusing on facial contact pressure elimination, thermal-neutral sleep surfaces that avoid temperature-change triggers, back-sleep head elevation for V2/V3 branch decompression, and motion isolation for vibration-sensitive TN patients.",
+  "description":"Mattress picks for trigeminal neuralgia focusing on facial contact pressure elimination, thermal-neutral sleep surfaces that avoid temperature-change triggers, back-sleep head elevation for V2/V3 branch decompression, and motion isolation for vibration-sensitive TN patients.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

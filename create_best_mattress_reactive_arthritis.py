@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for reactive arthritis (formerly Reiter&rsquo;s syndrome) &mdash; post-infectious asymmetric oligoarthritis of the lower limbs triggered by GI or urogenital infection, with heel and ankle involvement, conjunctivitis and uveitis eye sensitivity to pillow and face pressure, lower back joint involvement, and heightened temperature sensitivity during active flares. Distinct from rheumatoid arthritis (symmetric, chronic autoimmune), psoriatic arthritis (skin-associated), and ankylosing spondylitis (axial dominant).",
+  "description":"Mattress picks for reactive arthritis (formerly Reiter&rsquo;s syndrome) &mdash; post-infectious asymmetric oligoarthritis of the lower limbs triggered by GI or urogenital infection, with heel and ankle involvement, conjunctivitis and uveitis eye sensitivity to pillow and face pressure, lower back joint involvement, and heightened temperature sensitivity during active flares. Distinct from rheumatoid arthritis (symmetric, chronic autoimmune), psoriatic arthritis (skin-associated), and ankylosing spondylitis (axial dominant).",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

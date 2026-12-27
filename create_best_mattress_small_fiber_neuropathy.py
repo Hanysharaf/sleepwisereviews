@@ -21,7 +21,7 @@ html = f"""<!DOCTYPE html>
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Best Mattress for Small Fiber Neuropathy (2026) &mdash; 7 Picks | SleepWiseReviews",
-  "description": "Expert-reviewed mattress picks for small fiber neuropathy focusing on sub-32 mmHg contact pressure, allodynia management, SFN distribution patterns, and autonomic temperature dysregulation.",
+  "description": "Mattress picks for small fiber neuropathy focusing on sub-32 mmHg contact pressure, allodynia management, SFN distribution patterns, and autonomic temperature dysregulation.",
   "author": {{"@type": "Organization", "name": "SleepWiseReviews"}},
   "publisher": {{"@type": "Organization", "name": "SleepWiseReviews", "logo": {{"@type": "ImageObject", "url": "https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished": "2026-05-26",

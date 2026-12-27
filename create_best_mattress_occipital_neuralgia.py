@@ -21,7 +21,7 @@ html = f"""<!DOCTYPE html>
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "{title}",
-  "description": "Expert-reviewed mattress picks for occipital neuralgia focusing on C2/C3 nerve compression at the skull base, cervical neutral alignment, pillow-neck interface pressure reduction, occipital nerve decompression, and side-sleeping temple contact management.",
+  "description": "Mattress picks for occipital neuralgia focusing on C2/C3 nerve compression at the skull base, cervical neutral alignment, pillow-neck interface pressure reduction, occipital nerve decompression, and side-sleeping temple contact management.",
   "author": {{"@type": "Organization", "name": "SleepWiseReviews"}},
   "publisher": {{"@type": "Organization", "name": "SleepWiseReviews", "logo": {{"@type": "ImageObject", "url": "https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished": "2026-05-26",

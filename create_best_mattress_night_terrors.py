@@ -22,7 +22,7 @@ html = '''<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"Best Mattress for Night Terrors (Sleep Terror Disorder) 2026",
-  "description":"Expert-reviewed mattress picks for night terrors (sleep terror disorder) &mdash; an NREM Stage 3 parasomnia. Focuses on deep sleep architecture optimization, motion isolation to protect partners during arousal episodes, low-profile bed frames for episode safety, and temperature regulation for slow-wave sleep. Clinically distinct from nightmares (REM-based), insomnia (sleep-onset disorder), and sleep apnea (respiratory arousal disorder).",
+  "description":"Mattress picks for night terrors (sleep terror disorder) &mdash; an NREM Stage 3 parasomnia. Focuses on deep sleep architecture optimization, motion isolation to protect partners during arousal episodes, low-profile bed frames for episode safety, and temperature regulation for slow-wave sleep. Clinically distinct from nightmares (REM-based), insomnia (sleep-onset disorder), and sleep apnea (respiratory arousal disorder).",
   "author":{"@type":"Organization","name":"SleepWiseReviews"},
   "publisher":{"@type":"Organization","name":"SleepWiseReviews","logo":{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}},
   "datePublished":"2026-05-26",

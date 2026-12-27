@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for hyperhidrosis focusing on excessive sweat production during sleep, moisture-wicking cover materials, open-cell foam airflow versus innerspring ventilation, temperature-neutral latex, phase-change material covers, long-term mattress hygiene, and humidity management strategies for pathological sweating distinct from menopause or hormonal triggers.",
+  "description":"Mattress picks for hyperhidrosis focusing on excessive sweat production during sleep, moisture-wicking cover materials, open-cell foam airflow versus innerspring ventilation, temperature-neutral latex, phase-change material covers, long-term mattress hygiene, and humidity management strategies for pathological sweating distinct from menopause or hormonal triggers.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

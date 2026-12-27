@@ -24,7 +24,7 @@ HTML = r"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"Best Mattress for Ankle Fracture Recovery",
-  "description":"Expert-reviewed mattress picks for ankle fracture recovery &mdash; bimalleolar, trimalleolar, and lateral malleolus fractures &mdash; with clinical guidance on boot and cast accommodation on the mattress surface, ankle elevation 15&ndash;20 degrees for periarticular edema control, non-weight-bearing crutch transfer safety from the bed edge, and preventing ankle plantarflexion during sleep. Distinct from Achilles tendon rupture (separate guide), Achilles tendinopathy (separate guide), and tarsal tunnel syndrome (separate guide).",
+  "description":"Mattress picks for ankle fracture recovery &mdash; bimalleolar, trimalleolar, and lateral malleolus fractures &mdash; with clinical guidance on boot and cast accommodation on the mattress surface, ankle elevation 15&ndash;20 degrees for periarticular edema control, non-weight-bearing crutch transfer safety from the bed edge, and preventing ankle plantarflexion during sleep. Distinct from Achilles tendon rupture (separate guide), Achilles tendinopathy (separate guide), and tarsal tunnel syndrome (separate guide).",
   "author":{"@type":"Organization","name":"SleepWiseReviews"},
   "publisher":{"@type":"Organization","name":"SleepWiseReviews","logo":{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}},
   "datePublished":"2026-05-26",

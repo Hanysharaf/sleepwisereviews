@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for golfer's elbow (medial epicondylitis) focusing on medial epicondyle decompression, forearm-pronation prevention, and sleep position management across the full treatment arc.",
+  "description":"Mattress picks for golfer's elbow (medial epicondylitis) focusing on medial epicondyle decompression, forearm-pronation prevention, and sleep position management across the full treatment arc.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",
