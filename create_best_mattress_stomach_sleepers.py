@@ -3,22 +3,22 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Mattress for Stomach Sleepers 2025: 7 Picks for Spine Alignment | SleepWise Reviews</title>
+  <title>Best Mattress for Stomach Sleepers: 7 Picks for Spine Alignment | SleepWise Reviews</title>
   <meta name="description" content="Stomach sleeping stresses the lumbar spine. We tested 7 mattresses for firm support that prevents hip sinking -- the #1 cause of back pain for stomach sleepers.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-stomach-sleepers.html">
-  <meta property="og:title" content="Best Mattress for Stomach Sleepers 2025: 7 Picks for Spine Alignment">
+  <meta property="og:title" content="Best Mattress for Stomach Sleepers: 7 Picks for Spine Alignment">
   <meta property="og:description" content="Stomach sleeping stresses the lumbar spine. We tested 7 mattresses for firm support that prevents hip sinking -- the #1 cause of back pain for stomach sleepers.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-stomach-sleepers.html">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Mattress for Stomach Sleepers 2025: 7 Picks for Spine Alignment">
+  <meta name="twitter:title" content="Best Mattress for Stomach Sleepers: 7 Picks for Spine Alignment">
   <meta name="twitter:description" content="Stomach sleeping stresses the lumbar spine. We tested 7 mattresses for firm support that prevents hip sinking.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Best Mattress for Stomach Sleepers 2025: 7 Picks for Spine Alignment",
+    "headline": "Best Mattress for Stomach Sleepers: 7 Picks for Spine Alignment",
     "description": "Stomach sleeping stresses the lumbar spine. We tested 7 mattresses for firm support that prevents hip sinking -- the number one cause of back pain for stomach sleepers.",
     "url": "https://sleepwisereviews.com/posts/best-mattress-stomach-sleepers.html",
     "datePublished": "2025-05-25",
@@ -34,7 +34,7 @@ html = '''<!DOCTYPE html>
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
       {"@type": "ListItem", "position": 2, "name": "Sleep Positions", "item": "https://sleepwisereviews.com/posts/index.html#positions"},
-      {"@type": "ListItem", "position": 3, "name": "Best Mattress for Stomach Sleepers 2025", "item": "https://sleepwisereviews.com/posts/best-mattress-stomach-sleepers.html"}
+      {"@type": "ListItem", "position": 3, "name": "Best Mattress for Stomach Sleepers", "item": "https://sleepwisereviews.com/posts/best-mattress-stomach-sleepers.html"}
     ]
   }
   </script>
@@ -42,7 +42,7 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Best Mattresses for Stomach Sleepers 2025",
+    "name": "Best Mattresses for Stomach Sleepers",
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Saatva Classic Firm"},
@@ -171,12 +171,12 @@ html = '''<!DOCTYPE html>
 <div class="breadcrumb">
   <a href="https://sleepwisereviews.com">Home</a> &rsaquo;
   <a href="https://sleepwisereviews.com/posts/index.html">Reviews</a> &rsaquo;
-  Best Mattress for Stomach Sleepers 2025
+  Best Mattress for Stomach Sleepers
 </div>
 
 <div class="hero">
   <div class="badge">Sleep Positions</div>
-  <h1>Best Mattress for Stomach Sleepers 2025: 7 Picks for Spine Alignment</h1>
+  <h1>Best Mattress for Stomach Sleepers: 7 Picks for Spine Alignment</h1>
   <p class="subtitle">Stomach sleeping hyperextends the lumbar spine when hips sink. We tested 7 mattresses that keep hips level and your back pain-free.</p>
   <div class="meta">
     <span>Updated May 2025</span>

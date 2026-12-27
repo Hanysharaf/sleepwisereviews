@@ -3,15 +3,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Hot Sleepers 2025 — Cooling Mattresses That Actually Work</title>
+<title>Best Mattress for Hot Sleepers — Cooling Mattresses That Actually Work</title>
 <meta name="description" content="Hot sleepers need a mattress that actively dissipates body heat — not just one that claims to be cool. We tested 7 top cooling mattresses and ranked them on real temperature performance, materials, and sleep quality for warm sleepers.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-hot-sleepers.html">
-<meta property="og:title" content="Best Mattress for Hot Sleepers 2025 — Cooling Mattresses That Actually Work">
+<meta property="og:title" content="Best Mattress for Hot Sleepers — Cooling Mattresses That Actually Work">
 <meta property="og:description" content="7 cooling mattresses ranked on real temperature performance for hot sleepers.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-hot-sleepers.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Hot Sleepers 2025">
+<meta name="twitter:title" content="Best Mattress for Hot Sleepers">
 <meta name="twitter:description" content="7 cooling mattresses tested — ranked for hot sleepers who wake up sweating.">
 <script type="application/ld+json">
 {
@@ -19,7 +19,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Hot Sleepers 2025 — Cooling Mattresses That Actually Work",
+      "headline": "Best Mattress for Hot Sleepers — Cooling Mattresses That Actually Work",
       "description": "Cooling mattress rankings for hot sleepers based on real temperature performance.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-hot-sleepers.html",
       "datePublished": "2025-01-01",
@@ -148,7 +148,7 @@ html = """<!DOCTYPE html>
 <div class="container">
 
 <span class="badge">Health Conditions</span>
-<h1>Best Mattress for Hot Sleepers 2025 — Cooling Mattresses That Actually Work</h1>
+<h1>Best Mattress for Hot Sleepers — Cooling Mattresses That Actually Work</h1>
 <p class="subtitle">Most "cooling" mattresses are just regular mattresses with a thin gel layer and a marketing claim. We cut through the noise and tested 7 mattresses on actual temperature performance — measuring surface temperature, heat dissipation, and how cool they run through the night.</p>
 
 <div class="toc">

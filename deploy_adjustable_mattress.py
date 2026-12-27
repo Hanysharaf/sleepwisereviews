@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-mattress-couples-diff
 card = (
     '        <a class="article-card" href="posts/best-adjustable-mattress.html">\n'
     '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-    '          <h3>Best Adjustable Mattress 2025</h3>\n'
+    '          <h3>Best Adjustable Mattress: 7 Top Picks for Sleep</h3>\n'
     '          <p>Fixed firmness never works for everyone. 7 adjustable mattresses ranked by customization range, smart features, and durability. Sleep Number i8, Saatva Solaire, Tempur-Ergo tested.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

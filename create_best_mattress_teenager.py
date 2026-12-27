@@ -6,15 +6,15 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Teenagers 2025 &mdash; 7 Picks for Growing Bodies, Bunk Beds &amp; Tight Budgets | SleepWise Reviews</title>
+<title>Best Mattress for Teenagers &mdash; 7 Picks for Growing Bodies, Bunk Beds &amp; Tight Budgets | SleepWise Reviews</title>
 <meta name="description" content="7 mattresses for teenagers -- spinal development support, bunk bed compatibility guide, twin vs full size decision, and a teen sleep science breakdown. Picks for every budget.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-teenager.html">
-<meta property="og:title" content="Best Mattress for Teenagers 2025 &mdash; 7 Picks for Growing Bodies, Bunk Beds &amp; Budgets">
+<meta property="og:title" content="Best Mattress for Teenagers &mdash; 7 Picks for Growing Bodies, Bunk Beds &amp; Budgets">
 <meta property="og:description" content="7 mattresses for teens -- spinal development, bunk bed compatibility, twin vs full guide, and teen sleep science. Every budget covered.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-teenager.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Teenagers 2025 -- 7 Picks">
+<meta name="twitter:title" content="Best Mattress for Teenagers -- 7 Picks">
 <meta name="twitter:description" content="7 mattresses for teens -- growing body support, bunk bed guide, twin vs full, every budget.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Teenagers 2025 -- 7 Picks for Growing Bodies, Bunk Beds and Tight Budgets",
+      "headline": "Best Mattress for Teenagers -- 7 Picks for Growing Bodies, Bunk Beds and Tight Budgets",
       "description": "7 mattresses for teenagers with spinal development guide, bunk bed compatibility table, size decision guide, and teen sleep science.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-teenager.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Teenagers 2025",
+      "name": "Best Mattresses for Teenagers",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic Twin/Full", "url": "https://www.amazon.com/s?k=Saatva+Classic+mattress+twin&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Purple Restore Hybrid", "url": "https://www.amazon.com/s?k=Purple+Restore+Hybrid+mattress+twin&tag=sleepwiserevi-20"},
@@ -151,7 +151,7 @@ footer a{color:var(--gold);text-decoration:none}
 
 <div class="hero">
   <span class="cat-badge">Life Stages</span>
-  <h1>Best Mattress for Teenagers 2025 &mdash; 7 Picks for Growing Bodies, Bunk Beds &amp; Tight Budgets</h1>
+  <h1>Best Mattress for Teenagers &mdash; 7 Picks for Growing Bodies, Bunk Beds &amp; Tight Budgets</h1>
   <p class="subtitle">Spinal development support for the critical 13&ndash;18 age window, bunk bed thickness safety guide, size decision table, and picks for every budget. Because teenagers need 8&ndash;10 hours and they&rsquo;re not getting it on a worn-out kids mattress.</p>
 
   <div class="toc">

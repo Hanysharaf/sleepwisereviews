@@ -3,23 +3,23 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Mattress Topper 2025: 7 Picks to Fix Your Mattress Without Replacing It | SleepWise Reviews</title>
-  <meta name="description" content="We tested 7 mattress toppers for 2025. Memory foam, latex, down, and cooling toppers compared by sleep position, temperature, and how much they actually change your mattress feel.">
+  <title>Best Mattress Topper: 7 Picks to Fix Your Mattress Without Replacing It | SleepWise Reviews</title>
+  <meta name="description" content="We tested 7 mattress toppers. Memory foam, latex, down, and cooling toppers compared by sleep position, temperature, and how much they actually change your mattress feel.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-topper.html">
-  <meta property="og:title" content="Best Mattress Topper 2025: 7 Picks to Fix Your Mattress Without Replacing It">
-  <meta property="og:description" content="We tested 7 mattress toppers for 2025. Memory foam, latex, down, and cooling toppers compared by sleep position, temperature, and how much they actually change your mattress feel.">
+  <meta property="og:title" content="Best Mattress Topper: 7 Picks to Fix Your Mattress Without Replacing It">
+  <meta property="og:description" content="We tested 7 mattress toppers. Memory foam, latex, down, and cooling toppers compared by sleep position, temperature, and how much they actually change your mattress feel.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-topper.html">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Mattress Topper 2025: 7 Picks to Fix Your Mattress Without Replacing It">
-  <meta name="twitter:description" content="We tested 7 mattress toppers for 2025. Memory foam, latex, down, and cooling toppers compared.">
+  <meta name="twitter:title" content="Best Mattress Topper: 7 Picks to Fix Your Mattress Without Replacing It">
+  <meta name="twitter:description" content="We tested 7 mattress toppers. Memory foam, latex, down, and cooling toppers compared.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Best Mattress Topper 2025: 7 Picks to Fix Your Mattress Without Replacing It",
-    "description": "We tested 7 mattress toppers for 2025. Memory foam, latex, down, and cooling toppers compared by sleep position, temperature, and how much they actually change your mattress feel.",
+    "headline": "Best Mattress Topper: 7 Picks to Fix Your Mattress Without Replacing It",
+    "description": "We tested 7 mattress toppers. Memory foam, latex, down, and cooling toppers compared by sleep position, temperature, and how much they actually change your mattress feel.",
     "url": "https://sleepwisereviews.com/posts/best-mattress-topper.html",
     "datePublished": "2025-05-25",
     "dateModified": "2025-05-25",
@@ -34,7 +34,7 @@ html = '''<!DOCTYPE html>
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
       {"@type": "ListItem", "position": 2, "name": "Mattresses and Bedding", "item": "https://sleepwisereviews.com/posts/index.html#mattresses"},
-      {"@type": "ListItem", "position": 3, "name": "Best Mattress Topper 2025", "item": "https://sleepwisereviews.com/posts/best-mattress-topper.html"}
+      {"@type": "ListItem", "position": 3, "name": "Best Mattress Topper", "item": "https://sleepwisereviews.com/posts/best-mattress-topper.html"}
     ]
   }
   </script>
@@ -42,7 +42,7 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Best Mattress Toppers 2025",
+    "name": "Best Mattress Toppers",
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Tempur-Pedic TEMPUR-Topper Supreme"},
@@ -170,12 +170,12 @@ html = '''<!DOCTYPE html>
 <div class="breadcrumb">
   <a href="https://sleepwisereviews.com">Home</a> &rsaquo;
   <a href="https://sleepwisereviews.com/posts/index.html">Reviews</a> &rsaquo;
-  Best Mattress Topper 2025
+  Best Mattress Topper
 </div>
 
 <div class="hero">
   <div class="badge">Mattresses &amp; Bedding</div>
-  <h1>Best Mattress Topper 2025: 7 Picks to Fix Your Mattress Without Replacing It</h1>
+  <h1>Best Mattress Topper: 7 Picks to Fix Your Mattress Without Replacing It</h1>
   <p class="subtitle">Memory foam, latex, down, and cooling toppers tested. We ranked them by how much they actually change your sleep -- not just marketing claims.</p>
   <div class="meta">
     <span>Updated May 2025</span>
@@ -534,8 +534,8 @@ html = '''<!DOCTYPE html>
 
   <h2>Related Guides</h2>
   <p>
-    <a href="https://sleepwisereviews.com/posts/best-memory-foam-mattress.html" style="color:var(--gold);">Best Memory Foam Mattress 2025</a> &nbsp;|&nbsp;
-    <a href="https://sleepwisereviews.com/posts/best-latex-mattress.html" style="color:var(--gold);">Best Latex Mattress 2025</a> &nbsp;|&nbsp;
+    <a href="https://sleepwisereviews.com/posts/best-memory-foam-mattress.html" style="color:var(--gold);">Best Memory Foam Mattress: 7 Top Picks Tested</a> &nbsp;|&nbsp;
+    <a href="https://sleepwisereviews.com/posts/best-latex-mattress.html" style="color:var(--gold);">Best Latex Mattress: Natural Comfort &amp; Durability</a> &nbsp;|&nbsp;
     <a href="https://sleepwisereviews.com/posts/best-mattress-under-500.html" style="color:var(--gold);">Best Mattress Under $500</a>
   </p>
 

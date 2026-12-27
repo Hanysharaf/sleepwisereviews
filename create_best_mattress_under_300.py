@@ -3,22 +3,22 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Mattress Under $300 (2025): 7 Picks That Don't Suck | SleepWise Reviews</title>
+  <title>Best Mattress Under $300: 7 Picks That Don't Suck | SleepWise Reviews</title>
   <meta name="description" content="We found 7 mattresses under $300 that actually hold up. Budget doesn't mean bad -- if you know what to look for. Our picks for every sleep position under $300.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-under-300.html">
-  <meta property="og:title" content="Best Mattress Under $300 (2025): 7 Picks That Don't Suck">
+  <meta property="og:title" content="Best Mattress Under $300: 7 Picks That Don't Suck">
   <meta property="og:description" content="We found 7 mattresses under $300 that actually hold up. Budget doesn't mean bad -- if you know what to look for.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-under-300.html">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Mattress Under $300 (2025): 7 Picks That Don't Suck">
+  <meta name="twitter:title" content="Best Mattress Under $300: 7 Picks That Don't Suck">
   <meta name="twitter:description" content="We found 7 mattresses under $300 that actually hold up. Budget doesn't mean bad -- if you know what to look for.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Best Mattress Under $300 (2025): 7 Picks That Don't Suck",
+    "headline": "Best Mattress Under $300: 7 Picks That Don't Suck",
     "description": "We found 7 mattresses under $300 that actually hold up. Budget doesn't mean bad -- if you know what to look for. Our picks for every sleep position under $300.",
     "url": "https://sleepwisereviews.com/posts/best-mattress-under-300.html",
     "datePublished": "2025-05-25",
@@ -34,7 +34,7 @@ html = '''<!DOCTYPE html>
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
       {"@type": "ListItem", "position": 2, "name": "Budget Guides", "item": "https://sleepwisereviews.com/posts/index.html#budget"},
-      {"@type": "ListItem", "position": 3, "name": "Best Mattress Under $300 2025", "item": "https://sleepwisereviews.com/posts/best-mattress-under-300.html"}
+      {"@type": "ListItem", "position": 3, "name": "Best Mattress Under $300", "item": "https://sleepwisereviews.com/posts/best-mattress-under-300.html"}
     ]
   }
   </script>
@@ -42,7 +42,7 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Best Mattresses Under $300 2025",
+    "name": "Best Mattresses Under $300",
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Zinus Green Tea Memory Foam 12 Inch"},
@@ -167,12 +167,12 @@ html = '''<!DOCTYPE html>
 <div class="breadcrumb">
   <a href="https://sleepwisereviews.com">Home</a> &rsaquo;
   <a href="https://sleepwisereviews.com/posts/index.html">Reviews</a> &rsaquo;
-  Best Mattress Under $300 2025
+  Best Mattress Under $300
 </div>
 
 <div class="hero">
   <div class="badge">Budget Guide</div>
-  <h1>Best Mattress Under $300 (2025): 7 Picks That Don't Suck</h1>
+  <h1>Best Mattress Under $300: 7 Picks That Don't Suck</h1>
   <p class="subtitle">Budget does not mean bad -- if you know what to look for. We found 7 mattresses under $300 that actually hold up for real use.</p>
   <div class="meta">
     <span>Updated May 2025</span>
@@ -514,7 +514,7 @@ html = '''<!DOCTYPE html>
   <p>
     <a href="https://sleepwisereviews.com/posts/best-mattress-under-500.html" style="color:var(--gold);">Best Mattress Under $500</a> &nbsp;|&nbsp;
     <a href="https://sleepwisereviews.com/posts/best-mattress-under-1000.html" style="color:var(--gold);">Best Mattress Under $1,000</a> &nbsp;|&nbsp;
-    <a href="https://sleepwisereviews.com/posts/best-memory-foam-mattress.html" style="color:var(--gold);">Best Memory Foam Mattress 2025</a>
+    <a href="https://sleepwisereviews.com/posts/best-memory-foam-mattress.html" style="color:var(--gold);">Best Memory Foam Mattress: 7 Top Picks Tested</a>
   </p>
 
   <div class="faq-section" id="faq">

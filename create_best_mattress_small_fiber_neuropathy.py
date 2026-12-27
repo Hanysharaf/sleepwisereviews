@@ -372,7 +372,7 @@ html = f"""<!DOCTYPE html>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
 <li><a href="/posts/best-mattress-dysautonomia.html">Best Mattress for Dysautonomia 2026</a></li>
 <li><a href="/posts/best-mattress-sibo.html">Best Mattress for SIBO (Small Intestinal Bacterial Overgrowth)</a></li>
-<li><a href="/posts/best-mattress-sjogrens-syndrome.html">Best Mattress for Sjogren's Syndrome (2025): 7 Picks for Dry Eyes, Joint Pain &amp; Fatigue Sleep</a></li>
+<li><a href="/posts/best-mattress-sjogrens-syndrome.html">Best Mattress for Sjogren&#x27;s Syndrome: 7 Picks</a></li>
 </ul>
 </div>
 <footer>

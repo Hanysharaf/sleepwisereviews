@@ -462,7 +462,7 @@ html = f'''<!DOCTYPE html>
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/mattresses-bedding.html">Mattresses &amp; Bedding</a></li>
 <li><a href="/posts/best-mattress-for-seniors.html">Best Mattresses for Seniors (2026): Arthritis Relief, Easy Entry & Long-Term Support</a></li>
-<li><a href="/posts/best-mattress-topper-memory-foam.html">Best Memory Foam Mattress Toppers 2025 - Pressure Relief</a></li>
+<li><a href="/posts/best-mattress-topper-memory-foam.html">Best Memory Foam Mattress Toppers - Pressure Relief</a></li>
 <li><a href="/posts/best-mattress-patellofemoral-syndrome.html">Best Mattress for Patellofemoral Syndrome (2026)</a></li>
 </ul>
 </main>

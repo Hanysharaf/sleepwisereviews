@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-adjustable-mattress.h
 card = (
     '        <a class="article-card" href="posts/best-mattress-petite-side-sleepers.html">\n'
     '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-    '          <h3>Best Mattress for Petite Side Sleepers 2025</h3>\n'
+    '          <h3>Best Mattress for Petite Side Sleepers: 7 Top Picks</h3>\n'
     '          <p>Under 130 lbs? Standard mattresses feel too firm on your shoulders and hips. 7 soft-to-medium picks calibrated for lighter bodies and side sleeper pressure relief. Helix, Nectar, Purple tested.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

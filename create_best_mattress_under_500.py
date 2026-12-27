@@ -3,13 +3,13 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress Under $500 in 2025: 7 Tested Budget Picks That Actually Deliver</title>
+<title>Best Mattress Under $500: 7 Tested Budget Picks That Actually Deliver</title>
 <meta name="description" content="You can get a genuinely good mattress under $500 -- if you know where to look. We tested 7 budget mattresses for support, comfort, and durability. Our top pick: Nectar Original.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-under-500.html">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Best Mattress Under $500 in 2025: 7 Tested Budget Picks That Actually Deliver">
+<meta property="og:title" content="Best Mattress Under $500: 7 Tested Budget Picks That Actually Deliver">
 <meta property="og:description" content="7 mattresses under $500 ranked by support, durability, and value. No gimmicks -- just honest picks for budget shoppers.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-under-500.html">
 <meta property="og:type" content="article">
@@ -17,7 +17,7 @@ html = '''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress Under $500 in 2025: 7 Tested Budget Picks">
+<meta name="twitter:title" content="Best Mattress Under $500: 7 Tested Budget Picks">
 <meta name="twitter:description" content="7 genuinely good mattresses under $500. Ranked for support, comfort durability, and value. No gimmicks, honest picks.">
 
 <!-- JSON-LD Structured Data -->
@@ -27,7 +27,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress Under $500 in 2025: 7 Tested Budget Picks That Actually Deliver",
+      "headline": "Best Mattress Under $500: 7 Tested Budget Picks That Actually Deliver",
       "description": "You can get a genuinely good mattress under $500. 7 tested for support, comfort, and durability. Honest budget picks.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-under-500.html",
       "datePublished": "2025-05-01",
@@ -45,7 +45,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses Under $500 in 2025",
+      "name": "Best Mattresses Under $500",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Nectar Original", "url": "https://www.amazon.com/s?k=Nectar+Original+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Tuft and Needle Original", "url": "https://www.amazon.com/s?k=Tuft+and+Needle+Original+mattress&tag=sleepwiserevi-20"},
@@ -208,7 +208,7 @@ html = '''<!DOCTYPE html>
 
 <section class="hero">
   <div class="hero-badge">Budget Guide</div>
-  <h1>Best Mattress Under $500 in 2025: 7 Tested Budget Picks That Actually Deliver</h1>
+  <h1>Best Mattress Under $500: 7 Tested Budget Picks That Actually Deliver</h1>
   <p class="sub">Most mattresses under $500 cut corners in ways you will not notice for 2 years. These 7 do not. Ranked by support quality, foam density, and real-world durability.</p>
   <div class="hero-meta">
     <span>7 Products Reviewed</span>

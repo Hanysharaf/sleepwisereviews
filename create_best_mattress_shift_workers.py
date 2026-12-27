@@ -6,15 +6,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Shift Workers 2025 — 7 Picks for Day Sleeping &amp; Circadian Recovery</title>
-<meta name="description" content="Best mattresses for shift workers 2025. 7 expert picks for day sleeping, circadian disruption, heat management, and motion isolation when partners and households are active.">
+<title>Best Mattress for Shift Workers — 7 Picks for Day Sleeping &amp; Circadian Recovery</title>
+<meta name="description" content="Best mattresses for shift workers. 7 expert picks for day sleeping, circadian disruption, heat management, and motion isolation when partners and households are active.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-shift-workers.html">
-<meta property="og:title" content="Best Mattress for Shift Workers 2025 — 7 Picks for Day Sleep Quality">
+<meta property="og:title" content="Best Mattress for Shift Workers — 7 Picks for Day Sleep Quality">
 <meta property="og:description" content="Shift workers sleep when the world is awake and awake when others sleep. These 7 mattresses address daytime heat, household noise transmission, and circadian rhythm recovery.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-shift-workers.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Shift Workers 2025">
+<meta name="twitter:title" content="Best Mattress for Shift Workers">
 <meta name="twitter:description" content="7 mattress picks for shift workers — daytime cooling, motion isolation, circadian disruption guide.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Shift Workers 2025",
+      "headline": "Best Mattress for Shift Workers",
       "description": "Expert mattress picks for shift workers: daytime heat management, motion isolation from household activity, and circadian rhythm recovery strategies.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-shift-workers.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Shift Workers 2025",
+      "name": "Best Mattresses for Shift Workers",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Purple Restore Hybrid — Best Overall for Shift Workers"},
         {"@type": "ListItem", "position": 2, "name": "Tempur-Pedic TEMPUR-breeze — Best for Day Sleep Heat"},
@@ -148,7 +148,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <body>
 <header>
   <span class="badge">Lifestyle</span>
-  <h1>Best Mattress for Shift Workers 2025</h1>
+  <h1>Best Mattress for Shift Workers</h1>
   <p class="subtitle">7 expert picks for night nurses, first responders, factory workers, and anyone who sleeps when the world is awake &mdash; daytime cooling, household motion isolation, and circadian recovery guide.</p>
   <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 </header>

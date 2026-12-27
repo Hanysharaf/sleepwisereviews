@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-full-size-mattress.ht
 card = (
     '        <a class="article-card" href="posts/best-mattress-heavy-side-sleepers.html">\n'
     '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-    '          <h3>Best Mattress for Heavy Side Sleepers 2025</h3>\n'
+    '          <h3>Best Mattress for Heavy Side Sleepers: 7 Top Picks</h3>\n'
     '          <p>Heavy side sleepers (230-300+ lbs) need deep pressure relief AND strong support. 7 mattresses ranked by weight capacity, pressure zones, and durability. WinkBed Plus, Nolah, Big Fig tested.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

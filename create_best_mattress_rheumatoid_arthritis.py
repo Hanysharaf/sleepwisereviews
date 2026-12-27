@@ -6,15 +6,15 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Rheumatoid Arthritis 2025 &mdash; 7 Picks for RA Flares, Morning Stiffness &amp; Systemic Inflammation | SleepWise Reviews</title>
+<title>Best Mattress for Rheumatoid Arthritis &mdash; 7 Picks for RA Flares, Morning Stiffness &amp; Systemic Inflammation | SleepWise Reviews</title>
 <meta name="description" content="7 mattresses for rheumatoid arthritis (RA) -- pressure relief for inflamed joints, cooling for systemic inflammation, edge support for flare-day fatigue. RA vs OA guide included.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-rheumatoid-arthritis.html">
-<meta property="og:title" content="Best Mattress for Rheumatoid Arthritis 2025 &mdash; 7 Picks for RA Flares &amp; Morning Stiffness">
+<meta property="og:title" content="Best Mattress for Rheumatoid Arthritis &mdash; 7 Picks for RA Flares &amp; Morning Stiffness">
 <meta property="og:description" content="7 mattresses for RA -- pressure relief, cooling for inflammation, edge support for fatigue. RA vs OA guide and flare phase table included.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-rheumatoid-arthritis.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Rheumatoid Arthritis 2025 -- 7 RA Picks">
+<meta name="twitter:title" content="Best Mattress for Rheumatoid Arthritis -- 7 RA Picks">
 <meta name="twitter:description" content="7 mattresses for RA -- pressure relief, systemic inflammation cooling, edge support. RA vs OA guide inside.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Rheumatoid Arthritis 2025 -- 7 Picks for RA Flares, Morning Stiffness and Systemic Inflammation",
+      "headline": "Best Mattress for Rheumatoid Arthritis -- 7 Picks for RA Flares, Morning Stiffness and Systemic Inflammation",
       "description": "7 mattresses for rheumatoid arthritis with RA vs OA comparison, flare phase guide, joint distribution table, and sleep position recommendations.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-rheumatoid-arthritis.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Rheumatoid Arthritis 2025",
+      "name": "Best Mattresses for Rheumatoid Arthritis",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Purple Restore Hybrid Soft", "url": "https://www.amazon.com/s?k=Purple+Restore+Hybrid+Soft+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Tempur-Pedic TEMPUR-ProAdapt Soft", "url": "https://www.amazon.com/s?k=Tempur-Pedic+TEMPUR-ProAdapt+Soft+mattress&tag=sleepwiserevi-20"},
@@ -148,7 +148,7 @@ footer a{color:var(--gold);text-decoration:none}
 
 <div class="hero">
   <span class="cat-badge">Health Conditions</span>
-  <h1>Best Mattress for Rheumatoid Arthritis 2025 &mdash; 7 Picks for RA Flares, Morning Stiffness &amp; Systemic Inflammation</h1>
+  <h1>Best Mattress for Rheumatoid Arthritis &mdash; 7 Picks for RA Flares, Morning Stiffness &amp; Systemic Inflammation</h1>
   <p class="subtitle">RA is not OA. Systemic inflammation, multi-joint involvement, and the 90-minute morning stiffness cycle require a different mattress strategy. Pressure relief, cooling, and repositioning ease &mdash; all three at once.</p>
 
   <div class="toc">

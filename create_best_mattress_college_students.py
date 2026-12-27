@@ -3,16 +3,16 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for College Students 2025: 7 Dorm-Ready Picks Under $500</title>
+<title>Best Mattress for College Students: 7 Dorm-Ready Picks Under $500</title>
 <meta name="description" content="Shopping for a college dorm mattress? We tested 7 Twin XL mattresses for dorm size, budget, portability, and quality sleep during finals season. Tuft & Needle, Zinus, Casper reviewed.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-college-students.html">
-<meta property="og:title" content="Best Mattress for College Students 2025: 7 Dorm-Ready Picks Under $500">
+<meta property="og:title" content="Best Mattress for College Students: 7 Dorm-Ready Picks Under $500">
 <meta property="og:description" content="Shopping for a college dorm mattress? We tested 7 Twin XL mattresses for dorm size, budget, portability, and quality sleep during finals season.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-college-students.html">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for College Students 2025: 7 Dorm-Ready Picks Under $500">
+<meta name="twitter:title" content="Best Mattress for College Students: 7 Dorm-Ready Picks Under $500">
 <meta name="twitter:description" content="7 Twin XL mattresses tested for dorm size, budget, and quality sleep during finals season.">
 <script type="application/ld+json">
 {
@@ -20,7 +20,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for College Students 2025: 7 Dorm-Ready Picks Under $500",
+      "headline": "Best Mattress for College Students: 7 Dorm-Ready Picks Under $500",
       "description": "Shopping for a college dorm mattress? We tested 7 Twin XL mattresses for dorm size, budget, portability, and quality sleep during finals season.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-college-students.html",
       "datePublished": "2025-05-01",
@@ -38,7 +38,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best College Dorm Mattresses 2025",
+      "name": "Best College Dorm Mattresses",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Tuft & Needle Original Twin XL — Best Overall College Mattress"},
         {"@type": "ListItem", "position": 2, "name": "Casper Original Twin XL — Best Premium Dorm Mattress"},
@@ -165,7 +165,7 @@ footer a{color:var(--muted)}
 <main class="container">
 <section class="hero">
 <div class="badge">Life Stages</div>
-<h1>Best Mattress for College Students 2025: 7 Dorm-Ready Picks Under $500</h1>
+<h1>Best Mattress for College Students: 7 Dorm-Ready Picks Under $500</h1>
 <p class="lead">College students lose 1-2 hours of sleep per night on average compared to their recommended amount. The dorm mattress is a major contributor. We tested 7 Twin XL mattresses specifically for dorm use — balancing budget, bed-in-a-box convenience, and quality that actually holds up for four years.</p>
 <div class="update-bar"><strong>Last updated:</strong> May 2025 &nbsp;|&nbsp; <strong>Mattresses reviewed:</strong> 7 &nbsp;|&nbsp; <strong>Price range:</strong> $179 to $595</div>
 </section>

@@ -3,15 +3,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Restless Sleepers 2025 — Motion Isolation &amp; Partner-Friendly Picks</title>
+<title>Best Mattress for Restless Sleepers — Motion Isolation &amp; Partner-Friendly Picks</title>
 <meta name="description" content="Restless sleepers need a mattress that absorbs movement so their partner can sleep undisturbed. We tested 7 top picks for motion isolation, pressure relief for combination sleepers, and durability under constant position changes.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-restless-sleeper.html">
-<meta property="og:title" content="Best Mattress for Restless Sleepers 2025 — Motion Isolation &amp; Partner-Friendly Picks">
+<meta property="og:title" content="Best Mattress for Restless Sleepers — Motion Isolation &amp; Partner-Friendly Picks">
 <meta property="og:description" content="7 mattresses for restless sleepers — motion isolation, pressure relief, and durability under constant movement.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-restless-sleeper.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Restless Sleepers 2025">
+<meta name="twitter:title" content="Best Mattress for Restless Sleepers">
 <meta name="twitter:description" content="Motion isolation picks for restless sleepers — absorb movement, protect your partner's sleep.">
 <script type="application/ld+json">
 {
@@ -19,7 +19,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Restless Sleepers 2025",
+      "headline": "Best Mattress for Restless Sleepers",
       "description": "Mattress picks for restless sleepers focusing on motion isolation and partner-friendly performance.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-restless-sleeper.html",
       "datePublished": "2025-01-01",
@@ -154,7 +154,7 @@ html = """<!DOCTYPE html>
 <div class="container">
 
 <span class="badge">Sleep Positions</span>
-<h1>Best Mattress for Restless Sleepers 2025 — Motion Isolation &amp; Partner-Friendly Picks</h1>
+<h1>Best Mattress for Restless Sleepers — Motion Isolation &amp; Partner-Friendly Picks</h1>
 <p class="subtitle">Restless sleepers wake themselves up — and their partners — through the night. The right mattress absorbs movement rather than transmitting it, lets you shift positions without fighting the surface, and relieves the pressure points that keep forcing you to move in the first place.</p>
 
 <div class="toc">

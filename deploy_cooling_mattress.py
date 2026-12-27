@@ -25,7 +25,7 @@ anchor = '        <a class="article-card" href="posts/best-mattress-heavy-side-s
 card = (
     '        <a class="article-card" href="posts/best-cooling-mattress-hot-sleepers.html">\n'
     '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-    '          <h3>Best Cooling Mattress for Hot Sleepers 2025</h3>\n'
+    '          <h3>Best Cooling Mattress for Hot Sleepers: 7 Mattresses</h3>\n'
     '          <p>Waking up sweating ruins sleep quality. 7 mattresses ranked by airflow tech, gel infusions, phase change materials, and all-night cooling performance. Purple, Saatva, Bear, Casper tested.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

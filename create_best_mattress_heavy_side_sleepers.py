@@ -3,22 +3,22 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Mattress for Heavy Side Sleepers 2025 — 7 Top Picks for 230+ lbs</title>
+  <title>Best Mattress for Heavy Side Sleepers — 7 Top Picks for 230+ lbs</title>
   <meta name="description" content="Heavy side sleepers need deep pressure relief AND enough support to prevent hip sinkage. 7 mattresses tested for sleepers 230-300+ lbs ranked by pressure relief, edge support, and durability. Saatva, WinkBed, Helix, Purple tested.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-heavy-side-sleepers.html">
-  <meta property="og:title" content="Best Mattress for Heavy Side Sleepers 2025 — 7 Picks for 230+ lbs">
+  <meta property="og:title" content="Best Mattress for Heavy Side Sleepers — 7 Picks for 230+ lbs">
   <meta property="og:description" content="7 mattresses for heavy side sleepers (230-300+ lbs) ranked by pressure relief, support, and durability.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-heavy-side-sleepers.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="SleepWise Reviews">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Mattress for Heavy Side Sleepers 2025">
+  <meta name="twitter:title" content="Best Mattress for Heavy Side Sleepers">
   <meta name="twitter:description" content="7 mattresses tested for sleepers 230-300+ lbs who sleep on their side.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Best Mattress for Heavy Side Sleepers 2025 — 7 Top Picks for 230+ lbs",
+    "headline": "Best Mattress for Heavy Side Sleepers — 7 Top Picks for 230+ lbs",
     "description": "Heavy side sleepers need deep pressure relief and enough support to prevent hip sinkage. 7 mattresses tested for sleepers 230-300+ lbs.",
     "url": "https://sleepwisereviews.com/posts/best-mattress-heavy-side-sleepers.html",
     "datePublished": "2026-05-25",
@@ -42,7 +42,7 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Best Mattresses for Heavy Side Sleepers 2025",
+    "name": "Best Mattresses for Heavy Side Sleepers",
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "WinkBed Plus", "url": "https://www.amazon.com/s?k=WinkBed+Plus+mattress+heavy+side+sleepers&tag=sleepwiserevi-20"},
@@ -181,7 +181,7 @@ html = '''<!DOCTYPE html>
 
 <div class="hero">
   <div class="badge">Mattresses &amp; Bedding</div>
-  <h1>Best Mattress for Heavy Side Sleepers 2025 — 7 Top Picks for 230+ lbs</h1>
+  <h1>Best Mattress for Heavy Side Sleepers — 7 Top Picks for 230+ lbs</h1>
   <p class="sub">Heavy side sleepers need both deep pressure relief at the shoulder and hip AND enough support so the hips don't sink through. We tested 7 mattresses built for this exact balance — for sleepers weighing 230 to 300+ lbs.</p>
   <div class="meta">
     <span>By SleepWise Reviews</span>

@@ -14,15 +14,15 @@ HTML = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Pelvic Girdle Pain (2025): 7 Picks for SPD &amp; PGP Relief During &amp; After Pregnancy</title>
+<title>Best Mattress for Pelvic Girdle Pain: 7 Picks for SPD &amp; PGP Relief During &amp; After Pregnancy</title>
 <meta name="description" content="Best mattresses for pelvic girdle pain and symphysis pubis dysfunction: relaxin-driven ligament laxity, hip adduction avoidance, sacroiliac instability, and postpartum PGP. 7 expert picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-pelvic-girdle-pain.html">
-<meta property="og:title" content="Best Mattress for Pelvic Girdle Pain 2025 &mdash; 7 Picks for SPD &amp; PGP">
+<meta property="og:title" content="Best Mattress for Pelvic Girdle Pain &mdash; 7 Picks for SPD &amp; PGP">
 <meta property="og:description" content="Relaxin makes your pelvic ligaments unstable. Hip adduction during sleep aggravates SPD. Here are 7 mattresses that manage PGP through pregnancy and postpartum recovery.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-pelvic-girdle-pain.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Pelvic Girdle Pain 2025">
+<meta name="twitter:title" content="Best Mattress for Pelvic Girdle Pain">
 <meta name="twitter:description" content="7 mattress picks for SPD/PGP &mdash; relaxin instability, hip adduction avoidance, sacroiliac support, postpartum recovery.">
 <script type="application/ld+json">
 {
@@ -30,7 +30,7 @@ HTML = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Pelvic Girdle Pain (SPD/PGP) 2025",
+      "headline": "Best Mattress for Pelvic Girdle Pain (SPD/PGP)",
       "description": "7 mattress picks for symphysis pubis dysfunction and pelvic girdle pain: relaxin-driven ligament laxity, hip adduction avoidance, sacroiliac instability during sleep, and postpartum PGP resolution.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-pelvic-girdle-pain.html",
       "datePublished": "2026-05-26",
@@ -48,7 +48,7 @@ HTML = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Pelvic Girdle Pain (SPD/PGP) 2025",
+      "name": "Best Mattresses for Pelvic Girdle Pain (SPD/PGP)",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Helix Midnight Luxe &mdash; Best Overall for PGP Hip Adduction Control"},
         {"@type": "ListItem", "position": 2, "name": "Avocado Green Mattress &mdash; Best for Relaxin Ligament Laxity Support"},
@@ -160,7 +160,7 @@ nav.breadcrumb span{color:var(--gold)}
 <div class="container">
 <nav class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">All Posts</a> &rsaquo; <span>Best Mattress for Pelvic Girdle Pain</span></nav>
 
-<h1>Best Mattress for Pelvic Girdle Pain (2025): 7 Picks for SPD &amp; PGP Relief During &amp; After Pregnancy</h1>
+<h1>Best Mattress for Pelvic Girdle Pain: 7 Picks for SPD &amp; PGP Relief During &amp; After Pregnancy</h1>
 <p class="meta"><span class="cat-badge" style="background:#dc2626">Health</span> By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 
 <p class="intro">Pelvic girdle pain (PGP) and symphysis pubis dysfunction (SPD) affect up to 1 in 5 pregnant women &mdash; and the pain is typically worst at night. The core mechanism is relaxin-induced ligament laxity: the hormone softens the symphysis pubis cartilage and sacroiliac ligaments so the pelvis can accommodate delivery, but it does so starting in the first trimester, leaving the pelvic ring hypermobile for months. During sleep, two failure modes repeat every night: hip adduction (the upper leg falling inward when the mattress is too firm to accommodate the hip) generates shear at the symphysis pubis; and sacroiliac joint instability under sustained static loading sends pain into the posterior pelvis and groin. These 7 mattresses are selected specifically for PGP &mdash; not general pregnancy comfort, not pelvic floor support, not generic back pain &mdash; with a clinical rationale for each pick tied to the relaxin mechanism, hip adduction avoidance, and postpartum PGP resolution.</p>

@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-twin-xl-mattress.html
 card = (
     '        <a class="article-card" href="posts/best-full-size-mattress.html">\n'
     '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-    '          <h3>Best Full Size Mattress 2025</h3>\n'
+    '          <h3>Best Full Size Mattress: 7 Top-Rated Beds Reviewed</h3>\n'
     '          <p>Full mattresses for solo sleepers, couples, and guest rooms. 7 top picks ranked by support, cooling, and value. Saatva, Nectar, Casper, Purple, Helix, and more.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

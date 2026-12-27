@@ -7,13 +7,13 @@ html = r'''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Best Body Pillows for Side Sleepers 2025 — Full-Length Support for Hip and Spine Alignment</title>
+<title>Best Body Pillows for Side Sleepers — Full-Length Support for Hip and Spine Alignment</title>
 <meta name="description" content="The best body pillows for side sleepers reviewed for spine alignment, hip support, and fill quality. Straight, C-shape, and J-shape options compared.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-body-pillow-side-sleepers.html">
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
-<meta property="og:title" content="Best Body Pillows for Side Sleepers 2025">
+<meta property="og:title" content="Best Body Pillows for Side Sleepers">
 <meta property="og:description" content="Full-length body pillows reviewed for spine alignment and hip support. Seven options from memory foam to down-alternative for side sleepers.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-body-pillow-side-sleepers.html">
 <meta property="og:site_name" content="SleepWiseReviews">
@@ -24,7 +24,7 @@ html = r'''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Body Pillows for Side Sleepers 2025">
+<meta name="twitter:title" content="Best Body Pillows for Side Sleepers">
 <meta name="twitter:description" content="Seven body pillows reviewed for hip support, spine alignment, and fill quality. The right body pillow eliminates shoulder and hip pain for side sleepers.">
 <meta name="twitter:image" content="https://sleepwisereviews.com/assets/images/best-body-pillow-side-sleepers.jpg">
 
@@ -34,7 +34,7 @@ html = r'''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Body Pillows for Side Sleepers 2025",
+      "headline": "Best Body Pillows for Side Sleepers",
       "description": "The best body pillows for side sleepers reviewed for spine alignment, hip support, and fill quality.",
       "url": "https://sleepwisereviews.com/posts/best-body-pillow-side-sleepers.html",
       "datePublished": "2025-05-25",
@@ -47,12 +47,12 @@ html = r'''<!DOCTYPE html>
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
         {"@type": "ListItem", "position": 2, "name": "Life Stages", "item": "https://sleepwisereviews.com/posts/index.html"},
-        {"@type": "ListItem", "position": 3, "name": "Best Body Pillows for Side Sleepers 2025", "item": "https://sleepwisereviews.com/posts/best-body-pillow-side-sleepers.html"}
+        {"@type": "ListItem", "position": 3, "name": "Best Body Pillows for Side Sleepers", "item": "https://sleepwisereviews.com/posts/best-body-pillow-side-sleepers.html"}
       ]
     },
     {
       "@type": "ItemList",
-      "name": "Best Body Pillows for Side Sleepers 2025",
+      "name": "Best Body Pillows for Side Sleepers",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Coop Home Goods Original Body Pillow"},
         {"@type": "ListItem", "position": 2, "name": "Comfort & Relax Memory Foam Body Pillow"},
@@ -176,7 +176,7 @@ main{max-width:900px;margin:0 auto;padding:36px 20px 60px}
 </header>
 
 <div class="hero">
-  <h1>Best Body Pillows for <span>Side Sleepers</span> 2025</h1>
+  <h1>Best Body Pillows for <span>Side Sleepers</span></h1>
   <p class="sub">Full-length support that keeps your spine aligned and hips level. Seven body pillows reviewed for fill quality, spine alignment, and durability — the right one eliminates morning hip and back pain.</p>
   <div class="meta">
     <span>7 Pillows Reviewed</span>

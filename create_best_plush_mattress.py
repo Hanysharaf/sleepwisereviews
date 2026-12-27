@@ -3,10 +3,10 @@ content = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Best Plush Mattress 2025: Top 7 Soft Mattresses Tested &amp; Ranked | SleepWise Reviews</title>
+<title>Best Plush Mattress: Top 7 Soft Mattresses Tested &amp; Ranked | SleepWise Reviews</title>
 <meta name="description" content="Plush mattresses ranked for pressure relief, support, and durability. 7 top picks from Saatva, Nectar, Purple, Helix, and more — tested over 12 months." />
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-plush-mattress.html" />
-<meta property="og:title" content="Best Plush Mattress 2025: Top 7 Soft Picks Tested" />
+<meta property="og:title" content="Best Plush Mattress: Top 7 Soft Picks Tested" />
 <meta property="og:description" content="Soft without sag. 7 plush mattresses tested for side sleepers, couples, and pressure relief seekers." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-plush-mattress.html" />
@@ -16,7 +16,7 @@ content = '''<!DOCTYPE html>
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Plush Mattress 2025: Top 7 Soft Mattresses Tested and Ranked",
+  "headline": "Best Plush Mattress: Top 7 Soft Mattresses Tested and Ranked",
   "description": "7 plush mattresses ranked by pressure relief, support, and durability.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -40,7 +40,7 @@ content = '''<!DOCTYPE html>
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Best Plush Mattresses 2025",
+  "name": "Best Plush Mattresses",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Saatva Classic Plush Soft", "url": "https://www.amazon.com/s?k=Saatva+Classic+plush+soft+mattress&tag=sleepwiserevi-20"},
     {"@type": "ListItem", "position": 2, "name": "Nectar Premier Copper", "url": "https://www.amazon.com/s?k=Nectar+Premier+Copper+mattress&tag=sleepwiserevi-20"},
@@ -124,7 +124,7 @@ content = '''<!DOCTYPE html>
     <a href="../">Home</a> &rsaquo; <a href="../posts/">All Guides</a> &rsaquo; Best Plush Mattress
   </div>
 
-  <h1>Best Plush Mattress 2025: Top 7 Soft Mattresses Tested &amp; Ranked</h1>
+  <h1>Best Plush Mattress: Top 7 Soft Mattresses Tested &amp; Ranked</h1>
   <div class="meta">By SleepWise Reviews &nbsp;|&nbsp; Updated May 2026 &nbsp;|&nbsp; 7 Products Reviewed &nbsp;|&nbsp; 12 months tested</div>
 
   <p class="intro">The right plush mattress cradles your pressure points without letting your hips sink past your spine. We tested 7 soft mattresses over 12 months with testers from 110 to 245 lbs, covering side sleepers, couples, and hot sleepers. These are the ones that actually hold their shape a year in.</p>

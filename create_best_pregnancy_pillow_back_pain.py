@@ -7,13 +7,13 @@ html = r'''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Best Pregnancy Pillows for Back Pain 2025 — Sleep Comfortably Through Every Trimester</title>
+<title>Best Pregnancy Pillows for Back Pain — Sleep Comfortably Through Every Trimester</title>
 <meta name="description" content="The best pregnancy pillows for back pain reviewed by trimester and sleep position. C-shaped, U-shaped, and wedge designs that relieve lumbar pressure and support the belly.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-pregnancy-pillow-back-pain.html">
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
-<meta property="og:title" content="Best Pregnancy Pillows for Back Pain 2025">
+<meta property="og:title" content="Best Pregnancy Pillows for Back Pain">
 <meta property="og:description" content="C-shaped, U-shaped, and wedge pregnancy pillows reviewed for back pain relief through every trimester.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-pregnancy-pillow-back-pain.html">
 <meta property="og:site_name" content="SleepWiseReviews">
@@ -24,7 +24,7 @@ html = r'''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Pregnancy Pillows for Back Pain 2025">
+<meta name="twitter:title" content="Best Pregnancy Pillows for Back Pain">
 <meta name="twitter:description" content="Seven pregnancy pillows reviewed for lumbar support, belly support, and back pain relief — by trimester and sleep position.">
 <meta name="twitter:image" content="https://sleepwisereviews.com/assets/images/best-pregnancy-pillow-back-pain.jpg">
 
@@ -34,7 +34,7 @@ html = r'''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pregnancy Pillows for Back Pain 2025",
+      "headline": "Best Pregnancy Pillows for Back Pain",
       "description": "The best pregnancy pillows for back pain reviewed by trimester and sleep position.",
       "url": "https://sleepwisereviews.com/posts/best-pregnancy-pillow-back-pain.html",
       "datePublished": "2025-05-25",
@@ -47,12 +47,12 @@ html = r'''<!DOCTYPE html>
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
         {"@type": "ListItem", "position": 2, "name": "Life Stages", "item": "https://sleepwisereviews.com/posts/index.html"},
-        {"@type": "ListItem", "position": 3, "name": "Best Pregnancy Pillows for Back Pain 2025", "item": "https://sleepwisereviews.com/posts/best-pregnancy-pillow-back-pain.html"}
+        {"@type": "ListItem", "position": 3, "name": "Best Pregnancy Pillows for Back Pain", "item": "https://sleepwisereviews.com/posts/best-pregnancy-pillow-back-pain.html"}
       ]
     },
     {
       "@type": "ItemList",
-      "name": "Best Pregnancy Pillows for Back Pain 2025",
+      "name": "Best Pregnancy Pillows for Back Pain",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Leachco Snoogle Total Body Pillow"},
         {"@type": "ListItem", "position": 2, "name": "PharMeDoc Full Body Pregnancy Pillow"},
@@ -182,7 +182,7 @@ main{max-width:900px;margin:0 auto;padding:36px 20px 60px}
 </header>
 
 <div class="hero">
-  <h1>Best Pregnancy Pillows for <span>Back Pain</span> 2025</h1>
+  <h1>Best Pregnancy Pillows for <span>Back Pain</span></h1>
   <p class="sub">Sleep comfortably through every trimester. Seven pillows reviewed for lumbar support, belly support, and back pain relief — matched to trimester and sleep position.</p>
   <div class="meta">
     <span>7 Pillows Reviewed</span>

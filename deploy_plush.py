@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-pillow-top-mattress.h
 new_card = (
     '        <a class="article-card" href="posts/best-plush-mattress.html">\n'
     '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-    '          <h3>Best Plush Mattress 2025</h3>\n'
+    '          <h3>Best Plush Mattress: Top 7 Soft Mattresses Ranked</h3>\n'
     '          <p>Soft without sag -- 7 plush mattresses tested for pressure relief, cooling, and durability. Saatva, Nectar, Purple, Helix, Casper, and more ranked by real-world results.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'
