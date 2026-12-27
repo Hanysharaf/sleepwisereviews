@@ -206,6 +206,7 @@ def update_feed(new_files=(), root=PROJECT_ROOT):
             continue
         first = next(i for i, child in enumerate(channel) if child.tag == "item")
         channel.insert(first, item)
+        known.add(f"{BASE_URL}/posts/{filename}")
 
     for extra in channel.findall("item")[FEED_LIMIT:]:
         channel.remove(extra)
