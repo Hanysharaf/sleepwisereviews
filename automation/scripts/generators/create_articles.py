@@ -709,7 +709,7 @@ ARTICLES = [
     },
     {
         "filename": "bedroom-tech-sleep",
-        "title": "The Best (and Worst) Bedroom Tech for Sleep in 2025",
+        "title": "The Best (and Worst) Bedroom Tech for Sleep",
         "category": "Sleep Tech",
         "emoji": "🔌",
         "date": "2025-04-10",

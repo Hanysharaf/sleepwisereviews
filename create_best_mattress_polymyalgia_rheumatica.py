@@ -4,14 +4,14 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Polymyalgia Rheumatica (2025): 7 Picks for Shoulder/Hip Girdle Pain &amp; Morning Stiffness</title>
+<title>Best Mattress for Polymyalgia Rheumatica (2026): 7 Picks for Shoulder/Hip Girdle Pain &amp; Morning Stiffness</title>
 <meta name="description" content="Best mattresses for polymyalgia rheumatica: shoulder and hip girdle pain, severe morning stiffness, steroid-induced insomnia, and elderly sleep physiology. 7 expert picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-polymyalgia-rheumatica.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Mattress for Polymyalgia Rheumatica (2025)",
+  "headline": "Best Mattress for Polymyalgia Rheumatica (2026)",
   "description": "7 mattress picks for polymyalgia rheumatica addressing shoulder and hip girdle pain, severe morning stiffness, steroid-induced insomnia, and elderly sleep physiology.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -132,7 +132,7 @@ nav.breadcrumb span{color:var(--gold)}
 <div class="container">
 <nav class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">All Posts</a> &rsaquo; <span>Best Mattress for Polymyalgia Rheumatica</span></nav>
 
-<h1>Best Mattress for Polymyalgia Rheumatica (2025): 7 Picks for Shoulder/Hip Girdle Pain &amp; Morning Stiffness</h1>
+<h1>Best Mattress for Polymyalgia Rheumatica (2026): 7 Picks for Shoulder/Hip Girdle Pain &amp; Morning Stiffness</h1>
 <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 
 <p class="intro">Polymyalgia rheumatica produces the most severe morning stiffness of any inflammatory rheumatic disease &mdash; often lasting 45 minutes to 2 hours after waking. The shoulder and hip girdle bursae accumulate inflammatory cytokines during the overnight static sleep window, and interface pressure from the mattress directly concentrates those cytokines at the bursae surfaces. These 7 picks are selected for the specific sleep physiology of PMR: bilateral shoulder girdle relief, hip trochanteric bursa pressure management, steroid-insomnia support, and elderly-profile sleep architecture considerations.</p>
@@ -273,7 +273,7 @@ nav.breadcrumb span{color:var(--gold)}
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
 <li><a href="/posts/best-mattress-osteoarthritis.html">Best Mattress for Osteoarthritis (2026): 7 Picks for Joint Pain Relief</a></li>
-<li><a href="/posts/best-mattress-pelvic-girdle-pain.html">Best Mattress for Pelvic Girdle Pain (2025): 7 Picks for SPD &amp; PGP Relief During &amp; After Pregnancy</a></li>
+<li><a href="/posts/best-mattress-pelvic-girdle-pain.html">Best Mattress for Pelvic Girdle Pain: 7 Picks</a></li>
 <li><a href="/posts/best-mattress-bursitis.html">Best Mattress for Bursitis 2026: 7 Picks to Reduce Hip, Shoulder &amp; Knee Bursal Pressure</a></li>
 </ul>
 

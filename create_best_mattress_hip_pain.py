@@ -3,16 +3,16 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Hip Pain 2025: 7 Picks That Actually Relieve Pressure</title>
+<title>Best Mattress for Hip Pain: 7 Picks That Actually Relieve Pressure</title>
 <meta name="description" content="Hip pain keeping you up? We tested 7 mattresses for hip pressure relief, side sleeper support, and pain reduction. Saatva, Purple, Helix Midnight Luxe reviewed.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-hip-pain.html">
-<meta property="og:title" content="Best Mattress for Hip Pain 2025: 7 Picks That Actually Relieve Pressure">
+<meta property="og:title" content="Best Mattress for Hip Pain: 7 Picks That Actually Relieve Pressure">
 <meta property="og:description" content="Hip pain keeping you up? We tested 7 mattresses for hip pressure relief, side sleeper support, and pain reduction. Saatva, Purple, Helix Midnight Luxe reviewed.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-hip-pain.html">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Hip Pain 2025: 7 Picks That Actually Relieve Pressure">
+<meta name="twitter:title" content="Best Mattress for Hip Pain: 7 Picks That Actually Relieve Pressure">
 <meta name="twitter:description" content="Hip pain keeping you up? We tested 7 mattresses for hip pressure relief, side sleeper support, and pain reduction.">
 <script type="application/ld+json">
 {
@@ -20,7 +20,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Hip Pain 2025: 7 Picks That Actually Relieve Pressure",
+      "headline": "Best Mattress for Hip Pain: 7 Picks That Actually Relieve Pressure",
       "description": "Hip pain keeping you up? We tested 7 mattresses for hip pressure relief, side sleeper support, and pain reduction.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-hip-pain.html",
       "datePublished": "2025-05-01",
@@ -38,7 +38,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Hip Pain 2025",
+      "name": "Best Mattresses for Hip Pain",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic (Plush Soft) — Best Overall for Hip Pain"},
         {"@type": "ListItem", "position": 2, "name": "Helix Midnight Luxe — Best Pressure Relief"},
@@ -168,7 +168,7 @@ footer a{color:var(--muted)}
 <main class="container">
 <section class="hero">
 <div class="badge">Health Conditions</div>
-<h1>Best Mattress for Hip Pain 2025: 7 Picks That Actually Relieve Pressure</h1>
+<h1>Best Mattress for Hip Pain: 7 Picks That Actually Relieve Pressure</h1>
 <p class="lead">Hip pain disrupts sleep for millions of side sleepers. The wrong mattress creates pressure peaks at the greater trochanter that wake you up at 3am. We tested firmness levels, pressure mapping, and support zones to find mattresses that genuinely relieve hip pain.</p>
 <div class="update-bar"><strong>Last updated:</strong> May 2025 &nbsp;|&nbsp; <strong>Posts reviewed:</strong> 7 mattresses &nbsp;|&nbsp; <strong>Sleep positions tested:</strong> Side, back, combination</div>
 </section>

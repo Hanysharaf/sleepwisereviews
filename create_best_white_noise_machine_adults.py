@@ -7,13 +7,13 @@ html = r'''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Best White Noise Machines for Adults 2025 — Fan-Based vs. Electronic, Reviewed</title>
+<title>Best White Noise Machines for Adults — Fan-Based vs. Electronic, Reviewed</title>
 <meta name="description" content="The best white noise machines for adults reviewed. Fan-based vs electronic, true random waveform vs looping, and brown/pink noise options compared for sleep and focus.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-white-noise-machine-adults.html">
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
-<meta property="og:title" content="Best White Noise Machines for Adults 2025 — Fan-Based vs. Electronic, Reviewed">
+<meta property="og:title" content="Best White Noise Machines for Adults — Fan-Based vs. Electronic, Reviewed">
 <meta property="og:description" content="Seven white noise machines reviewed: mechanical fan vs electronic, true random waveform vs looping, and the adaptive models that respond to room noise levels.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-white-noise-machine-adults.html">
 <meta property="og:site_name" content="SleepWiseReviews">
@@ -24,7 +24,7 @@ html = r'''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best White Noise Machines for Adults 2025">
+<meta name="twitter:title" content="Best White Noise Machines for Adults">
 <meta name="twitter:description" content="Fan-based vs electronic, true random vs looping — seven white noise machines reviewed for sleep masking effectiveness, volume range, and sound quality.">
 <meta name="twitter:image" content="https://sleepwisereviews.com/assets/images/best-white-noise-machine-adults.jpg">
 
@@ -34,7 +34,7 @@ html = r'''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best White Noise Machines for Adults 2025",
+      "headline": "Best White Noise Machines for Adults",
       "description": "The best white noise machines for adults reviewed for fan-based vs electronic, sound variety, and sleep masking effectiveness.",
       "url": "https://sleepwisereviews.com/posts/best-white-noise-machine-adults.html",
       "datePublished": "2025-05-25",
@@ -47,12 +47,12 @@ html = r'''<!DOCTYPE html>
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
         {"@type": "ListItem", "position": 2, "name": "Sleep Products", "item": "https://sleepwisereviews.com/posts/index.html"},
-        {"@type": "ListItem", "position": 3, "name": "Best White Noise Machines for Adults 2025", "item": "https://sleepwisereviews.com/posts/best-white-noise-machine-adults.html"}
+        {"@type": "ListItem", "position": 3, "name": "Best White Noise Machines for Adults", "item": "https://sleepwisereviews.com/posts/best-white-noise-machine-adults.html"}
       ]
     },
     {
       "@type": "ItemList",
-      "name": "Best White Noise Machines for Adults 2025",
+      "name": "Best White Noise Machines for Adults",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "LectroFan Classic"},
         {"@type": "ListItem", "position": 2, "name": "Yogasleep Dohm Classic"},
@@ -176,7 +176,7 @@ main{max-width:900px;margin:0 auto;padding:36px 20px 60px}
 </header>
 
 <div class="hero">
-  <h1>Best <span>White Noise Machines</span> for Adults 2025</h1>
+  <h1>Best <span>White Noise Machines</span> for Adults</h1>
   <p class="sub">Fan-based vs. electronic, true random vs. looping — seven machines reviewed for masking effectiveness, sound quality, and volume range to help you sleep through anything.</p>
   <div class="meta">
     <span>7 Machines Reviewed</span>

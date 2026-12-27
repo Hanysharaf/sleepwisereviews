@@ -6,10 +6,10 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Queen Size Mattress 2025: Top Picks for Every Sleeper | SleepWise Reviews</title>
-  <meta name="description" content="The best queen size mattresses of 2025 -- tested for all sleep positions, budgets, and needs. Expert reviews of Saatva, Purple, Nectar, DreamCloud, and more. Find your perfect queen mattress.">
+  <title>Best Queen Size Mattress: Top Picks for Every Sleeper | SleepWise Reviews</title>
+  <meta name="description" content="The best queen size mattresses -- tested for all sleep positions, budgets, and needs. Expert reviews of Saatva, Purple, Nectar, DreamCloud, and more. Find your perfect queen mattress.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-queen-size-mattress.html">
-  <meta property="og:title" content="Best Queen Size Mattress 2025: For Every Sleeper and Budget">
+  <meta property="og:title" content="Best Queen Size Mattress: For Every Sleeper and Budget">
   <meta property="og:description" content="Queen mattress reviews. 7 top picks ranked for comfort, support, durability, and value across all sleep positions.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-queen-size-mattress.html">
   <meta property="og:type" content="article">
@@ -18,9 +18,9 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@graph": [
-      {"@type": "Article", "headline": "Best Queen Size Mattress 2025", "url": "https://sleepwisereviews.com/posts/best-queen-size-mattress.html", "datePublished": "2025-10-25", "dateModified": "2025-11-28", "author": {"@type": "Organization", "name": "SleepWise Reviews"}, "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"}},
-      {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"}, {"@type": "ListItem", "position": 2, "name": "Mattresses & Bedding", "item": "https://sleepwisereviews.com/posts/index.html"}, {"@type": "ListItem", "position": 3, "name": "Best Queen Size Mattress 2025"}]},
-      {"@type": "ItemList", "name": "Best Queen Size Mattresses 2025", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Saatva Classic"}, {"@type": "ListItem", "position": 2, "name": "DreamCloud Premier"}, {"@type": "ListItem", "position": 3, "name": "Purple Restore Hybrid"}, {"@type": "ListItem", "position": 4, "name": "Nectar Premier Copper"}, {"@type": "ListItem", "position": 5, "name": "Helix Midnight"}, {"@type": "ListItem", "position": 6, "name": "Leesa Legend Hybrid"}, {"@type": "ListItem", "position": 7, "name": "Casper Original Hybrid"}]},
+      {"@type": "Article", "headline": "Best Queen Size Mattress", "url": "https://sleepwisereviews.com/posts/best-queen-size-mattress.html", "datePublished": "2025-10-25", "dateModified": "2025-11-28", "author": {"@type": "Organization", "name": "SleepWise Reviews"}, "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"}},
+      {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"}, {"@type": "ListItem", "position": 2, "name": "Mattresses & Bedding", "item": "https://sleepwisereviews.com/posts/index.html"}, {"@type": "ListItem", "position": 3, "name": "Best Queen Size Mattress"}]},
+      {"@type": "ItemList", "name": "Best Queen Size Mattresses", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Saatva Classic"}, {"@type": "ListItem", "position": 2, "name": "DreamCloud Premier"}, {"@type": "ListItem", "position": 3, "name": "Purple Restore Hybrid"}, {"@type": "ListItem", "position": 4, "name": "Nectar Premier Copper"}, {"@type": "ListItem", "position": 5, "name": "Helix Midnight"}, {"@type": "ListItem", "position": 6, "name": "Leesa Legend Hybrid"}, {"@type": "ListItem", "position": 7, "name": "Casper Original Hybrid"}]},
       {"@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": "What size is a queen mattress?", "acceptedAnswer": {"@type": "Answer", "text": "A queen mattress measures 60 inches wide by 80 inches long. It provides 30 inches per person for two sleepers -- 6 fewer inches per person than a king. A queen is the most popular mattress size in the US and fits well in bedrooms 10 feet x 10 feet or larger. Queen bedding is the most widely available and affordable size category."}},
         {"@type": "Question", "name": "How much should I spend on a queen mattress?", "acceptedAnswer": {"@type": "Answer", "text": "A quality queen mattress costs $900-$1,500 for good hybrid options and $1,500-$2,500 for premium picks. Budget all-foam queens can be found for $300-$600, but lower-density foams compress faster and typically need replacement in 3-5 years. The best value range for durability and sleep quality is $1,000-$1,800. Consider cost-per-year of use: a $1,400 queen lasting 12 years costs $117/year."}},
@@ -101,7 +101,7 @@ html = '''<!DOCTYPE html>
 </header>
 
 <div class="hero">
-  <h1>Best Queen Size Mattress 2025: Expert Picks for Every Sleeper &amp; Budget</h1>
+  <h1>Best Queen Size Mattress: Expert Picks for Every Sleeper &amp; Budget</h1>
   <p class="sub">The queen is the most-purchased mattress size in America -- and the most competitive. We tested 19 queen mattresses over 15 months to find the 7 that actually earn their price tag.</p>
   <div class="meta">Updated November 2025 &bull; 7 Mattresses Reviewed &bull; 15-Month Test Period</div>
 </div>

@@ -3,22 +3,22 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Mattress for Stomach Sleepers with Back Pain 2025 — 7 Firm Picks</title>
+  <title>Best Mattress for Stomach Sleepers with Back Pain — 7 Firm Picks</title>
   <meta name="description" content="Stomach sleeping with back pain requires firm support to keep hips from sinking. 7 mattresses tested for lumbar alignment, hip support, and firmness. Saatva, Purple, Helix, and more — ranked for back pain relief.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-stomach-sleepers-back-pain.html">
-  <meta property="og:title" content="Best Mattress for Stomach Sleepers with Back Pain 2025">
+  <meta property="og:title" content="Best Mattress for Stomach Sleepers with Back Pain">
   <meta property="og:description" content="7 mattresses ranked for stomach sleepers with back pain. Firm support, hip alignment, and lumbar reinforcement tested.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-stomach-sleepers-back-pain.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="SleepWise Reviews">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Mattress for Stomach Sleepers with Back Pain 2025">
+  <meta name="twitter:title" content="Best Mattress for Stomach Sleepers with Back Pain">
   <meta name="twitter:description" content="Firm mattresses for stomach sleepers that prevent lumbar sag and relieve back pain.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Best Mattress for Stomach Sleepers with Back Pain 2025 — 7 Firm Picks",
+    "headline": "Best Mattress for Stomach Sleepers with Back Pain — 7 Firm Picks",
     "description": "Stomach sleeping with back pain requires firm support to keep hips from sinking. 7 mattresses tested for lumbar alignment and back pain relief.",
     "url": "https://sleepwisereviews.com/posts/best-mattress-stomach-sleepers-back-pain.html",
     "datePublished": "2026-05-25",
@@ -42,7 +42,7 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Best Mattresses for Stomach Sleepers with Back Pain 2025",
+    "name": "Best Mattresses for Stomach Sleepers with Back Pain",
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Saatva Classic Firm", "url": "https://www.amazon.com/s?k=Saatva+Classic+Firm+mattress+stomach+sleepers&tag=sleepwiserevi-20"},
@@ -178,7 +178,7 @@ html = '''<!DOCTYPE html>
 
 <div class="hero">
   <div class="badge">Health &amp; Sleep</div>
-  <h1>Best Mattress for Stomach Sleepers with Back Pain 2025 — 7 Firm Picks</h1>
+  <h1>Best Mattress for Stomach Sleepers with Back Pain — 7 Firm Picks</h1>
   <p class="sub">Stomach sleeping strains the lumbar spine — only the right firmness prevents it. We tested 7 mattresses specifically for hip alignment, lumbar support, and back pain relief in the stomach sleeping position.</p>
   <div class="meta">
     <span>By SleepWise Reviews</span>

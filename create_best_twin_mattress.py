@@ -3,16 +3,16 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Twin Mattress 2025: 7 Top Picks for Kids, Guests & Small Spaces</title>
+<title>Best Twin Mattress: 7 Top Picks for Kids, Guests & Small Spaces</title>
 <meta name="description" content="Shopping for a twin mattress? We tested 7 top twin mattresses for kids, college dorms, and guest rooms. Casper, Saatva, Tuft & Needle, Zinus reviewed with price guide.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-twin-mattress.html">
-<meta property="og:title" content="Best Twin Mattress 2025: 7 Top Picks for Kids, Guests & Small Spaces">
+<meta property="og:title" content="Best Twin Mattress: 7 Top Picks for Kids, Guests & Small Spaces">
 <meta property="og:description" content="Shopping for a twin mattress? We tested 7 top twin mattresses for kids, college dorms, and guest rooms.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-twin-mattress.html">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Twin Mattress 2025: 7 Top Picks for Kids, Guests & Small Spaces">
+<meta name="twitter:title" content="Best Twin Mattress: 7 Top Picks for Kids, Guests & Small Spaces">
 <meta name="twitter:description" content="Shopping for a twin mattress? We tested 7 options for kids, dorms, and guest rooms.">
 <script type="application/ld+json">
 {
@@ -20,7 +20,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Twin Mattress 2025: 7 Top Picks for Kids, Guests & Small Spaces",
+      "headline": "Best Twin Mattress: 7 Top Picks for Kids, Guests & Small Spaces",
       "description": "Shopping for a twin mattress? We tested 7 top twin mattresses for kids, college dorms, and guest rooms.",
       "url": "https://sleepwisereviews.com/posts/best-twin-mattress.html",
       "datePublished": "2025-05-01",
@@ -38,7 +38,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Twin Mattresses 2025",
+      "name": "Best Twin Mattresses",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Casper Original — Best Overall Twin Mattress"},
         {"@type": "ListItem", "position": 2, "name": "Saatva Classic Twin — Best Luxury Twin"},
@@ -164,7 +164,7 @@ footer a{color:var(--muted)}
 <main class="container">
 <section class="hero">
 <div class="badge">Mattresses &amp; Bedding</div>
-<h1>Best Twin Mattress 2025: 7 Top Picks for Kids, Guests &amp; Small Spaces</h1>
+<h1>Best Twin Mattress: 7 Top Picks for Kids, Guests &amp; Small Spaces</h1>
 <p class="lead">Twin mattresses cover a huge range: kids rooms, bunk beds, college dorms, guest rooms, and small apartments. We tested 7 options across all use cases to help you find the right mattress without overpaying for features you do not need.</p>
 <div class="update-bar"><strong>Last updated:</strong> May 2025 &nbsp;|&nbsp; <strong>Mattresses reviewed:</strong> 7 &nbsp;|&nbsp; <strong>Price range covered:</strong> $179 to $1,200</div>
 </section>

@@ -364,7 +364,7 @@ html = f"""<!DOCTYPE html>
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
 <li><a href="/posts/best-mattress-lower-crossed-syndrome.html">Best Mattress for Lower Crossed Syndrome</a></li>
-<li><a href="/posts/best-mattress-sleep-bruxism.html">Best Mattress for Sleep Bruxism 2025</a></li>
+<li><a href="/posts/best-mattress-sleep-bruxism.html">Best Mattress for Sleep Bruxism - Jaw Clenching</a></li>
 <li><a href="/posts/best-mattress-burning-mouth-syndrome.html">Best Mattress for Burning Mouth Syndrome</a></li>
 </ul>
 </div>

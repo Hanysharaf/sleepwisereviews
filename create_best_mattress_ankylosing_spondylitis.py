@@ -6,15 +6,15 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Ankylosing Spondylitis 2025 &mdash; 7 Picks for AS Morning Stiffness &amp; Inflammatory Back Pain | SleepWise Reviews</title>
+<title>Best Mattress for Ankylosing Spondylitis &mdash; 7 Picks for AS Morning Stiffness &amp; Inflammatory Back Pain | SleepWise Reviews</title>
 <meta name="description" content="7 mattresses for ankylosing spondylitis (AS) -- medium-firm support to counter spinal fusion tendency, repositioning ease for inflammatory stiffness, and a posture guide for each AS stage.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-ankylosing-spondylitis.html">
-<meta property="og:title" content="Best Mattress for Ankylosing Spondylitis 2025 &mdash; 7 Picks for AS Morning Stiffness">
+<meta property="og:title" content="Best Mattress for Ankylosing Spondylitis &mdash; 7 Picks for AS Morning Stiffness">
 <meta property="og:description" content="7 mattresses for AS -- medium-firm spinal support, repositioning ease for inflammatory stiffness, and an AS stage guide.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-ankylosing-spondylitis.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Ankylosing Spondylitis 2025 -- 7 AS Picks">
+<meta name="twitter:title" content="Best Mattress for Ankylosing Spondylitis -- 7 AS Picks">
 <meta name="twitter:description" content="7 mattresses for ankylosing spondylitis -- spinal support, repositioning ease, AS stage guide.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Ankylosing Spondylitis 2025 -- 7 Picks for AS Morning Stiffness and Inflammatory Back Pain",
+      "headline": "Best Mattress for Ankylosing Spondylitis -- 7 Picks for AS Morning Stiffness and Inflammatory Back Pain",
       "description": "7 mattresses for ankylosing spondylitis with AS stage guide, sleep posture recommendations, and morning stiffness management table.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-ankylosing-spondylitis.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Ankylosing Spondylitis 2025",
+      "name": "Best Mattresses for Ankylosing Spondylitis",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Casper Wave Hybrid", "url": "https://www.amazon.com/s?k=Casper+Wave+Hybrid+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Saatva Classic Firm", "url": "https://www.amazon.com/s?k=Saatva+Classic+Firm+mattress&tag=sleepwiserevi-20"},
@@ -151,7 +151,7 @@ footer a{color:var(--gold);text-decoration:none}
 
 <div class="hero">
   <span class="cat-badge">Health Conditions</span>
-  <h1>Best Mattress for Ankylosing Spondylitis 2025 &mdash; 7 Picks for AS Morning Stiffness &amp; Inflammatory Back Pain</h1>
+  <h1>Best Mattress for Ankylosing Spondylitis &mdash; 7 Picks for AS Morning Stiffness &amp; Inflammatory Back Pain</h1>
   <p class="subtitle">Medium-firm support to counter spinal fusion tendency, easy repositioning for inflammatory stiffness, and posture guide for each AS stage. AS back pain is the opposite of mechanical back pain &mdash; your mattress must reflect that.</p>
 
   <div class="toc">

@@ -300,9 +300,9 @@ footer{background:#111e33;border-top:1px solid #1e3a5f;padding:2rem;text-align:c
 <ul class="related-links">
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/life-stages.html">Life Stages</a></li>
-<li><a href="/posts/best-mattress-teenager.html">Best Mattress for Teenagers 2025 &mdash; 7 Picks for Growing Bodies, Bunk Beds &amp; Tight Budgets</a></li>
-<li><a href="/posts/best-mattress-shift-workers.html">Best Mattress for Shift Workers 2025</a></li>
-<li><a href="/posts/best-mattress-postpartum.html">Best Mattress for Postpartum Recovery 2025</a></li>
+<li><a href="/posts/best-mattress-teenager.html">Best Mattress for Teenagers - Growing Bodies</a></li>
+<li><a href="/posts/best-mattress-shift-workers.html">Best Mattress for Shift Workers - Day Sleeping</a></li>
+<li><a href="/posts/best-mattress-postpartum.html">Best Mattress for Postpartum Recovery - 7 Picks</a></li>
 </ul>
 
 </div>

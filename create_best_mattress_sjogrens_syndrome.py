@@ -4,14 +4,14 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Sjogren\'s Syndrome (2025): 7 Picks for Dry Eyes, Joint Pain &amp; Fatigue Sleep</title>
+<title>Best Mattress for Sjogren\'s Syndrome: 7 Picks for Dry Eyes, Joint Pain &amp; Fatigue Sleep</title>
 <meta name="description" content="Best mattresses for Sjogren\'s syndrome: dry eyes disrupting sleep, joint pain, neuropathy, fatigue, and autoimmune inflammation. 7 expert picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-sjogrens-syndrome.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Mattress for Sjogren\'s Syndrome (2025)",
+  "headline": "Best Mattress for Sjogren\'s Syndrome",
   "description": "7 mattress picks for Sjogren\'s syndrome addressing dry eye sleep disruption, joint pain, neuropathy, fatigue, and autoimmune inflammation.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -132,7 +132,7 @@ nav.breadcrumb span{color:var(--gold)}
 <div class="container">
 <nav class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">All Posts</a> &rsaquo; <span>Best Mattress for Sjogren\'s Syndrome</span></nav>
 
-<h1>Best Mattress for Sjogren\'s Syndrome (2025): 7 Picks for Dry Eyes, Joint Pain &amp; Fatigue Sleep</h1>
+<h1>Best Mattress for Sjogren\'s Syndrome: 7 Picks for Dry Eyes, Joint Pain &amp; Fatigue Sleep</h1>
 <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 
 <p class="intro">Sjogren\'s syndrome disrupts sleep from multiple angles simultaneously: dry eyes cause corneal pain and photophobia that fractures sleep architecture, dry mouth triggers repeated nighttime drinking and bathroom trips, joint pain from arthropathy creates positional discomfort, and small fiber neuropathy produces burning extremity pain at night. The right mattress reduces pressure accumulation at inflamed joints, supports consistent side-sleeping for eye protection, and minimizes the disruption of nocturia exits. These 7 picks address the distinct layered sleep pathology of primary and secondary Sjogren\'s disease.</p>
@@ -272,8 +272,8 @@ nav.breadcrumb span{color:var(--gold)}
 <ul class="related-links">
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
-<li><a href="/posts/best-mattress-sacroiliac-joint-pain.html">Best Mattress for Sacroiliac Joint Pain (2025): 7 Picks for SI Joint Dysfunction &amp; Pelvic Stability Sleep</a></li>
-<li><a href="/posts/best-mattress-peripheral-artery-disease.html">Best Mattress for Peripheral Artery Disease (2025): 7 Picks for PAD Rest Pain &amp; Leg Positioning</a></li>
+<li><a href="/posts/best-mattress-sacroiliac-joint-pain.html">Best Mattress for Sacroiliac Joint Pain: 7 Picks</a></li>
+<li><a href="/posts/best-mattress-peripheral-artery-disease.html">Best Mattress for Peripheral Artery Disease: 7 Picks</a></li>
 <li><a href="/posts/best-mattress-osteoarthritis.html">Best Mattress for Osteoarthritis (2026): 7 Picks for Joint Pain Relief</a></li>
 </ul>
 

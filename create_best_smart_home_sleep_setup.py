@@ -7,13 +7,13 @@ html = r'''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Best Smart Home Sleep Setup 2025 — Automate Your Bedroom for Better Sleep</title>
+<title>Best Smart Home Sleep Setup — Automate Your Bedroom for Better Sleep</title>
 <meta name="description" content="The best smart home devices for sleep reviewed. Automate lighting, temperature, sound, and sleep tracking with Amazon Echo, Philips Hue, Nest Thermostat, and more.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-smart-home-sleep-setup.html">
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
-<meta property="og:title" content="Best Smart Home Sleep Setup 2025 — Automate Your Bedroom for Better Sleep">
+<meta property="og:title" content="Best Smart Home Sleep Setup — Automate Your Bedroom for Better Sleep">
 <meta property="og:description" content="Seven smart home devices reviewed for sleep automation. Control lighting, temperature, sound, and tracking with one integrated system.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-smart-home-sleep-setup.html">
 <meta property="og:site_name" content="SleepWiseReviews">
@@ -24,7 +24,7 @@ html = r'''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Smart Home Sleep Setup 2025">
+<meta name="twitter:title" content="Best Smart Home Sleep Setup">
 <meta name="twitter:description" content="Automate your bedroom for better sleep. Seven smart devices reviewed for lighting, temperature, sound, and tracking integration.">
 <meta name="twitter:image" content="https://sleepwisereviews.com/assets/images/best-smart-home-sleep-setup.jpg">
 
@@ -34,7 +34,7 @@ html = r'''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Smart Home Sleep Setup 2025",
+      "headline": "Best Smart Home Sleep Setup",
       "description": "The best smart home devices for sleep automation reviewed for lighting, temperature, sound, and tracking.",
       "url": "https://sleepwisereviews.com/posts/best-smart-home-sleep-setup.html",
       "datePublished": "2025-05-25",
@@ -47,12 +47,12 @@ html = r'''<!DOCTYPE html>
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
         {"@type": "ListItem", "position": 2, "name": "Sleep Products", "item": "https://sleepwisereviews.com/posts/index.html"},
-        {"@type": "ListItem", "position": 3, "name": "Best Smart Home Sleep Setup 2025", "item": "https://sleepwisereviews.com/posts/best-smart-home-sleep-setup.html"}
+        {"@type": "ListItem", "position": 3, "name": "Best Smart Home Sleep Setup", "item": "https://sleepwisereviews.com/posts/best-smart-home-sleep-setup.html"}
       ]
     },
     {
       "@type": "ItemList",
-      "name": "Best Smart Home Sleep Setup 2025",
+      "name": "Best Smart Home Sleep Setup",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Amazon Echo (4th Gen)"},
         {"@type": "ListItem", "position": 2, "name": "Philips Hue White Ambiance Starter Kit"},
@@ -183,7 +183,7 @@ main{max-width:900px;margin:0 auto;padding:36px 20px 60px}
 </header>
 
 <div class="hero">
-  <h1>Best <span>Smart Home Sleep Setup</span> 2025</h1>
+  <h1>Best <span>Smart Home Sleep Setup</span></h1>
   <p class="sub">Automate your bedroom for better sleep. Seven smart devices reviewed for lighting automation, temperature control, sound management, and passive sleep tracking.</p>
   <div class="meta">
     <span>7 Devices Reviewed</span>

@@ -4,14 +4,14 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Peripheral Artery Disease (2025): 7 Picks for PAD Rest Pain &amp; Leg Positioning</title>
+<title>Best Mattress for Peripheral Artery Disease: 7 Picks for PAD Rest Pain &amp; Leg Positioning</title>
 <meta name="description" content="Best mattresses for peripheral artery disease: PAD rest pain, position-dependent leg ischemia relief, heel pressure prevention, diabetes overlap, and sleep-disrupting claudication. 7 expert picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-peripheral-artery-disease.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Mattress for Peripheral Artery Disease (2025)",
+  "headline": "Best Mattress for Peripheral Artery Disease",
   "description": "7 mattress picks for PAD addressing rest pain, position-dependent leg ischemia relief, heel pressure ulcer prevention, diabetes overlap, and claudication-disrupted sleep.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -134,7 +134,7 @@ nav.breadcrumb span{color:var(--gold)}
 <div class="container">
 <nav class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">All Posts</a> &rsaquo; <span>Best Mattress for Peripheral Artery Disease</span></nav>
 
-<h1>Best Mattress for Peripheral Artery Disease (2025): 7 Picks for PAD Rest Pain &amp; Leg Positioning</h1>
+<h1>Best Mattress for Peripheral Artery Disease: 7 Picks for PAD Rest Pain &amp; Leg Positioning</h1>
 <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 
 <p class="intro">Peripheral artery disease creates a sleep challenge that is mechanically opposite to most pain conditions: PAD rest pain worsens with leg elevation and improves with dependent positioning, while the standard mattress advice of "elevate for pain" is contraindicated. The mattress must achieve sub-capillary pressure at the heel (the first tissue to develop pressure injuries in PAD), support a flat or slightly dependent leg position, and accommodate the frequent nocturia and partner care needs common in advanced PAD. These 7 picks address the distinct vascular physiology of PAD, claudication-disrupted sleep, and diabetic PAD overlap.</p>
@@ -279,8 +279,8 @@ nav.breadcrumb span{color:var(--gold)}
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
 <li><a href="/posts/best-mattress-pad.html">Best Mattress Pads 2026: Protection + Comfort in One Layer</a></li>
-<li><a href="/posts/best-mattress-interstitial-lung-disease.html">Best Mattress for Interstitial Lung Disease (2025): 7 Picks for ILD, Pulmonary Fibrosis &amp; Breathlessness Sleep</a></li>
-<li><a href="/posts/best-mattress-sjogrens-syndrome.html">Best Mattress for Sjogren's Syndrome (2025): 7 Picks for Dry Eyes, Joint Pain &amp; Fatigue Sleep</a></li>
+<li><a href="/posts/best-mattress-interstitial-lung-disease.html">Best Mattress for Interstitial Lung Disease: 7 Picks</a></li>
+<li><a href="/posts/best-mattress-sjogrens-syndrome.html">Best Mattress for Sjogren&#x27;s Syndrome: 7 Picks</a></li>
 </ul>
 
 </div>

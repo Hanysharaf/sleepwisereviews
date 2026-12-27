@@ -3,15 +3,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best King Mattress 2025 — Top Picks for Every Sleeper and Budget</title>
+<title>Best King Mattress — Top Picks for Every Sleeper and Budget</title>
 <meta name="description" content="King is the ultimate sleep upgrade — 16 inches wider than queen. We tested 7 top king mattresses for couples, back pain, hot sleepers, and every budget from $600 to $3,000+.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-king-mattress.html">
-<meta property="og:title" content="Best King Mattress 2025 — Top Picks for Every Sleeper and Budget">
+<meta property="og:title" content="Best King Mattress — Top Picks for Every Sleeper and Budget">
 <meta property="og:description" content="7 king mattresses — couples, back pain, hot sleepers, and budgets from $600 to $3,000+.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-king-mattress.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best King Mattress 2025">
+<meta name="twitter:title" content="Best King Mattress">
 <meta name="twitter:description" content="7 top king mattress picks — couples, comfort, and every budget covered.">
 <script type="application/ld+json">
 {
@@ -19,8 +19,8 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best King Mattress 2025 — Top Picks for Every Sleeper and Budget",
-      "description": "Comprehensive guide to the best king mattresses for 2025 across all sleeper types and budgets.",
+      "headline": "Best King Mattress — Top Picks for Every Sleeper and Budget",
+      "description": "Comprehensive guide to the best king mattresses across all sleeper types and budgets.",
       "url": "https://sleepwisereviews.com/posts/best-king-mattress.html",
       "datePublished": "2025-01-01",
       "dateModified": "2025-10-01",
@@ -37,7 +37,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best King Mattresses 2025",
+      "name": "Best King Mattresses",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic King"},
         {"@type": "ListItem", "position": 2, "name": "Purple Restore Plus Hybrid King"},
@@ -144,7 +144,7 @@ html = """<!DOCTYPE html>
 <div class="container">
 
 <span class="badge">Mattresses &amp; Bedding</span>
-<h1>Best King Mattress 2025 — Top Picks for Every Sleeper and Budget</h1>
+<h1>Best King Mattress — Top Picks for Every Sleeper and Budget</h1>
 <p class="subtitle">At 76 x 80 inches, a king mattress gives each person in a couple 38 inches of personal space — the same as a twin bed. It's the ultimate sleep upgrade for couples, hot sleepers, and anyone who values space. Here are the 7 best king mattresses we've tested in 2025.</p>
 
 <div class="toc">

@@ -6,15 +6,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Postpartum Recovery 2025 — 7 Picks for New Mothers</title>
-<meta name="description" content="Best mattresses for postpartum recovery 2025. 7 expert picks for C-section recovery, breastfeeding positioning, hormonal night sweats, and safe multiple nighttime exits.">
+<title>Best Mattress for Postpartum Recovery — 7 Picks for New Mothers</title>
+<meta name="description" content="Best mattresses for postpartum recovery. 7 expert picks for C-section recovery, breastfeeding positioning, hormonal night sweats, and safe multiple nighttime exits.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-postpartum.html">
-<meta property="og:title" content="Best Mattress for Postpartum Recovery 2025 — 7 Picks for New Mothers">
+<meta property="og:title" content="Best Mattress for Postpartum Recovery — 7 Picks for New Mothers">
 <meta property="og:description" content="C-section recovery, nursing positioning, hormonal night sweats, and 6+ nighttime wakeups. These 7 mattresses are designed for the specific challenges of postpartum sleep.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-postpartum.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Postpartum Recovery 2025">
+<meta name="twitter:title" content="Best Mattress for Postpartum Recovery">
 <meta name="twitter:description" content="7 mattress picks for postpartum — C-section exit, breastfeeding support, night sweats, partner motion isolation.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Postpartum Recovery 2025",
+      "headline": "Best Mattress for Postpartum Recovery",
       "description": "Expert picks for new mothers recovering from birth: C-section exit ease, breastfeeding positioning, hormonal night sweats, and surviving 12 weeks of fragmented sleep.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-postpartum.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Postpartum Recovery 2025",
+      "name": "Best Mattresses for Postpartum Recovery",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic Plush Soft — Best Overall for Postpartum"},
         {"@type": "ListItem", "position": 2, "name": "Purple Restore Hybrid — Best for Postpartum Night Sweats"},
@@ -149,7 +149,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <body>
 <header>
   <span class="badge">Life Stages</span>
-  <h1>Best Mattress for Postpartum Recovery 2025</h1>
+  <h1>Best Mattress for Postpartum Recovery</h1>
   <p class="subtitle">7 expert picks for new mothers &mdash; C-section exit ease, breastfeeding positioning, hormonal night sweats, and protecting a partner&rsquo;s sleep through 12 weeks of feeds.</p>
   <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 </header>

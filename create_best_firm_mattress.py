@@ -6,10 +6,10 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Firm Mattress 2025: Top Picks for Back Sleepers &amp; Heavy Sleepers | SleepWise Reviews</title>
-  <meta name="description" content="The best firm mattresses of 2025 -- tested for back sleepers, stomach sleepers, and heavy sleepers. Hybrid and foam options ranked for support, durability, and value.">
+  <title>Best Firm Mattress: Top Picks for Back Sleepers &amp; Heavy Sleepers | SleepWise Reviews</title>
+  <meta name="description" content="The best firm mattresses -- tested for back sleepers, stomach sleepers, and heavy sleepers. Hybrid and foam options ranked for support, durability, and value.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-firm-mattress.html">
-  <meta property="og:title" content="Best Firm Mattress 2025: For Back &amp; Heavy Sleepers">
+  <meta property="og:title" content="Best Firm Mattress: For Back &amp; Heavy Sleepers">
   <meta property="og:description" content="Top firm mattress picks ranked for back support, spinal alignment, and durability. Saatva, WinkBed, Brooklyn Bedding, and more.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-firm-mattress.html">
   <meta property="og:type" content="article">
@@ -18,9 +18,9 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@graph": [
-      {"@type": "Article", "headline": "Best Firm Mattress 2025", "url": "https://sleepwisereviews.com/posts/best-firm-mattress.html", "datePublished": "2025-10-20", "dateModified": "2025-11-28", "author": {"@type": "Organization", "name": "SleepWise Reviews"}, "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"}},
-      {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"}, {"@type": "ListItem", "position": 2, "name": "Mattresses & Bedding", "item": "https://sleepwisereviews.com/posts/index.html"}, {"@type": "ListItem", "position": 3, "name": "Best Firm Mattress 2025"}]},
-      {"@type": "ItemList", "name": "Best Firm Mattresses 2025", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Saatva Classic Firm"}, {"@type": "ListItem", "position": 2, "name": "WinkBed Firmer"}, {"@type": "ListItem", "position": 3, "name": "Brooklyn Bedding Titan Firm"}, {"@type": "ListItem", "position": 4, "name": "Bear Elite Hybrid Firm"}, {"@type": "ListItem", "position": 5, "name": "GhostBed Classic"}, {"@type": "ListItem", "position": 6, "name": "Purple Restore Firm"}, {"@type": "ListItem", "position": 7, "name": "Nolah Evolution Firm"}]},
+      {"@type": "Article", "headline": "Best Firm Mattress", "url": "https://sleepwisereviews.com/posts/best-firm-mattress.html", "datePublished": "2025-10-20", "dateModified": "2025-11-28", "author": {"@type": "Organization", "name": "SleepWise Reviews"}, "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"}},
+      {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"}, {"@type": "ListItem", "position": 2, "name": "Mattresses & Bedding", "item": "https://sleepwisereviews.com/posts/index.html"}, {"@type": "ListItem", "position": 3, "name": "Best Firm Mattress"}]},
+      {"@type": "ItemList", "name": "Best Firm Mattresses", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Saatva Classic Firm"}, {"@type": "ListItem", "position": 2, "name": "WinkBed Firmer"}, {"@type": "ListItem", "position": 3, "name": "Brooklyn Bedding Titan Firm"}, {"@type": "ListItem", "position": 4, "name": "Bear Elite Hybrid Firm"}, {"@type": "ListItem", "position": 5, "name": "GhostBed Classic"}, {"@type": "ListItem", "position": 6, "name": "Purple Restore Firm"}, {"@type": "ListItem", "position": 7, "name": "Nolah Evolution Firm"}]},
       {"@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": "Who should sleep on a firm mattress?", "acceptedAnswer": {"@type": "Answer", "text": "Firm mattresses are best for stomach sleepers, back sleepers who need more support, and heavy sleepers over 230 pounds. Stomach sleepers especially benefit from firm surfaces because a soft mattress allows the hips to sink and the spine to hyperextend, which strains the lower back. Back sleepers with lower back pain often do better on a firm surface that prevents the hips from sinking below the shoulder line."}},
         {"@type": "Question", "name": "Is a firm mattress better for your back?", "acceptedAnswer": {"@type": "Answer", "text": "Not universally. Research shows that medium-firm mattresses reduce back pain for most sleepers. However, back sleepers and stomach sleepers specifically tend to do better on firmer surfaces (7-8/10 firmness) because they need more hip support and less contouring. Side sleepers typically experience more pressure pain on firm mattresses because the hip and shoulder cannot sink enough to maintain spinal alignment."}},
@@ -101,7 +101,7 @@ html = '''<!DOCTYPE html>
 </header>
 
 <div class="hero">
-  <h1>Best Firm Mattress 2025: For Back Sleepers, Stomach Sleepers &amp; Heavy Sleepers</h1>
+  <h1>Best Firm Mattress: For Back Sleepers, Stomach Sleepers &amp; Heavy Sleepers</h1>
   <p class="sub">Firm mattresses are not for everyone -- but for back sleepers, stomach sleepers, and heavier builds, the right firm mattress is the difference between waking refreshed and waking in pain. We tested 13 firm mattresses over 12 months.</p>
   <div class="meta">Updated November 2025 &bull; 7 Mattresses Reviewed &bull; Firmness Range: 7-9/10</div>
 </div>

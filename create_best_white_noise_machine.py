@@ -4,17 +4,17 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best White Noise Machine 2025: Top 7 for Sleep, Baby & Office</title>
+<title>Best White Noise Machine 2026: Top 7 for Sleep, Baby & Office</title>
 <meta name="description" content="White noise machines mask disruptive sounds and improve sleep quality. We reviewed 7 top picks for adults, babies, and offices — including fan-based and digital models.">
-<meta name="keywords" content="best white noise machine, white noise machine for sleep, white noise machine baby, best sound machine 2025, white noise for office, LectroFan, Marpac Dohm">
+<meta name="keywords" content="best white noise machine, white noise machine for sleep, white noise machine baby, best sound machine, white noise for office, LectroFan, Marpac Dohm">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-white-noise-machine.html">
-<meta property="og:title" content="Best White Noise Machine 2025: Top 7 for Sleep, Baby & Office">
+<meta property="og:title" content="Best White Noise Machine 2026: Top 7 for Sleep, Baby & Office">
 <meta property="og:description" content="We reviewed 7 white noise machines for adults, babies, and office use. Fan-based and digital options compared.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-white-noise-machine.html">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best White Noise Machine 2025: Top 7 for Sleep, Baby & Office">
+<meta name="twitter:title" content="Best White Noise Machine 2026: Top 7 for Sleep, Baby & Office">
 <meta name="twitter:description" content="We ranked 7 white noise machines for sleep, baby rooms, and office noise masking.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best White Noise Machine 2025: Top 7 for Sleep, Baby & Office",
+      "headline": "Best White Noise Machine 2026: Top 7 for Sleep, Baby & Office",
       "description": "We reviewed the 7 best white noise machines for adults, babies, and office noise masking.",
       "author": {"@type": "Organization", "name": "SleepWise Reviews"},
       "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best White Noise Machines 2025",
+      "name": "Best White Noise Machines 2026",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "LectroFan Classic"},
         {"@type": "ListItem", "position": 2, "name": "Marpac Dohm Classic"},
@@ -167,8 +167,8 @@ html = """<!DOCTYPE html>
 </header>
 
 <section class="hero">
-  <div class="badge">2025 Expert Review</div>
-  <h1>Best White Noise Machine 2025: Top 7 for Sleep, Baby & Office</h1>
+  <div class="badge">Expert Review</div>
+  <h1>Best White Noise Machine 2026: Top 7 for Sleep, Baby & Office</h1>
   <p>White noise masks disruptive sounds and helps you fall asleep faster and stay asleep longer. We tested 7 machines to find the best for every situation.</p>
   <div class="meta">
     <span>7 Machines Reviewed</span>

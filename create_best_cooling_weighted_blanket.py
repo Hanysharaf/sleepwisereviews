@@ -7,13 +7,13 @@ html = r'''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Best Cooling Weighted Blankets 2025 — Beat the Heat While Calming Anxiety</title>
+<title>Best Cooling Weighted Blankets — Beat the Heat While Calming Anxiety</title>
 <meta name="description" content="The best cooling weighted blankets for hot sleepers. Breathable cotton knit to bamboo dual-sided designs — reviewed for weight, heat dissipation, and anxiety relief.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-cooling-weighted-blanket.html">
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
-<meta property="og:title" content="Best Cooling Weighted Blankets 2025 — Beat the Heat While Calming Anxiety">
+<meta property="og:title" content="Best Cooling Weighted Blankets — Beat the Heat While Calming Anxiety">
 <meta property="og:description" content="The best cooling weighted blankets for hot sleepers. Breathable cotton knit to bamboo dual-sided designs — reviewed for weight, heat dissipation, and anxiety relief.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-cooling-weighted-blanket.html">
 <meta property="og:site_name" content="SleepWiseReviews">
@@ -24,7 +24,7 @@ html = r'''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Cooling Weighted Blankets 2025">
+<meta name="twitter:title" content="Best Cooling Weighted Blankets">
 <meta name="twitter:description" content="Breathable cotton knit to bamboo dual-sided designs for hot sleepers who need deep-pressure calm without overheating.">
 <meta name="twitter:image" content="https://sleepwisereviews.com/assets/images/best-cooling-weighted-blanket.jpg">
 
@@ -34,7 +34,7 @@ html = r'''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Cooling Weighted Blankets 2025",
+      "headline": "Best Cooling Weighted Blankets",
       "description": "The best cooling weighted blankets for hot sleepers reviewed for weight, heat dissipation, and anxiety relief.",
       "url": "https://sleepwisereviews.com/posts/best-cooling-weighted-blanket.html",
       "datePublished": "2025-05-25",
@@ -47,12 +47,12 @@ html = r'''<!DOCTYPE html>
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
         {"@type": "ListItem", "position": 2, "name": "Sleep Products", "item": "https://sleepwisereviews.com/posts/index.html"},
-        {"@type": "ListItem", "position": 3, "name": "Best Cooling Weighted Blankets 2025", "item": "https://sleepwisereviews.com/posts/best-cooling-weighted-blanket.html"}
+        {"@type": "ListItem", "position": 3, "name": "Best Cooling Weighted Blankets", "item": "https://sleepwisereviews.com/posts/best-cooling-weighted-blanket.html"}
       ]
     },
     {
       "@type": "ItemList",
-      "name": "Best Cooling Weighted Blankets 2025",
+      "name": "Best Cooling Weighted Blankets",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Bearaby Cotton Napper"},
         {"@type": "ListItem", "position": 2, "name": "YnM Cooling Weighted Blanket"},
@@ -176,7 +176,7 @@ main{max-width:900px;margin:0 auto;padding:36px 20px 60px}
 </header>
 
 <div class="hero">
-  <h1>Best <span>Cooling Weighted Blankets</span> 2025</h1>
+  <h1>Best <span>Cooling Weighted Blankets</span></h1>
   <p class="sub">Deep-pressure calm without the heat trap. Seven breathable options for hot sleepers who can't give up the anxiety-relief benefits.</p>
   <div class="meta">
     <span>7 Blankets Reviewed</span>

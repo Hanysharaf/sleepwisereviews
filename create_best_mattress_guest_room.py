@@ -3,16 +3,16 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Guest Room 2025: 7 Picks That Work for Everyone</title>
+<title>Best Mattress for Guest Room: 7 Picks That Work for Everyone</title>
 <meta name="description" content="Choosing a guest room mattress? It needs to work for all sleep positions and body types. We tested 7 options for versatility, value, easy setup, and space-saving design.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-guest-room.html">
-<meta property="og:title" content="Best Mattress for Guest Room 2025: 7 Picks That Work for Everyone">
+<meta property="og:title" content="Best Mattress for Guest Room: 7 Picks That Work for Everyone">
 <meta property="og:description" content="Choosing a guest room mattress? We tested 7 options for versatility, value, easy setup, and space-saving design.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-guest-room.html">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Guest Room 2025: 7 Picks That Work for Everyone">
+<meta name="twitter:title" content="Best Mattress for Guest Room: 7 Picks That Work for Everyone">
 <meta name="twitter:description" content="Choosing a guest room mattress? We tested 7 options for versatility, value, and easy setup.">
 <script type="application/ld+json">
 {
@@ -20,7 +20,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Guest Room 2025: 7 Picks That Work for Everyone",
+      "headline": "Best Mattress for Guest Room: 7 Picks That Work for Everyone",
       "description": "Choosing a guest room mattress? We tested 7 options for versatility, value, easy setup, and space-saving design.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-guest-room.html",
       "datePublished": "2025-05-01",
@@ -38,7 +38,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Guest Room Mattresses 2025",
+      "name": "Best Guest Room Mattresses",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Casper Original Hybrid — Best Overall Guest Room Mattress"},
         {"@type": "ListItem", "position": 2, "name": "Saatva Classic — Best Luxury Guest Room Mattress"},
@@ -161,7 +161,7 @@ footer a{color:var(--muted)}
 <main class="container">
 <section class="hero">
 <div class="badge">Mattresses &amp; Bedding</div>
-<h1>Best Mattress for Guest Room 2025: 7 Picks That Work for Everyone</h1>
+<h1>Best Mattress for Guest Room: 7 Picks That Work for Everyone</h1>
 <p class="lead">A guest room mattress has one job: make every guest comfortable, regardless of their sleep position, body type, or temperature preference. We tested 7 mattresses for versatility, value, longevity under low-use conditions, and ease of setup.</p>
 <div class="update-bar"><strong>Last updated:</strong> May 2025 &nbsp;|&nbsp; <strong>Mattresses reviewed:</strong> 7 &nbsp;|&nbsp; <strong>Price range:</strong> $249 to $1,595</div>
 </section>

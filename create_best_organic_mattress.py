@@ -3,23 +3,23 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Organic Mattress 2025: 7 Non-Toxic Picks Certified &amp; Tested | SleepWise Reviews</title>
-  <meta name="description" content="We reviewed 7 GOTS and GOLS certified organic mattresses for 2025. No greenwashing -- only mattresses that earned their certifications. Picks for every sleep style and budget.">
+  <title>Best Organic Mattress: 7 Non-Toxic Picks Certified &amp; Tested | SleepWise Reviews</title>
+  <meta name="description" content="We reviewed 7 GOTS and GOLS certified organic mattresses. No greenwashing -- only mattresses that earned their certifications. Picks for every sleep style and budget.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-organic-mattress.html">
-  <meta property="og:title" content="Best Organic Mattress 2025: 7 Non-Toxic Picks Certified and Tested">
-  <meta property="og:description" content="We reviewed 7 GOTS and GOLS certified organic mattresses for 2025. No greenwashing -- only mattresses that earned their certifications.">
+  <meta property="og:title" content="Best Organic Mattress: 7 Non-Toxic Picks Certified and Tested">
+  <meta property="og:description" content="We reviewed 7 GOTS and GOLS certified organic mattresses. No greenwashing -- only mattresses that earned their certifications.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-organic-mattress.html">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Organic Mattress 2025: 7 Non-Toxic Picks Certified and Tested">
-  <meta name="twitter:description" content="We reviewed 7 GOTS and GOLS certified organic mattresses for 2025. No greenwashing -- only mattresses that earned their certifications.">
+  <meta name="twitter:title" content="Best Organic Mattress: 7 Non-Toxic Picks Certified and Tested">
+  <meta name="twitter:description" content="We reviewed 7 GOTS and GOLS certified organic mattresses. No greenwashing -- only mattresses that earned their certifications.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Best Organic Mattress 2025: 7 Non-Toxic Picks Certified and Tested",
-    "description": "We reviewed 7 GOTS and GOLS certified organic mattresses for 2025. No greenwashing -- only mattresses that earned their certifications. Picks for every sleep style and budget.",
+    "headline": "Best Organic Mattress: 7 Non-Toxic Picks Certified and Tested",
+    "description": "We reviewed 7 GOTS and GOLS certified organic mattresses. No greenwashing -- only mattresses that earned their certifications. Picks for every sleep style and budget.",
     "url": "https://sleepwisereviews.com/posts/best-organic-mattress.html",
     "datePublished": "2025-05-25",
     "dateModified": "2025-05-25",
@@ -34,7 +34,7 @@ html = '''<!DOCTYPE html>
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
       {"@type": "ListItem", "position": 2, "name": "Mattresses and Bedding", "item": "https://sleepwisereviews.com/posts/index.html#mattresses"},
-      {"@type": "ListItem", "position": 3, "name": "Best Organic Mattress 2025", "item": "https://sleepwisereviews.com/posts/best-organic-mattress.html"}
+      {"@type": "ListItem", "position": 3, "name": "Best Organic Mattress", "item": "https://sleepwisereviews.com/posts/best-organic-mattress.html"}
     ]
   }
   </script>
@@ -42,7 +42,7 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Best Organic Mattresses 2025",
+    "name": "Best Organic Mattresses",
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Avocado Green Mattress"},
@@ -174,12 +174,12 @@ html = '''<!DOCTYPE html>
 <div class="breadcrumb">
   <a href="https://sleepwisereviews.com">Home</a> &rsaquo;
   <a href="https://sleepwisereviews.com/posts/index.html">Reviews</a> &rsaquo;
-  Best Organic Mattress 2025
+  Best Organic Mattress
 </div>
 
 <div class="hero">
   <div class="badge">Non-Toxic Sleep</div>
-  <h1>Best Organic Mattress 2025: 7 Non-Toxic Picks Certified &amp; Tested</h1>
+  <h1>Best Organic Mattress: 7 Non-Toxic Picks Certified &amp; Tested</h1>
   <p class="subtitle">GOLS and GOTS certified picks only -- we cut through the greenwashing so you know exactly what you are sleeping on.</p>
   <div class="meta">
     <span>Updated May 2025</span>
@@ -552,7 +552,7 @@ html = '''<!DOCTYPE html>
 
   <h2>Related Guides</h2>
   <p>
-    <a href="https://sleepwisereviews.com/posts/best-latex-mattress.html" style="color:var(--gold);">Best Latex Mattress 2025</a> &nbsp;|&nbsp;
+    <a href="https://sleepwisereviews.com/posts/best-latex-mattress.html" style="color:var(--gold);">Best Latex Mattress: Natural Comfort &amp; Durability</a> &nbsp;|&nbsp;
     <a href="https://sleepwisereviews.com/posts/best-mattress-back-sleepers.html" style="color:var(--gold);">Best Mattress for Back Sleepers</a> &nbsp;|&nbsp;
     <a href="https://sleepwisereviews.com/posts/best-mattresses-back-pain.html" style="color:var(--gold);">Best Mattress for Back Pain</a>
   </p>

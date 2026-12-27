@@ -485,7 +485,7 @@ footer a{color:var(--gold);text-decoration:none}
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
 <li><a href="/posts/best-mattress-dermatomyositis.html">Best Mattress for Dermatomyositis (2026) &mdash; 7 Picks for DM Sleep</a></li>
-<li><a href="/posts/best-mattress-interstitial-lung-disease.html">Best Mattress for Interstitial Lung Disease (2025): 7 Picks for ILD, Pulmonary Fibrosis &amp; Breathlessness Sleep</a></li>
+<li><a href="/posts/best-mattress-interstitial-lung-disease.html">Best Mattress for Interstitial Lung Disease: 7 Picks</a></li>
 <li><a href="/posts/best-mattress-inflammatory-bowel-disease.html">Best Mattress for Inflammatory Bowel Disease &mdash; Crohn's &amp; Colitis (2026)</a></li>
 </ul>
   </div>
