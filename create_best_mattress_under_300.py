@@ -514,7 +514,7 @@ html = '''<!DOCTYPE html>
   <p>
     <a href="https://sleepwisereviews.com/posts/best-mattress-under-500.html" style="color:var(--gold);">Best Mattress Under $500</a> &nbsp;|&nbsp;
     <a href="https://sleepwisereviews.com/posts/best-mattress-under-1000.html" style="color:var(--gold);">Best Mattress Under $1,000</a> &nbsp;|&nbsp;
-    <a href="https://sleepwisereviews.com/posts/best-memory-foam-mattress.html" style="color:var(--gold);">Best Memory Foam Mattress: 7 Top Picks Tested</a>
+    <a href="https://sleepwisereviews.com/posts/best-memory-foam-mattress.html" style="color:var(--gold);">Best Memory Foam Mattress</a>
   </p>
 
   <div class="faq-section" id="faq">

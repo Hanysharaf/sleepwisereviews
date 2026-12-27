@@ -21,12 +21,12 @@ fixes = [
     (
         '        <a class="article-card" href="posts/best-king-size-mattress.html">\n'
         '          <div class="card-badge">Mattresses</div>\n'
-        '          <h3>Best King Size Mattress: Reviewed for Couples</h3>\n'
+        '          <h3>Best King Size Mattress</h3>\n'
         '          <p>14-month test of 16 king mattresses for couples. Motion isolation, edge support, and temperature regulation -- Saatva, Purple, WinkBed, Helix ranked.</p>\n'
         '        </a>',
         '        <a class="article-card" href="posts/best-king-size-mattress.html">\n'
         '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-        '          <h3>Best King Size Mattress: Reviewed for Couples</h3>\n'
+        '          <h3>Best King Size Mattress</h3>\n'
         '          <p>14-month test of 16 king mattresses for couples. Motion isolation, edge support, and temperature regulation -- Saatva, Purple, WinkBed, Helix ranked.</p>\n'
         '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
         '        </a>'
@@ -47,12 +47,12 @@ fixes = [
     (
         '        <a class="article-card" href="posts/best-sleep-mask.html">\n'
         '          <div class="card-badge">Sleep Products</div>\n'
-        '          <h3>Best Sleep Masks: Reviewed for Blackout and Comfort</h3>\n'
+        '          <h3>Best Sleep Masks</h3>\n'
         '          <p>Tested for total blackout, eye comfort, and side-sleeper fit. Manta, Alaska Bear, Bucky, and more — ranked by 90 nights of real testing.</p>\n'
         '        </a>',
         '        <a class="article-card" href="posts/best-sleep-mask.html">\n'
         '          <div class="card-cat">Sleep Products</div>\n'
-        '          <h3>Best Sleep Masks: Reviewed for Blackout and Comfort</h3>\n'
+        '          <h3>Best Sleep Masks</h3>\n'
         '          <p>Tested for total blackout, eye comfort, and side-sleeper fit. Manta, Alaska Bear, Bucky, and more — ranked by 90 nights of real testing.</p>\n'
         '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
         '        </a>'

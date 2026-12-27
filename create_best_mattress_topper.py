@@ -534,7 +534,7 @@ html = '''<!DOCTYPE html>
 
   <h2>Related Guides</h2>
   <p>
-    <a href="https://sleepwisereviews.com/posts/best-memory-foam-mattress.html" style="color:var(--gold);">Best Memory Foam Mattress: 7 Top Picks Tested</a> &nbsp;|&nbsp;
+    <a href="https://sleepwisereviews.com/posts/best-memory-foam-mattress.html" style="color:var(--gold);">Best Memory Foam Mattress</a> &nbsp;|&nbsp;
     <a href="https://sleepwisereviews.com/posts/best-latex-mattress.html" style="color:var(--gold);">Best Latex Mattress: Natural Comfort &amp; Durability</a> &nbsp;|&nbsp;
     <a href="https://sleepwisereviews.com/posts/best-mattress-under-500.html" style="color:var(--gold);">Best Mattress Under $500</a>
   </p>
