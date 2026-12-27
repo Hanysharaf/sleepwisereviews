@@ -60,12 +60,12 @@ fixes = [
     (
         '        <a class="article-card" href="posts/best-cooling-pillow.html">\n'
         '          <div class="card-badge">Bedding</div>\n'
-        '          <h3>Best Cooling Pillows 2026: Gel, Latex, Buckwheat, PCM</h3>\n'
+        '          <h3>Best Cooling Pillows</h3>\n'
         '          <p>Science-backed picks that sleep cold all night — PCM tech, gel foam, and natural latex options for hot sleepers.</p>\n'
         '        </a>',
         '        <a class="article-card" href="posts/best-cooling-pillow.html">\n'
         '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-        '          <h3>Best Cooling Pillows 2026: Gel, Latex, Buckwheat, PCM</h3>\n'
+        '          <h3>Best Cooling Pillows</h3>\n'
         '          <p>Science-backed picks that sleep cold all night — PCM tech, gel foam, and natural latex options for hot sleepers.</p>\n'
         '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
         '        </a>'

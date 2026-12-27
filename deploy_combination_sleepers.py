@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-mattress-petite-side-
 card = (
     '        <a class="article-card" href="posts/best-mattress-combination-sleepers.html">\n'
     '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-    '          <h3>Best Mattress for Combination Sleepers: 7 Top Picks</h3>\n'
+    '          <h3>Best Mattress for Combination Sleepers</h3>\n'
     '          <p>Switch from back to side to stomach all night? You need responsiveness, medium firmness, and multi-position support. 7 picks ranked for position changers. Casper Wave, Purple, Saatva tested.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'
