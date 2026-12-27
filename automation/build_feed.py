@@ -15,6 +15,7 @@ import html
 import io
 import re
 import sys
+import unicodedata
 import zlib
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -71,7 +72,7 @@ def pin_title(page):
 
 
 # ── Pin image ─────────────────────────────────────────────────────────────────
-def _font(names, size):
+def _truetype(names, size):
     from PIL import ImageFont
 
     for name in names:
@@ -79,7 +80,24 @@ def _font(names, size):
             return ImageFont.truetype(name, size)
         except OSError:
             continue
-    return ImageFont.load_default(size)
+    return None
+
+
+def _font(names, size):
+    from PIL import ImageFont
+
+    return _truetype(names, size) or ImageFont.load_default(size)
+
+
+def _ascii(text):
+    """Pillow's built-in font draws accents and dashes as empty boxes."""
+    text = text.translate(str.maketrans({
+        "\u2013": "-", "\u2014": "-", "\u2018": "'", "\u2019": "'",
+        "\u201c": '"', "\u201d": '"', "\u2026": "...",
+    }))
+    text = "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))
+    text.encode("ascii")  # anything left would be a box: fail, so the post is skipped
+    return text
 
 
 def _wrap(draw, text, font, width):
@@ -96,6 +114,8 @@ def _wrap(draw, text, font, width):
 def make_pin(title, key, dest):
     from PIL import Image, ImageDraw
 
+    if _truetype(SERIF, 40) is None:
+        title = _ascii(title)
     background, panel = PALETTES[zlib.crc32(key.encode()) % len(PALETTES)]
     img = Image.new("RGB", SIZE, background)
     draw = ImageDraw.Draw(img)
