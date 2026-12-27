@@ -743,38 +743,6 @@ ARTICLES = [
 """
     },
     {
-        "filename": "shift-work-sleep",
-        "title": "Surviving Shift Work: How to Sleep When the World Is Awake",
-        "category": "Sleep Tips",
-        "emoji": "🏭",
-        "date": "2025-04-25",
-        "read_time": "8 min",
-        "excerpt": "Shift workers face unique sleep challenges. Strategic light exposure, napping protocols, and schedule management can minimize the health toll.",
-        "amazon_search": "blackout+sleep+mask",
-        "content": """
-    <h2>The Shift Work Challenge</h2>
-    <p>Working against your circadian rhythm is linked to increased risks of heart disease, diabetes, obesity, and mental health issues. But with the right strategies, you can minimize the damage.</p>
-
-    <h3>Light Management</h3>
-    <ul>
-        <li><strong>During shift:</strong> Bright light exposure to stay alert</li>
-        <li><strong>Going home:</strong> Wear dark sunglasses to block morning light</li>
-        <li><strong>Before sleep:</strong> Total darkness - blackout curtains, sleep mask</li>
-    </ul>
-
-    <h3>Strategic Napping</h3>
-    <p>A 20-30 minute nap before your shift can boost alertness. If you work nights, a "prophylactic nap" in the evening before work helps maintain performance.</p>
-
-    <div class="callout">☀️ <strong>Light box tip:</strong> Use a 10,000 lux light box during the first half of your night shift. This helps anchor your circadian rhythm to your work schedule.</div>
-
-    <h2>Rotating vs Fixed Schedules</h2>
-    <p>If you have a choice, fixed night shifts are easier to adapt to than rotating schedules. Your body can partially adjust to a fixed schedule but never fully adapts to constant changes.</p>
-
-    <h2>Supplements for Shift Workers</h2>
-    <p>Melatonin 0.5-1mg before daytime sleep can help. Caffeine strategically (first half of shift only). Vitamin D supplementation since you miss daylight.</p>
-"""
-    },
-    {
         "filename": "couples-sleep-problems",
         "title": "Sleeping With a Partner: Solutions for Common Couple Sleep Problems",
         "category": "Sleep Tips",
