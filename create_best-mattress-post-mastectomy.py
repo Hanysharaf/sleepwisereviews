@@ -231,6 +231,8 @@ HTML_PARTS.append("""
 html = "".join(HTML_PARTS)
 os.makedirs("posts", exist_ok=True)
 out = os.path.join("posts", "best-mattress-post-mastectomy.html")
+if os.path.exists(out):
+    raise SystemExit("Not written: %s exists and was edited by hand. This old template would overwrite it." % out)
 with open(out, "w", encoding="utf-8") as f:
     f.write(html)
 print("Written:", out)
