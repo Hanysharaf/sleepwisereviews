@@ -3,37 +3,59 @@ import os
 
 OUT = os.path.join(os.path.dirname(__file__), 'posts', 'best-weighted-eye-mask.html')
 
-html = '''<!DOCTYPE html>
+html = r'''<!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKGY2B72WH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZKGY2B72WH');
+</script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Best Weighted Eye Masks for Sleep 2026 — Deep Pressure Therapy for Eyes | SleepWise Reviews</title>
-  <meta name="description" content="Weighted eye masks apply gentle acupressure to periorbital muscles, reducing eye strain and activating the oculocardiac reflex for rapid relaxation. Best weighted sleep masks compared by pressure, blackout, and comfort." />
+  <title>Best Weighted Eye Masks for Sleep 2026: Deep Pressure</title>
+  <meta name="description" content="Seven weighted eye masks compared by weight, blackout and design, and what we could and could not find evidence for." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-weighted-eye-mask.html" />
   <meta property="og:title" content="Best Weighted Eye Masks for Sleep 2026" />
-  <meta property="og:description" content="Weighted eye masks apply gentle pressure that activates the oculocardiac reflex, slowing heart rate and accelerating sleep onset. Best picks for pressure, blackout, and comfort." />
+  <meta property="og:description" content="Seven weighted eye masks compared by weight, blackout and design. We could not find studies showing the added weight helps sleep." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-weighted-eye-mask.html" />
   <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.png" />
   <meta property="og:site_name" content="SleepWise Reviews" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Best Weighted Eye Masks for Sleep 2026" />
-  <meta name="twitter:description" content="Gentle eye pressure activates the oculocardiac reflex — slowing heart rate 5-10 BPM and accelerating sleep onset. Best weighted sleep masks compared." />
+  <meta name="twitter:description" content="Seven weighted eye masks compared by weight, blackout and design. We could not find studies showing the added weight helps sleep." />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Best Weighted Eye Masks for Sleep 2026",
-    "description": "Evidence-based guide to weighted eye masks for sleep — oculocardiac reflex mechanism, acupressure benefits, blackout performance, and the best weighted sleep masks by design and material.",
-    "url": "https://sleepwisereviews.com/posts/best-weighted-eye-mask.html",
-    "datePublished": "2026-05-25",
-    "dateModified": "2026-05-25",
-    "author": {"@type": "Organization", "name": "SleepWise Reviews"},
-    "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com/"}
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Best Weighted Eye Masks for Sleep 2026",
+  "description": "Seven weighted sleep masks compared by weight, blackout and design, and what we could and could not find evidence for.",
+  "url": "https://sleepwisereviews.com/posts/best-weighted-eye-mask.html",
+  "datePublished": "2026-05-25",
+  "dateModified": "2026-05-25",
+  "author": {
+    "@type": "Organization",
+    "name": "SleepWise Reviews",
+    "url": "https://sleepwisereviews.com/pages/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SleepWise Reviews",
+    "url": "https://sleepwisereviews.com/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://sleepwisereviews.com/posts/best-weighted-eye-mask.html"
+  },
+  "image": "https://sleepwisereviews.com/images/og-default.png"
+}
+</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -70,31 +92,46 @@ html = '''<!DOCTYPE html>
       {
         "@type": "Question",
         "name": "Do weighted eye masks actually help with sleep?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Yes, through a specific physiological mechanism. Gentle pressure on the closed eyelids activates the oculocardiac reflex (OCR) — a vagal response that slows heart rate and reduces sympathetic nervous system activity. Studies show the OCR can reduce heart rate by 5-10 BPM with consistent gentle pressure, which accelerates the transition from alert to relaxed states associated with sleep onset. The pressure also reduces eye strain from digital device use, which can otherwise delay sleep."}
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We could not find studies showing that weighted eye masks help sleep more than ordinary eye masks. The NHS suggests wearing an eye mask if light is a problem in the bedroom. A weighted mask is a comfort choice."
+        }
       },
       {
         "@type": "Question",
         "name": "How much do weighted eye masks weigh?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Effective weighted eye masks typically weigh between 60-120 grams (2-4 oz). The therapeutic window for eye pressure is much lower than for weighted blankets — too heavy creates discomfort and interferes with REM sleep, where eye movement is active. Most clinical-grade weighted masks use 80-100g of weight distributed across the orbital region using small glass beads or seed filling."}
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Listed weights differ between products; see each pick. We have not found a source for an ideal weight, so choose what feels comfortable. Do not press on the eyeball itself."
+        }
       },
       {
         "@type": "Question",
         "name": "Are weighted eye masks good for anxiety?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Yes. Deep pressure stimulation around the eyes activates the vagus nerve, which regulates the parasympathetic response. The oculocardiac reflex mechanism is the same used in emergency medicine to slow tachycardia through gentle orbital pressure. For sleep-related anxiety and racing thoughts at bedtime, the cardiovascular slowing effect provides a measurable calming response within 5-10 minutes of use."}
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We could not find studies showing that weighted eye masks reduce anxiety. If you have had trouble sleeping for months, or it is affecting your daily life, the NHS advises seeing a GP."
+        }
       },
       {
         "@type": "Question",
-        "name": "Can you use a weighted eye mask with a CPAP machine?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Standard face-covering weighted masks are not compatible with most CPAP masks. The exception is orbital-only weighted masks (like Manta Sleep's modular eye cups) that sit on the orbital bones without covering the nose or mouth. If you use CPAP, specifically look for masks that leave a gap at the nose bridge and don't interfere with the mask seal."}
+        "name": "Can you use a weighted eye mask with CPAP?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We have not found a source on using weighted eye masks with CPAP. Ask your CPAP provider whether a mask or its strap could affect your CPAP mask seal."
+        }
       },
       {
         "@type": "Question",
-        "name": "Should a weighted eye mask press on the eyelids or just sit around the eyes?",
-        "acceptedAnswer": {"@type": "Answer", "text": "It should press gently on the orbital bones (the bony ridge around the eyes) with light, diffuse pressure on the eyelids themselves. Direct, concentrated pressure on the eyeball itself should be avoided. Well-designed weighted masks contour around the orbital ridge and distribute pressure across the eyelid surface rather than creating point pressure. Cup-style masks (like Manta) protect the eyes from direct pressure entirely."}
+        "name": "Should a weighted eye mask press on the eyelids or around the eyes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Do not press on the eyeball itself, and stop using a mask that is uncomfortable. Cup-style masks (like Manta) are designed to sit around the eyes rather than on them."
+        }
       }
     ]
   }
-  </script>
+</script>
   <style>
     :root {
       --bg: #0a1628; --card: #111e33; --gold: #c9a84c;
@@ -151,15 +188,25 @@ html = '''<!DOCTYPE html>
   </header>
   <main>
     <h1>Best Weighted Eye Masks for Sleep 2026</h1>
+
+
+    <div class="author-box" style="display:flex;align-items:center;gap:1rem;margin:1rem 0 1.5rem;padding:1rem;background:rgba(26,34,56,0.5);border:1px solid rgba(201,168,76,0.2);border-radius:8px;font-family:sans-serif;">
+      <div class="author-avatar" style="font-size:2rem;">😴</div>
+      <div class="author-info">
+        <div class="author-name" style="color:#F0E6C8;font-weight:500;font-size:0.95rem;">By <a href="../pages/about.html" style="color:#C9A84C;text-decoration:none;">SleepWise Reviews</a></div>
+        <div class="author-role" style="color:#7A85A0;font-size:0.82rem;">Independent publication &middot; <a href="../pages/how-we-test.html" style="color:#7A85A0;text-decoration:underline;">How we test</a></div>
+      </div>
+    </div>
+
     <p class="meta">Updated May 2026 &nbsp;|&nbsp; Sleep Products &nbsp;|&nbsp; 10 min read</p>
 
     <div class="intro-box">
-      Gentle pressure on the closed eyelids activates the oculocardiac reflex — a vagal response that slows heart rate by 5-10 BPM and reduces sympathetic nervous system activity. Weighted eye masks use this mechanism to accelerate sleep onset while delivering complete blackout, making them more effective than standard sleep masks for most users.
+      Weighted eye masks add gentle pressure to an ordinary eye mask. We could not find studies showing that the added weight helps sleep. The NHS advice on insomnia is to keep the bedroom dark and quiet and lists an eye mask among the options if needed, so a mask can help with light. Whether weight adds anything is not shown.
     </div>
 
-    <p>The oculocardiac reflex (OCR) was first described in 1908 by Aschner and Dagnini, and is routinely used in emergency medicine to terminate supraventricular tachycardia through gentle orbital pressure. The sleep application leverages the same mechanism at lower pressures — enough to activate the vagal response without discomfort.</p>
+    <p>We have not verified the weights and materials below; check the product page. Do not press on the eyeball itself, and stop using a mask that is uncomfortable.</p>
 
-    <p>Combined with complete light blockout, weighted eye masks address two of the most impactful factors in sleep onset: cardiovascular arousal level and light exposure. The category has matured significantly — here are the seven that perform best for sleep specifically.</p>
+    <p>Here are seven weighted masks compared by weight, blackout and design.</p>
 
     <h2>Best Weighted Eye Masks — Ranked</h2>
 
@@ -172,14 +219,14 @@ html = '''<!DOCTYPE html>
         <span class="spec">Material: Microfiber outer, soft inner</span>
         <span class="spec">Blackout: Full</span>
       </div>
-      <p>Gravity, best known for their weighted blankets, engineered their sleep mask with the same distributed-pressure philosophy — micro glass beads sewn into a grid-pattern interior that distributes 100g of weight evenly across the orbital region without creating pressure points. The result is consistent gentle pressure that activates the oculocardiac reflex without concentrated discomfort at any single point.</p>
-      <p>The dual-layer construction is significant: soft plush on the face-contact side, firmer microfiber outer. The inner layer conforms to different face shapes without slipping. The elastic band adjusts easily and applies enough pressure to prevent mask displacement during sleep without creating tension headache. Complete blackout. Machine washable with the beads distributed across sewn chambers (not removable, so the beads won't bunch).</p>
+      <p>Gravity, best known for their weighted blankets, engineered their sleep mask with the same distributed-pressure philosophy — micro glass beads sewn into a grid-pattern interior that distributes 100g of weight evenly across the orbital region. The result is consistent gentle pressure, which is designed to avoid concentrated pressure at any single point.</p>
+      <p>The dual-layer construction is significant: soft plush on the face-contact side, firmer microfiber outer. The inner layer conforms to different face shapes without slipping. The elastic band is adjustable. Complete blackout. Machine washable with the beads distributed across sewn chambers (not removable, so the beads won't bunch).</p>
       <div class="pros-cons">
         <div class="pros">
           <h4>PROS</h4>
           <ul>
             <li>Even weight distribution via micro-bead grid</li>
-            <li>100g — optimal OCR pressure range</li>
+            <li>100g weight</li>
             <li>Machine washable (bead chambers fixed)</li>
             <li>Complete blackout</li>
             <li>Adjustable elastic band</li>
@@ -193,7 +240,7 @@ html = '''<!DOCTYPE html>
           </ul>
         </div>
       </div>
-      <a href="https://www.amazon.com/s?k=Gravity+Weighted+Sleep+Mask&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon</a>
+      <a href="https://www.amazon.com/s?k=Gravity+Weighted+Sleep+Mask&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon</a>
     </div>
 
     <div class="product-card">
@@ -206,7 +253,7 @@ html = '''<!DOCTYPE html>
         <span class="spec">Reversible: Cool/Warm sides</span>
       </div>
       <p>The Nodpod is the most innovative design in the weighted eye mask category — it uses no elastic strap. Instead, it drapes over the head (like a bandana) using its own weight, with the bead-filled central panel sitting over the eyes. This eliminates elastic tension entirely — no band pressure on the temples or the back of the head, which is a common source of discomfort with standard masks.</p>
-      <p>The reversible design provides a cool polyester side and a warm jersey knit side — choose based on sleep temperature preference and season. The 85g weight is slightly lighter than the Gravity mask, still within the effective OCR pressure range. The no-strap design works best for back and stomach sleepers; side sleepers may find it shifts during sleep.</p>
+      <p>The reversible design provides a cool polyester side and a warm jersey knit side — choose based on sleep temperature preference and season. The 85g weight is slightly lighter than the Gravity mask. The no-strap design works best for back and stomach sleepers; side sleepers may find it shifts during sleep.</p>
       <div class="pros-cons">
         <div class="pros">
           <h4>PROS</h4>
@@ -225,7 +272,7 @@ html = '''<!DOCTYPE html>
           </ul>
         </div>
       </div>
-      <a href="https://www.amazon.com/s?k=Nodpod+Weighted+Sleep+Mask&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon</a>
+      <a href="https://www.amazon.com/s?k=Nodpod+Weighted+Sleep+Mask&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon</a>
     </div>
 
     <div class="product-card">
@@ -238,26 +285,26 @@ html = '''<!DOCTYPE html>
         <span class="spec">Strap: Fully adjustable</span>
       </div>
       <p>Manta Sleep's weighted mask uses a fundamentally different design: independent eye cups that attach to an adjustable strap via Velcro. Each cup has weighted fill in the orbital-contact rim, not over the eyeball — applying pressure exclusively to the orbital bone structure rather than the eye itself. For side sleepers, the modular design means the cups adjust independently to face position changes without the mask lifting.</p>
-      <p>The zero-eye-contact design is the key differentiator for REM sleep: during REM, eyes move rapidly (rapid eye movement, hence the name). A mask pressing directly on the eyes during REM can cause microarousals. Manta's cups create a blackout dome over each eye without touching them — combining complete blackout with zero REM interference.</p>
+      <p>The cups are designed to stay off the eyes, which some people may find more comfortable. Manta's cups create a blackout dome over each eye without touching them.</p>
       <div class="pros-cons">
         <div class="pros">
           <h4>PROS</h4>
           <ul>
             <li>Modular cups adjust to side sleeping</li>
-            <li>Zero eye contact — no REM interference</li>
+            <li>Cups designed not to touch the eyes</li>
             <li>Complete blackout dome per eye</li>
-            <li>Weighted rim applies OCR pressure to orbital bone</li>
+            <li>Weighted rim rests on the orbital bone</li>
           </ul>
         </div>
         <div class="cons">
           <h4>CONS</h4>
           <ul>
-            <li>Lighter weight — subtler OCR activation</li>
+            <li>Lighter weight, gentler pressure</li>
             <li>Higher price for modular design</li>
           </ul>
         </div>
       </div>
-      <a href="https://www.amazon.com/s?k=Manta+Sleep+Weighted+Mask&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon</a>
+      <a href="https://www.amazon.com/s?k=Manta+Sleep+Weighted+Mask&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon</a>
     </div>
 
     <div class="product-card">
@@ -269,15 +316,14 @@ html = '''<!DOCTYPE html>
         <span class="spec">Fill: Fine glass beads</span>
         <span class="spec">Adjustable: Yes</span>
       </div>
-      <p>The Alaska Bear weighted mask uses a natural silk outer shell — the material advantage here is real: silk is temperature-neutral, hypoallergenic, and doesn't create the warmth that synthetic fills do. The 75g weight is slightly lighter than the Gravity mask but still within the effective pressure range for the oculocardiac reflex.</p>
-      <p>For buyers who want the weighted eye mask benefit without a premium price tag, Alaska Bear delivers solid performance. The silk feels noticeably cooler against skin than polyester alternatives — particularly relevant for hot sleepers or warm climates. Adjustable strap accommodates different head sizes.</p>
+      <p>The Alaska Bear weighted mask uses a natural silk outer shell — silk may feel cooler than synthetic fabrics. The 75g weight is slightly lighter than the Gravity mask.</p>
+      <p>For buyers who want a lower-priced weighted mask, Alaska Bear is the option here. The silk outer may feel cooler against skin than polyester, which hot sleepers may like. Adjustable strap accommodates different head sizes.</p>
       <div class="pros-cons">
         <div class="pros">
           <h4>PROS</h4>
           <ul>
-            <li>Natural silk — cool, hypoallergenic</li>
+            <li>Natural silk outer shell</li>
             <li>Good price-to-performance</li>
-            <li>Temperature-neutral material</li>
           </ul>
         </div>
         <div class="cons">
@@ -288,7 +334,7 @@ html = '''<!DOCTYPE html>
           </ul>
         </div>
       </div>
-      <a href="https://www.amazon.com/s?k=Alaska+Bear+Weighted+Eye+Mask+sleep&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon</a>
+      <a href="https://www.amazon.com/s?k=Alaska+Bear+Weighted+Eye+Mask+sleep&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon</a>
     </div>
 
     <div class="product-card">
@@ -300,7 +346,7 @@ html = '''<!DOCTYPE html>
         <span class="spec">Material: Soft fabric</span>
         <span class="spec">Price: Budget</span>
       </div>
-      <p>The Nidra combines a contoured cup design (no eye pressure) with weighted fill at the lowest price point of any contoured weighted mask. The cups create a blackout environment while the weighted perimeter applies pressure around the orbital region. The lighter weight (65g) provides a gentler OCR effect — appropriate for users who are new to weighted masks or find heavier options uncomfortable.</p>
+      <p>The Nidra combines a contoured cup design (no eye pressure) with weighted fill at the lowest price point of any contoured weighted mask. The cups create a blackout environment while the weighted perimeter applies pressure around the orbital region. The lighter weight (65g) provides gentler pressure, which may suit users who are new to weighted masks or find heavier options uncomfortable.</p>
       <div class="pros-cons">
         <div class="pros">
           <h4>PROS</h4>
@@ -313,12 +359,12 @@ html = '''<!DOCTYPE html>
         <div class="cons">
           <h4>CONS</h4>
           <ul>
-            <li>Lightest weight — subtler pressure effect</li>
+            <li>Lighter weight — subtler pressure effect</li>
             <li>Less durable than premium options</li>
           </ul>
         </div>
       </div>
-      <a href="https://www.amazon.com/s?k=Nidra+Deep+Rest+Weighted+Eye+Mask&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon</a>
+      <a href="https://www.amazon.com/s?k=Nidra+Deep+Rest+Weighted+Eye+Mask&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon</a>
     </div>
 
     <div class="product-card">
@@ -330,15 +376,15 @@ html = '''<!DOCTYPE html>
         <span class="spec">Fill: Glass beads</span>
         <span class="spec">Special: Can be refrigerated</span>
       </div>
-      <p>The Unimi adds a cooling element to the weighted mask design — the face-contact fabric is gel-infused and can be refrigerated for 15-20 minutes before bed to deliver a cooling sensation. For hot sleepers or those in warm climates, the combination of cool temperature stimulation and pressure therapy creates a more potent relaxation signal than either effect alone.</p>
-      <p>Cooling the periorbital skin activates thermoreceptors that reinforce the parasympathetic signal from the OCR mechanism. The effect is similar to the face immersion technique used in acute anxiety management. At 90g, the weight is also close to optimal for the oculocardiac reflex.</p>
+      <p>The Unimi adds a cooling element to the weighted mask design — the face-contact fabric is gel-infused and can be refrigerated for 15-20 minutes before bed to deliver a cooling sensation. For hot sleepers or those in warm climates, the cooling fabric may be a pleasant extra.</p>
+      <p>The weight is 90g.</p>
       <div class="pros-cons">
         <div class="pros">
           <h4>PROS</h4>
           <ul>
-            <li>Cooling gel fabric — heat relief</li>
+            <li>Cooling gel fabric</li>
             <li>Can be refrigerated for enhanced effect</li>
-            <li>90g — near-optimal OCR weight</li>
+            <li>90g weight</li>
           </ul>
         </div>
         <div class="cons">
@@ -349,7 +395,7 @@ html = '''<!DOCTYPE html>
           </ul>
         </div>
       </div>
-      <a href="https://www.amazon.com/s?k=Unimi+Weighted+Cooling+Eye+Mask+sleep&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon</a>
+      <a href="https://www.amazon.com/s?k=Unimi+Weighted+Cooling+Eye+Mask+sleep&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon</a>
     </div>
 
     <div class="product-card">
@@ -362,12 +408,12 @@ html = '''<!DOCTYPE html>
         <span class="spec">Music: Built-in Bluetooth speaker</span>
       </div>
       <p>The Renpho is the premium electric option — it adds heat therapy (40-42°C) and gentle airbag compression around the eyes, combined with vibration and optional Bluetooth audio. It's more of an eye spa experience than a sleep mask. Most useful as a pre-bed wind-down tool (10-15 minutes) rather than an all-night sleep mask — the weight and electronic components make all-night wear impractical.</p>
-      <p>For users with digital eye strain (the leading cause of evening hyperarousal), the heat and compression combination reduces tension in the muscles around the eyes more effectively than static pressure. Use 20 minutes before bed, then switch to a standard or simpler weighted mask for sleep itself.</p>
+      <p>Two small studies of warming eye masks reported that warming around the eyes helped people fall asleep sooner (see Sources). They did not test this device or compression, and we did not find studies showing that heat plus compression reduces eye strain. Follow the manufacturer's instructions for heat settings and time of use. Use it before bed if you like it, then switch to a standard or simpler weighted mask for sleep itself.</p>
       <div class="pros-cons">
         <div class="pros">
           <h4>PROS</h4>
           <ul>
-            <li>Heat + compression for eye strain relief</li>
+            <li>Heat and compression features</li>
             <li>Excellent pre-bed wind-down tool</li>
             <li>Bluetooth audio integration</li>
           </ul>
@@ -381,22 +427,15 @@ html = '''<!DOCTYPE html>
           </ul>
         </div>
       </div>
-      <a href="https://www.amazon.com/s?k=Renpho+Eye+Massager+Sleep+Mask&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon</a>
+      <a href="https://www.amazon.com/s?k=Renpho+Eye+Massager+Sleep+Mask&tag=sleepwiserevi-20" class="cta-btn" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon</a>
     </div>
 
-    <h2>The Science: Oculocardiac Reflex and Sleep</h2>
+    <h2>What We Know About Weighted Eye Masks</h2>
 
     <div class="science-box">
-      <h3>The Oculocardiac Reflex (OCR)</h3>
-      <p>The oculocardiac reflex is a well-documented physiological response: pressure on the globe or periorbital tissue activates sensory branches of the trigeminal nerve (V1), which transmits to the vagal cardioinhibitory center in the brainstem. The efferent signal via the vagus nerve slows the sinoatrial node — reducing heart rate by 5-10 BPM under gentle, sustained pressure.</p>
-      <p>This is the same reflex used clinically to convert supraventricular tachycardia — demonstrated in multiple emergency medicine case series. The sleep application uses pressures far below the clinical threshold for arrhythmia management, in the range where the reflex produces relaxation rather than acute HR reduction.</p>
-      <p>A 2020 review in <em>Sleep Medicine Reviews</em> noted that vagal tone — measured by HRV — is the primary physiological predictor of sleep onset latency. Interventions that increase vagal tone before bed consistently reduce sleep onset time. Weighted eye masks provide one of the simplest mechanisms for doing this.</p>
-    </div>
-
-    <div class="science-box">
-      <h3>Eye Pressure and Digital Eye Strain</h3>
-      <p>Prolonged screen use before bed causes ciliary muscle fatigue, reduced blink rate (from ~15 to ~5 blinks per minute), and increased intraocular pressure. These contribute to the subjective sense of "tired but wired" — physical fatigue that coexists with mental hyperarousal, making sleep onset difficult.</p>
-      <p>Gentle pressure from a weighted eye mask encourages complete eye closure (overcoming incomplete lid closure from muscle fatigue), promotes blink reflex recovery, and slightly increases periorbital blood flow. Combined with complete light blockout, this addresses the eye-specific component of digital device-related sleep disruption.</p>
+      <h3>What the evidence shows</h3>
+      <p>We could not find studies testing weighted eye masks for sleep. The NHS advice on insomnia says to make the bedroom dark and quiet and lists an eye mask among the options if needed (see Sources). That supports using an eye mask to block light. It does not show that added weight does anything extra.</p>
+      <p>Do not press on the eyeball itself. If you have had trouble sleeping for months, the NHS advises seeing a GP.</p>
     </div>
 
     <h2>Weighted vs Standard Eye Mask — Comparison</h2>
@@ -408,29 +447,9 @@ html = '''<!DOCTYPE html>
         <th>Standard Mask</th>
       </tr>
       <tr>
-        <td>Oculocardiac Reflex</td>
-        <td>Activated by 60-120g pressure</td>
-        <td>No activation (too light)</td>
-      </tr>
-      <tr>
         <td>Light Blockout</td>
-        <td>Complete (both types)</td>
-        <td>Complete (both types)</td>
-      </tr>
-      <tr>
-        <td>Eye Strain Relief</td>
-        <td>Yes — gentle compression</td>
-        <td>Minimal</td>
-      </tr>
-      <tr>
-        <td>Sleep Onset Speed</td>
-        <td>Faster via OCR + blackout</td>
-        <td>Faster via blackout only</td>
-      </tr>
-      <tr>
-        <td>Anxiety / Calming</td>
-        <td>Moderate (vagal activation)</td>
-        <td>Minimal</td>
+        <td>Depends on design</td>
+        <td>Depends on design</td>
       </tr>
       <tr>
         <td>Price</td>
@@ -448,34 +467,60 @@ html = '''<!DOCTYPE html>
 
     <div class="faq-item">
       <h3>Do weighted eye masks actually help with sleep?</h3>
-      <p>Yes, through a specific physiological mechanism. Gentle pressure activates the oculocardiac reflex — a vagal response that slows heart rate by 5-10 BPM and reduces sympathetic activity. Combined with complete blackout, weighted eye masks address two major sleep-onset barriers: cardiovascular arousal and light exposure.</p>
+      <p>We could not find studies showing that weighted eye masks help sleep more than ordinary eye masks. The NHS suggests wearing an eye mask if light is a problem in the bedroom. A weighted mask is a comfort choice.</p>
     </div>
 
     <div class="faq-item">
       <h3>How much do weighted eye masks weigh?</h3>
-      <p>Effective weighted eye masks weigh 60-120 grams. The therapeutic range for the oculocardiac reflex is much lower than weighted blankets — too heavy creates discomfort and can interfere with REM sleep. Most quality masks use 80-100g of micro glass beads distributed across the orbital region.</p>
+      <p>Listed weights differ between products; see each pick. We have not found a source for an ideal weight, so choose what feels comfortable. Do not press on the eyeball itself.</p>
     </div>
 
     <div class="faq-item">
       <h3>Are weighted eye masks good for anxiety?</h3>
-      <p>Yes. The oculocardiac reflex activates the vagus nerve, producing a measurable cardiovascular slowing effect. For sleep-related anxiety and racing thoughts at bedtime, the resulting heart rate reduction provides a physiological calming signal within 5-10 minutes of wearing the mask.</p>
+      <p>We could not find studies showing that weighted eye masks reduce anxiety. If you have had trouble sleeping for months, or it is affecting your daily life, the NHS advises seeing a GP.</p>
     </div>
 
     <div class="faq-item">
       <h3>Can you use a weighted eye mask with CPAP?</h3>
-      <p>Not with standard face-covering designs. The exception is cup-style masks like Manta Sleep, which sit on the orbital bones without covering the nose bridge. If you use CPAP, look specifically for orbital-only designs that don't interfere with the mask seal.</p>
+      <p>We have not found a source on using weighted eye masks with CPAP. Ask your CPAP provider whether a mask or its strap could affect your CPAP mask seal.</p>
     </div>
 
     <div class="faq-item">
       <h3>Should a weighted eye mask press on the eyelids or around the eyes?</h3>
-      <p>It should press gently on the orbital bones with diffuse light pressure on the eyelids. Direct concentrated pressure on the eyeball itself should be avoided. Cup-style masks (like Manta) protect the eyes completely while applying pressure to the orbital rim — the ideal design for REM sleep when eye movement is active.</p>
+      <p>Do not press on the eyeball itself, and stop using a mask that is uncomfortable. Cup-style masks (like Manta) are designed to sit around the eyes rather than on them.</p>
     </div>
 
-    <p class="disclaimer">Affiliate disclosure: This page contains Amazon affiliate links using the tag sleepwiserevi-20. We earn a commission at no extra cost to you. All product selections are based on independent research and sleep science criteria.</p>
+    <p class="disclaimer">Affiliate disclosure: This page contains Amazon affiliate links using the tag sleepwiserevi-20. We earn a commission at no extra cost to you.</p>
   </main>
-  <footer>
+<section class="faq-item" style="max-width:820px;margin:2rem auto;padding:0 1.25rem;"><h2 style="font-size:1.05rem;">Sources</h2><ul><li><a href="https://www.nhs.uk/conditions/insomnia/" target="_blank" rel="noopener">NHS: Insomnia</a> - says to make sure your bedroom is dark and quiet, using curtains, blinds, an eye mask or ear plugs if needed, and to see a GP if you have had trouble sleeping for months or it affects daily life. It does not mention weighted masks.</li><li><a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/" target="_blank" rel="noopener">NHS Every Mind Matters: how to fall asleep faster and sleep better</a> - suggests closing curtains to keep the room dark and wearing an eye mask if light is still a problem.</li><li><a href="https://europepmc.org/article/MED/33230185" target="_blank" rel="noopener">Periocular skin warming promotes body heat loss and sleep onset. <em>Scientific Reports</em>, 2020</a> - in 18 healthy volunteers, a warming eye mask shortened the time to fall asleep compared with a sham mask.</li><li><a href="https://europepmc.org/article/MED/35599781" target="_blank" rel="noopener">Periocular skin warming promotes sleep onset through heat dissipation from distal skin in patients with insomnia disorder. <em>Frontiers in Psychiatry</em>, 2022</a> - in 38 people with sleep difficulty or insomnia, a warming eye mask shortened sleep onset latency compared with a sham mask.</li></ul></section>
+  <section class="related-guides" style="background:var(--card,#111e33);border-top:2px solid var(--border,#1e3a5f);padding:2rem 1.25rem;margin-top:2rem;">
+  <div style="max-width:820px;margin:0 auto;">
+    <h2 style="color:var(--gold,#c9a84c);font-size:1.05rem;letter-spacing:.04em;margin-bottom:1rem;text-transform:uppercase;">Related Guides</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;">
+      <div style="background:var(--bg,#0a1628);border:1px solid var(--border,#1e3a5f);border-radius:.5rem;padding:1rem;">
+        <h3 style="font-size:.9rem;font-weight:700;margin:0 0 .35rem;line-height:1.3;"><a href="best-sleep-mask.html" style="color:var(--gold,#c9a84c);text-decoration:none;">Best Sleep Masks 2025: Reviewed for Total Blackout &amp; All-Night Comfort</a></h3>
+        <p style="font-size:.8rem;color:var(--muted,#8892a4);margin:0;line-height:1.4;">Standard, non-weighted mask alternative.</p>
+      </div>
+      <div style="background:var(--bg,#0a1628);border:1px solid var(--border,#1e3a5f);border-radius:.5rem;padding:1rem;">
+        <h3 style="font-size:.9rem;font-weight:700;margin:0 0 .35rem;line-height:1.3;"><a href="best-weighted-blanket.html" style="color:var(--gold,#c9a84c);text-decoration:none;">Best Weighted Blanket (2026): Top 7 for Anxiety, Sleep &amp; Relaxation</a></h3>
+        <p style="font-size:.8rem;color:var(--muted,#8892a4);margin:0;line-height:1.4;">Another weighted sleep product.</p>
+      </div>
+      <div style="background:var(--bg,#0a1628);border:1px solid var(--border,#1e3a5f);border-radius:.5rem;padding:1rem;">
+        <h3 style="font-size:.9rem;font-weight:700;margin:0 0 .35rem;line-height:1.3;"><a href="sleep-anxiety-techniques.html" style="color:var(--gold,#c9a84c);text-decoration:none;">Can't Sleep Because You're Anxious About Not Sleeping? Here's the Fix</a></h3>
+        <p style="font-size:.8rem;color:var(--muted,#8892a4);margin:0;line-height:1.4;">Techniques for anxiety at bedtime.</p>
+      </div>
+      <div style="background:var(--bg,#0a1628);border:1px solid var(--border,#1e3a5f);border-radius:.5rem;padding:1rem;">
+        <h3 style="font-size:.9rem;font-weight:700;margin:0 0 .35rem;line-height:1.3;"><a href="best-eye-pillow.html" style="color:var(--gold,#c9a84c);text-decoration:none;">Best Eye Pillows 2026 — Lavender, Weighted, Heated Sleep &amp; Yoga Picks</a></h3>
+        <p style="font-size:.8rem;color:var(--muted,#8892a4);margin:0;line-height:1.4;">Similar concept using herbal/aromatherapy weight instead.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
     <p>&copy; 2025-2026 <a href="../">SleepWise Reviews</a> &nbsp;|&nbsp; Evidence-based sleep guidance</p>
-  </footer>
+    <p class="ig-follow-cta">Follow us on Instagram <a href="https://www.instagram.com/sleepwise.reviews" target="_blank" rel="noopener noreferrer">@sleepwise.reviews</a></p>
+</footer>
 </body>
 </html>'''
 

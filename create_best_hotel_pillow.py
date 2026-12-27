@@ -6,21 +6,30 @@ OUT = os.path.join(os.path.dirname(__file__), 'posts', 'best-hotel-pillow.html')
 HTML = r"""<!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKGY2B72WH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZKGY2B72WH');
+</script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Best Hotel Pillows 2026 — Recreate That Luxury Sleep at Home | SleepWise Reviews</title>
-  <meta name="description" content="Discover the exact pillows used in 5-star hotels plus the best alternatives to buy. 7 top picks to recreate that perfect hotel sleep at home in 2026." />
+  <title>Best Hotel Pillows 2026 — Recreate That Luxury Sleep at Home</title>
+  <meta name="description" content="Seven hotel-style pillows compared by fill, loft and care, with notes on what we could not verify about hotel suppliers." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-hotel-pillow.html" />
   <meta property="og:title" content="Best Hotel Pillows 2026 | SleepWise Reviews" />
-  <meta property="og:description" content="7 hotel-quality pillows you can buy today. Recreate that 5-star sleep feeling at home -- with the exact fill and loft hotels actually use." />
+  <meta property="og:description" content="Seven hotel-style pillows you can buy, compared by fill, loft and care." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-hotel-pillow.html" />
   <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.png" />
   <meta property="og:site_name" content="SleepWise Reviews" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Best Hotel Pillows 2026 — Recreate Luxury Sleep at Home" />
-  <meta name="twitter:description" content="The pillows 5-star hotels actually use -- and the best alternatives available on Amazon." />
+  <meta name="twitter:title" content="Best Hotel Pillows 2026 | SleepWise Reviews" />
+  <meta name="twitter:description" content="Seven hotel-style pillows you can buy, compared by fill, loft and care." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -33,18 +42,31 @@ HTML = r"""<!DOCTYPE html>
   }
   </script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Best Hotel Pillows 2026",
-    "description": "The 7 best hotel-quality pillows to recreate luxury sleep at home in 2026.",
-    "author": {"@type": "Organization", "name": "SleepWise Reviews"},
-    "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com/"},
-    "url": "https://sleepwisereviews.com/posts/best-hotel-pillow.html",
-    "datePublished": "2026-05-25",
-    "dateModified": "2026-05-25"
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Best Hotel Pillows 2026",
+  "description": "Seven hotel-style pillows compared by fill, loft and care.",
+  "author": {
+    "@type": "Organization",
+    "name": "SleepWise Reviews",
+    "url": "https://sleepwisereviews.com/pages/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SleepWise Reviews",
+    "url": "https://sleepwisereviews.com/"
+  },
+  "url": "https://sleepwisereviews.com/posts/best-hotel-pillow.html",
+  "datePublished": "2026-05-25",
+  "dateModified": "2026-05-25",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://sleepwisereviews.com/posts/best-hotel-pillow.html"
+  },
+  "image": "https://sleepwisereviews.com/images/og-default.png"
+}
+</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -53,7 +75,7 @@ HTML = r"""<!DOCTYPE html>
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Pacific Coast Hotel Touch of Down Pillow", "url": "https://www.amazon.com/s?k=Pacific+Coast+Hotel+Touch+of+Down+Pillow&tag=sleepwiserevi-20"},
-      {"@type": "ListItem", "position": 2, "name": "Marriott Hotel Pillow by Standard Textile", "url": "https://www.amazon.com/s?k=Marriott+hotel+pillow+Standard+Textile&tag=sleepwiserevi-20"},
+      {"@type": "ListItem", "position": 2, "name": "Standard Textile Down-Alternative Pillow", "url": "https://www.amazon.com/s?k=Marriott+hotel+pillow+Standard+Textile&tag=sleepwiserevi-20"},
       {"@type": "ListItem", "position": 3, "name": "Parachute Down Alternative Pillow", "url": "https://www.amazon.com/s?k=Parachute+Down+Alternative+Pillow&tag=sleepwiserevi-20"},
       {"@type": "ListItem", "position": 4, "name": "Beckham Hotel Collection Bed Pillows", "url": "https://www.amazon.com/s?k=Beckham+Hotel+Collection+Bed+Pillows&tag=sleepwiserevi-20"},
       {"@type": "ListItem", "position": 5, "name": "Westin Heavenly Pillow", "url": "https://www.amazon.com/s?k=Westin+Heavenly+Pillow&tag=sleepwiserevi-20"},
@@ -70,31 +92,46 @@ HTML = r"""<!DOCTYPE html>
       {
         "@type": "Question",
         "name": "What pillows do 5-star hotels use?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Most 5-star hotels use white goose down or premium down-alternative pillows with a 300-600 thread count percale or sateen cotton shell. Common hotel pillow suppliers include Pacific Coast Feather Company (used by Hilton, Hyatt, Marriott) and Standard Textile. Hotels typically layer two pillows -- one firm euro and one soft standard -- to let guests customize their preference."}
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Hotels vary, and we could not find a source for what 5-star hotels use as a group. The pillows on this page are sold as hotel-style and use down, down-alternative or shredded foam fill."
+        }
       },
       {
         "@type": "Question",
         "name": "Why do hotel pillows feel so much better than mine?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Hotel pillows typically feel better for three reasons: (1) they are freshly laundered in industrial machines that fully re-loft down fill, (2) hotels use higher fill-power down (600-800 FP) than most retail pillows, and (3) hotels provide multiple pillows of different firmness so you naturally position them correctly. Replicating this at home means buying good fill-power down, washing it quarterly, and layering two firmness levels."}
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We could not find a source comparing hotel pillows with ordinary retail ones. Feel is personal and depends on fill, loft and how you sleep, so choose by those rather than by the hotel name."
+        }
       },
       {
         "@type": "Question",
         "name": "Can I buy the exact pillow from my favorite hotel?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Yes -- many luxury hotel chains sell their pillows directly. Westin sells the Heavenly Pillow through their online store. Marriott sells their Standard Textile pillows. Pacific Coast supplies Hilton and sells the same pillows retail. Search '[hotel name] shop' or '[hotel name] pillow' and you will usually find the official store with the identical product."}
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Some hotels sell pillows through an online shop. Search the hotel name plus shop to check whether yours does. We have not verified which companies supply which hotels, so check the product listing before you buy."
+        }
       },
       {
         "@type": "Question",
-        "name": "How often should you replace your pillow to keep that hotel feeling?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Down pillows should be replaced every 2-3 years with regular washing. Down alternative lasts 1-2 years before losing loft. A simple test: fold your pillow in half -- if it doesn't spring back, it's dead. Hotels replace pillows more frequently (every 1-2 years) because guest volume accelerates wear, which is partly why they feel so fresh."}
+        "name": "How often should you replace your pillow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Follow the care and replacement guidance on the label. A simple test is to fold the pillow in half: if it does not spring back, it may be worn out. We could not find a source for fixed replacement intervals."
+        }
       },
       {
         "@type": "Question",
-        "name": "What thread count pillow cover do hotels use?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Most 5-star hotels use 300-400 thread count 100% cotton percale or sateen shells. Percale (weave pattern) is crisp and cool, which is why hotel pillows often have that starched-clean feel. Very high thread counts (800+) are a marketing gimmick -- at that level, the cotton fibers are folded rather than single-ply, and durability decreases."}
+        "name": "What thread count do hotel pillowcases use?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Thread count varies by product. Shell fabric differs between the pillows on this page (the Beckham shell, for example, is a cotton-poly blend), so check the product page. We could not find a source for what hotels use, or for how thread count affects durability."
+        }
       }
     ]
   }
-  </script>
+</script>
   <style>
     :root {
       --bg: #0a1628; --card: #111e33; --gold: #c9a84c;
@@ -164,31 +201,30 @@ HTML = r"""<!DOCTYPE html>
     </div>
 
     <h1>Best Hotel Pillows 2026 &mdash; Recreate That Luxury Sleep at Home</h1>
-    <p class="subtitle">You're not imagining it &mdash; hotel pillows genuinely are better. Here's what 5-star properties actually use, and the 7 best versions you can buy right now.</p>
+
+
+    <div class="author-box" style="display:flex;align-items:center;gap:1rem;margin:1rem 0 1.5rem;padding:1rem;background:rgba(26,34,56,0.5);border:1px solid rgba(201,168,76,0.2);border-radius:8px;font-family:sans-serif;">
+      <div class="author-avatar" style="font-size:2rem;">😴</div>
+      <div class="author-info">
+        <div class="author-name" style="color:#F0E6C8;font-weight:500;font-size:0.95rem;">By <a href="../pages/about.html" style="color:#C9A84C;text-decoration:none;">SleepWise Reviews</a></div>
+        <div class="author-role" style="color:#7A85A0;font-size:0.82rem;">Independent publication &middot; <a href="../pages/how-we-test.html" style="color:#7A85A0;text-decoration:underline;">How we test</a></div>
+      </div>
+    </div>
+
+    <p class="subtitle">Here are seven hotel-style pillows compared by fill, loft and care.</p>
     <p class="disclaimer">We research independently. Some links are affiliate links &mdash; we earn a small commission at no cost to you.</p>
 
     <div class="insight-box">
-      <h3>What Makes Hotel Pillows Feel Different</h3>
-      <p>Three factors separate hotel pillows from your home pillow: <strong>higher fill power</strong> (600-800 FP down vs. the 400-500 FP in most retail pillows), <strong>industrial laundering</strong> (commercial washing machines fully re-loft down that household machines flatten), and <strong>layering</strong> (hotels provide 4-6 pillows per bed &mdash; mixing firm and soft &mdash; so guests instinctively find the right support without thinking about it).</p>
+      <h2>What to Look For in a Hotel-Style Pillow</h2>
+      <p>The main differences between the pillows below are <strong>fill</strong> (down, down alternative or shredded foam), <strong>loft</strong> (height) and <strong>shell fabric</strong>. We could not find a source showing that hotel pillows are better than ordinary ones, so choose by how you sleep.</p>
     </div>
-
-    <h2>What Hotels Actually Use</h2>
-    <table>
-      <tr><th>Hotel Brand</th><th>Pillow Supplier</th><th>Fill Type</th><th>Fill Power</th></tr>
-      <tr><td>Hilton</td><td>Pacific Coast Feather Co.</td><td>White goose down</td><td>600+ FP</td></tr>
-      <tr><td>Marriott</td><td>Standard Textile</td><td>Down alternative (microfiber)</td><td>N/A</td></tr>
-      <tr><td>Westin</td><td>Pacific Coast Feather Co.</td><td>White goose down</td><td>650+ FP</td></tr>
-      <tr><td>Four Seasons</td><td>Proprietary blend</td><td>Goose down + feather</td><td>550-700 FP</td></tr>
-      <tr><td>Hyatt</td><td>Pacific Coast Feather Co.</td><td>White goose down</td><td>600+ FP</td></tr>
-      <tr><td>IHG / Holiday Inn</td><td>American Textile</td><td>Down alternative</td><td>N/A</td></tr>
-    </table>
 
     <h2>Fill Power Guide</h2>
     <table>
       <tr><th>Fill Power</th><th>Quality</th><th>Feel</th><th>Price Range</th></tr>
       <tr><td>300&ndash;499 FP</td><td>Budget</td><td>Dense, heavy, hot</td><td>$15&ndash;$40</td></tr>
       <tr><td>500&ndash;599 FP</td><td>Mid-grade</td><td>Decent loft, some warmth</td><td>$40&ndash;$80</td></tr>
-      <tr><td>600&ndash;699 FP</td><td>Hotel-grade</td><td>Soft, lofty, cloud-like</td><td>$80&ndash;$150</td></tr>
+      <tr><td>600&ndash;699 FP</td><td>Higher grade</td><td>Soft, lofty, cloud-like</td><td>$80&ndash;$150</td></tr>
       <tr><td>700&ndash;799 FP</td><td>Premium</td><td>Exceptionally lofty, ultra-light</td><td>$150&ndash;$300</td></tr>
       <tr><td>800+ FP</td><td>Luxury / Expedition</td><td>Maximum loft &amp; warmth</td><td>$300+</td></tr>
     </table>
@@ -200,52 +236,52 @@ HTML = r"""<!DOCTYPE html>
       <div class="verdict-tag">Editor's Pick</div>
       <h3>Pacific Coast Touch of Down Pillow</h3>
       <div class="price">~$89&ndash;$119 (Queen) | Available in Standard / Queen / King</div>
-      <p>This is the identical Pacific Coast pillow supplied to Hilton, Hyatt, and Westin. The outer shell is filled with 550 FP white goose down &mdash; soft, lofty, and breathable &mdash; while the inner baffle contains a mix of down and feather for structure. The "touch of down" construction gives you hotel softness without collapsing under head weight. Available in soft, medium, and firm.</p>
+      <p>This Pacific Coast pillow is sold as a hotel-style pillow. The outer shell is filled with 550 FP white goose down, while the inner baffle contains a mix of down and feather for structure. We have not verified these specs. Available in soft, medium, and firm. We could not verify which hotels use it.</p>
       <div class="pros-cons">
         <div class="pros"><ul>
-          <li>Same supplier as Hilton / Westin</li>
+          <li>Hotel-style pillow</li>
           <li>550 FP white goose down</li>
           <li>Multiple firmness options</li>
           <li>Machine washable</li>
         </ul></div>
         <div class="cons"><ul>
           <li>Not for down allergy sufferers</li>
-          <li>Needs professional cleaning for best results</li>
+          <li>Follow the care label</li>
         </ul></div>
       </div>
-      <a class="btn" href="https://www.amazon.com/s?k=Pacific+Coast+Hotel+Touch+of+Down+Pillow&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon &rarr;</a>
+      <a class="btn" href="https://www.amazon.com/s?k=Pacific+Coast+Hotel+Touch+of+Down+Pillow&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon &rarr;</a>
     </div>
 
     <div class="product-card">
-      <div class="rank">#2 &mdash; Best Marriott-Style Pillow</div>
-      <h3>Standard Textile Marriott Hotel Pillow</h3>
+      <div class="rank">#2 &mdash; Hospitality-Brand Pillow</div>
+      <h3>Standard Textile Down-Alternative Pillow</h3>
       <div class="price">~$49&ndash;$79 (Queen) | Standard / Queen</div>
-      <p>Standard Textile is the official supplier for Marriott, Sheraton, and Westin's down-alternative pillow lines. This is a microfiber fill pillow engineered specifically to feel like down &mdash; no animal products, hypoallergenic, machine washable. The cotton percale shell has that crisp, hotel-fresh feel. If you've stayed at a Marriott and loved the pillow, this is likely the one.</p>
+      <p>Standard Textile sells pillows and has a hospitality line (see Sources). This one is a microfiber fill pillow made to feel like down &mdash; no animal products, marketed as hypoallergenic, machine washable. The cotton percale shell has a crisp feel. We could not confirm which hotels use this pillow.</p>
       <div class="pros-cons">
         <div class="pros"><ul>
-          <li>Official Marriott supplier</li>
-          <li>Hypoallergenic microfiber fill</li>
+          <li>Made by a hospitality bedding company</li>
+          <li>Marketed as hypoallergenic microfiber fill</li>
           <li>Crisp percale cotton shell</li>
           <li>Machine washable &mdash; easy care</li>
         </ul></div>
         <div class="cons"><ul>
           <li>Less lofty than real down</li>
-          <li>Flattens faster (1-2 years)</li>
+          <li>May lose loft sooner than down</li>
         </ul></div>
       </div>
-      <a class="btn" href="https://www.amazon.com/s?k=Marriott+hotel+pillow+Standard+Textile&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon &rarr;</a>
+      <a class="btn" href="https://www.amazon.com/s?k=Marriott+hotel+pillow+Standard+Textile&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon &rarr;</a>
     </div>
 
     <div class="product-card">
       <div class="rank">#3 &mdash; Best Luxury Budget</div>
       <h3>Beckham Hotel Collection Bed Pillows</h3>
       <div class="price">~$29&ndash;$39 (Set of 2) | Standard / Queen / King</div>
-      <p>One of the top-selling pillows on Amazon for a reason: Beckham delivers genuine hotel-feel quality at a fraction of premium pricing. The gel-fiber fill is engineered to mimic down without animal products. The 250 thread count cotton-poly shell is smooth and hotel-cool to the touch. For budget shoppers who want the hotel experience without the hotel price, this is the entry point that actually delivers.</p>
+      <p>Beckham is a lower-priced hotel-style pillow. The gel-fiber fill is engineered to mimic down without animal products. The 250 thread count cotton-poly shell is smooth and hotel-cool to the touch. It suits budget shoppers who want a hotel-style pillow.</p>
       <div class="pros-cons">
         <div class="pros"><ul>
           <li>Outstanding value &mdash; 2-pack</li>
           <li>Gel fiber mimics down feel</li>
-          <li>Hypoallergenic</li>
+          <li>Marketed as hypoallergenic</li>
           <li>Machine washable</li>
         </ul></div>
         <div class="cons"><ul>
@@ -253,38 +289,36 @@ HTML = r"""<!DOCTYPE html>
           <li>Less breathable than pure cotton</li>
         </ul></div>
       </div>
-      <a class="btn" href="https://www.amazon.com/s?k=Beckham+Hotel+Collection+Bed+Pillows&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon &rarr;</a>
+      <a class="btn" href="https://www.amazon.com/s?k=Beckham+Hotel+Collection+Bed+Pillows&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon &rarr;</a>
     </div>
 
     <div class="product-card">
       <div class="rank">#4 &mdash; Best Westin Experience</div>
       <h3>Westin Heavenly Pillow</h3>
       <div class="price">~$99&ndash;$139 (Standard)</div>
-      <p>Westin sells the exact Heavenly Pillow from their rooms through their online shop. Same 600 FP white goose down, same cotton percale shell, same baffle-box construction that prevents fill from clumping. If you have a specific Westin bed experience you want to recreate at home, this is the only pillow that is genuinely identical &mdash; not "inspired by" or "similar to" &mdash; the real product.</p>
+      <p>This pillow is sold under the Westin name; check the listing to see who sells it and whether it matches the one in the rooms. We have not verified fill power or construction.</p>
       <div class="pros-cons">
         <div class="pros"><ul>
-          <li>Identical to the hotel room product</li>
-          <li>600 FP white goose down</li>
-          <li>Baffle-box construction</li>
-          <li>Premium cotton percale shell</li>
+          <li>Sold under the hotel name</li>
+          <li>Hotel-brand pillow</li>
         </ul></div>
         <div class="cons"><ul>
           <li>Premium price</li>
           <li>Not for down allergy sufferers</li>
         </ul></div>
       </div>
-      <a class="btn" href="https://www.amazon.com/s?k=Westin+Heavenly+Pillow&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon &rarr;</a>
+      <a class="btn" href="https://www.amazon.com/s?k=Westin+Heavenly+Pillow&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon &rarr;</a>
     </div>
 
     <div class="product-card">
       <div class="rank">#5 &mdash; Best Down Alternative Hotel Pillow</div>
       <h3>Parachute Down Alternative Pillow</h3>
       <div class="price">~$79 (Standard/Queen) | Soft / Medium / Firm</div>
-      <p>Parachute's down alternative is consistently rated the best non-down hotel experience available to the public. The microfiber fill uses a cluster-fiber construction that more closely mimics natural down clusters than flat sheet fill. The 300 thread count percale shell is OEKO-TEX certified. Available in three loft options, letting you dial in the support level without any feathers or down concerns.</p>
+      <p>Parachute's down alternative is a non-down option. The microfiber fill uses a cluster-fiber construction. The 300 thread count percale shell is OEKO-TEX certified. Available in three loft options, letting you dial in the support level without any feathers or down concerns.</p>
       <div class="pros-cons">
         <div class="pros"><ul>
-          <li>Best hotel feel without down</li>
-          <li>Cluster-fiber fill (most realistic)</li>
+          <li>Non-down option</li>
+          <li>Cluster-fiber fill</li>
           <li>3 loft options</li>
           <li>OEKO-TEX certified</li>
         </ul></div>
@@ -293,14 +327,14 @@ HTML = r"""<!DOCTYPE html>
           <li>Premium price for a synthetic</li>
         </ul></div>
       </div>
-      <a class="btn" href="https://www.amazon.com/s?k=Parachute+Down+Alternative+Pillow&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon &rarr;</a>
+      <a class="btn" href="https://www.amazon.com/s?k=Parachute+Down+Alternative+Pillow&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon &rarr;</a>
     </div>
 
     <div class="product-card">
       <div class="rank">#6 &mdash; Best Adjustable Loft</div>
       <h3>Coop Home Goods Eden Pillow</h3>
       <div class="price">~$109 (Queen)</div>
-      <p>For people who don't know their ideal loft yet, the Eden's adjustable shredded memory foam + microfiber fill is a practical solution. You add or remove fill through the zipper until you find the exact height that feels like your best hotel night. It's not the classic cloud-down experience, but for back and stomach sleepers who need precise loft control, it recreates the "perfectly dialed in" feeling that hotels achieve through multiple pillow layering.</p>
+      <p>For people who don't know their ideal loft yet, the Eden's adjustable shredded memory foam + microfiber fill is a practical solution. You add or remove fill through the zipper until you find the exact height that feels like your best hotel night. It's not the classic cloud-down experience, but for back and stomach sleepers who need precise loft control, you can set the loft yourself.</p>
       <div class="pros-cons">
         <div class="pros"><ul>
           <li>Adjustable fill &mdash; find your perfect loft</li>
@@ -313,61 +347,49 @@ HTML = r"""<!DOCTYPE html>
           <li>Heavier than down pillows</li>
         </ul></div>
       </div>
-      <a class="btn" href="https://www.amazon.com/s?k=Coop+Home+Goods+Eden+Pillow&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon &rarr;</a>
+      <a class="btn" href="https://www.amazon.com/s?k=Coop+Home+Goods+Eden+Pillow&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon &rarr;</a>
     </div>
 
     <div class="product-card">
       <div class="rank">#7 &mdash; Best Premium Down (Hilton Experience)</div>
       <h3>Hilton Hotel Pillow by Pacific Coast</h3>
       <div class="price">~$79&ndash;$109 (Queen) | Soft / Firm</div>
-      <p>The Hilton-branded Pacific Coast pillow is the same construction as the Touch of Down but with the Hilton label and quality assurance standards. 550 FP white goose down with a hypo-allergenic (but not allergy-free) cotton shell. Available directly through Hilton's online hotel store or via Amazon marketplace. Soft and firm versions let you stack one of each for the layered hotel experience.</p>
+      <p>A Pacific Coast pillow sold under the Hilton name: 550 FP white goose down with a cotton shell marketed as hypo-allergenic (but not allergy-free). Check the listing for where it is sold. We could not verify which hotels use it.</p>
       <div class="pros-cons">
         <div class="pros"><ul>
-          <li>Official Hilton hotel supplier</li>
+          <li>Sold under the Hilton name</li>
           <li>550 FP goose down</li>
           <li>Stackable &mdash; buy one soft + one firm</li>
           <li>Machine washable on delicate</li>
         </ul></div>
         <div class="cons"><ul>
           <li>Not allergy-safe (real down)</li>
-          <li>Industrial washing needed for full re-loft</li>
         </ul></div>
       </div>
-      <a class="btn" href="https://www.amazon.com/s?k=Hilton+hotel+pillow+Pacific+Coast&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer" target="_blank">Check Price on Amazon &rarr;</a>
+      <a class="btn" href="https://www.amazon.com/s?k=Hilton+hotel+pillow+Pacific+Coast&tag=sleepwiserevi-20" rel="nofollow noopener noreferrer sponsored" target="_blank">Check Price on Amazon &rarr;</a>
     </div>
 
-    <h2>How to Recreate the Full Hotel Bed Experience</h2>
-    <p>The pillow is only part of the equation. Hotels combine multiple elements:</p>
-    <table>
-      <tr><th>Element</th><th>Hotel Standard</th><th>Home Equivalent</th></tr>
-      <tr><td>Pillows</td><td>4&ndash;6 per king bed (mixed loft)</td><td>2 sleeping + 2 support pillows</td></tr>
-      <tr><td>Pillowcase</td><td>300&ndash;400 TC percale cotton</td><td>Any quality percale cotton case</td></tr>
-      <tr><td>Laundering</td><td>Industrial hot-wash + tumble dry</td><td>Hot wash + dry on high + tennis balls</td></tr>
-      <tr><td>Replacement</td><td>Every 1&ndash;2 years</td><td>Every 2&ndash;3 years (home use)</td></tr>
-      <tr><td>Duvet</td><td>White baffle-box down comforter</td><td>Hotel Collection duvet insert</td></tr>
-    </table>
-    <p><strong>The tennis ball trick:</strong> Hotel laundries use commercial dryers that maintain 140&deg;F for 45+ minutes to fully re-loft down. At home, throw 2-3 clean tennis balls in the dryer on medium-high heat with your pillow for 30-40 minutes. It replicates the mechanical agitation that breaks up clumps and restores loft.</p>
 
     <h2>Frequently Asked Questions</h2>
     <div class="faq-item">
       <h3>What pillows do 5-star hotels use?</h3>
-      <p>Most 5-star hotels use white goose down or premium down-alternative pillows with 300-600 thread count percale or sateen cotton shells. Common hotel pillow suppliers include Pacific Coast Feather Company (Hilton, Hyatt, Marriott) and Standard Textile. Hotels typically layer two pillows &mdash; one firm euro and one soft standard &mdash; to let guests customize their preference.</p>
+      <p>Hotels vary, and we could not find a source for what 5-star hotels use as a group. The pillows on this page are sold as hotel-style and use down, down-alternative or shredded foam fill.</p>
     </div>
     <div class="faq-item">
       <h3>Why do hotel pillows feel so much better than mine?</h3>
-      <p>Three factors: higher fill power (600-800 FP down vs. 400-500 FP retail), industrial laundering (fully re-lofts compressed down), and layering (hotels provide 4-6 pillows so you instinctively find the right support). Replicate this at home by buying higher fill-power down, washing quarterly with tennis balls, and layering two firmness levels.</p>
+      <p>We could not find a source comparing hotel pillows with ordinary retail ones. Feel is personal and depends on fill, loft and how you sleep, so choose by those rather than by the hotel name.</p>
     </div>
     <div class="faq-item">
       <h3>Can I buy the exact pillow from my favorite hotel?</h3>
-      <p>Yes &mdash; many luxury hotel chains sell their pillows directly. Westin sells the Heavenly Pillow through their online store. Marriott sells their Standard Textile pillows. Pacific Coast supplies Hilton and sells the same pillows retail. Search '[hotel name] shop' to find the official store.</p>
+      <p>Some hotels sell pillows through an online shop. Search the hotel name plus shop to check whether yours does. We have not verified which companies supply which hotels, so check the product listing before you buy.</p>
     </div>
     <div class="faq-item">
       <h3>How often should you replace your pillow?</h3>
-      <p>Down pillows: every 2-3 years with regular washing. Down alternative: every 1-2 years before losing loft. Simple test: fold your pillow in half &mdash; if it doesn't spring back, it's dead. Hotels replace pillows more frequently (every 1-2 years) because guest volume accelerates wear.</p>
+      <p>Follow the care and replacement guidance on the label. A simple test is to fold the pillow in half: if it does not spring back, it may be worn out. We could not find a source for fixed replacement intervals.</p>
     </div>
     <div class="faq-item">
       <h3>What thread count do hotel pillowcases use?</h3>
-      <p>Most 5-star hotels use 300-400 TC 100% cotton percale or sateen shells. Percale is crisp and cool &mdash; which is why hotel pillows have that starched-clean feel. Very high thread counts (800+) are a marketing gimmick &mdash; at that level, cotton fibers are folded rather than single-ply, and durability decreases.</p>
+      <p>Thread count varies by product. Shell fabric differs between the pillows on this page (the Beckham shell, for example, is a cotton-poly blend), so check the product page. We could not find a source for what hotels use, or for how thread count affects durability.</p>
     </div>
 
     <div class="related-box">
@@ -381,9 +403,11 @@ HTML = r"""<!DOCTYPE html>
       </ul>
     </div>
   </main>
+<section class="faq-item" style="max-width:820px;margin:2rem auto;padding:0 1.25rem;"><h2 style="font-size:1.05rem;">Sources</h2><ul><li><a href="https://www.standardtextile.com/" target="_blank" rel="noopener">Standard Textile website</a> - lists pillows among its bedding products and has a hospitality and hotels section. Its home page does not name Marriott, Sheraton or Westin.</li></ul><p style="font-size:.85rem;">We did not find sources we could read on which hotels use which pillows, thread count or replacement intervals, so those claims were removed. The fill power guide is a general guide that we have not sourced.</p></section>
   <footer>
     <p>&copy; 2025&ndash;2026 <a href="../">SleepWise Reviews</a> &middot; Evidence-based sleep guidance</p>
-  </footer>
+    <p class="ig-follow-cta">Follow us on Instagram <a href="https://www.instagram.com/sleepwise.reviews" target="_blank" rel="noopener noreferrer">@sleepwise.reviews</a></p>
+</footer>
 </body>
 </html>"""
 
