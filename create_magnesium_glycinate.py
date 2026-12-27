@@ -77,7 +77,7 @@ out = r"""<!DOCTYPE html>
         "name": "Who should not take magnesium glycinate?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "People with kidney disease should avoid supplemental magnesium unless prescribed, as impaired kidneys cannot excrete excess magnesium efficiently, risking toxicity. Those on certain antibiotics (tetracyclines, fluoroquinolones) or bisphosphonates should separate magnesium by 2 hours as it can interfere with absorption. People on prescription diuretics should consult a doctor first. Otherwise, magnesium glycinate is one of the safest supplement forms for most healthy adults."
+          "text": "People with kidney disease should avoid supplemental magnesium unless prescribed, as impaired kidneys cannot excrete excess magnesium efficiently, risking toxicity. Those on certain antibiotics (tetracyclines, fluoroquinolones) or bisphosphonates should know that magnesium can reduce how well those medicines are absorbed; the gap needed differs by medicine and can be much longer than 2 hours, so ask your pharmacist before taking them together. People on prescription diuretics should consult a doctor first. Otherwise, magnesium glycinate is one of the safest supplement forms for most healthy adults."
         }
       }
     ]
@@ -410,7 +410,7 @@ out = r"""<!DOCTYPE html>
       </div>
       <div class="faq-item">
         <h3>Who should not take magnesium glycinate?</h3>
-        <p>People with kidney disease should avoid supplemental magnesium unless prescribed, as impaired kidneys cannot excrete excess magnesium efficiently, risking toxicity. Those on certain antibiotics (tetracyclines, fluoroquinolones) or bisphosphonates should separate magnesium by 2 hours. Otherwise, magnesium glycinate is one of the safest supplement forms for most healthy adults.</p>
+        <p>People with kidney disease should avoid supplemental magnesium unless prescribed, as impaired kidneys cannot excrete excess magnesium efficiently, risking toxicity. Those on certain antibiotics (tetracyclines, fluoroquinolones) or bisphosphonates should know that magnesium can reduce how well those medicines are absorbed; the gap needed differs by medicine and can be much longer than 2 hours, so ask your pharmacist before taking them together. People on prescription diuretics should consult a doctor first. Otherwise, magnesium glycinate is one of the safest supplement forms for most healthy adults.</p>
       </div>
     </div>
 
