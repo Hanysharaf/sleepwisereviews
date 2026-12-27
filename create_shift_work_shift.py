@@ -238,7 +238,6 @@ html = f'''<!DOCTYPE html>
       <h3>Related Guides</h3>
       <ul>
         <li><a href="night-shift-optimization.html">Night Shift Optimization</a></li>
-        <li><a href="shift-work-sleep.html">Shift Work Sleep Disorder</a></li>
         <li><a href="circadian-rhythm-basics.html">Circadian Rhythm Basics</a></li>
         <li><a href="best-blackout-curtains.html">Best Blackout Curtains</a></li>
         <li><a href="best-melatonin-supplements.html">Best Melatonin Supplements</a></li>

@@ -29,7 +29,7 @@ Template reference: `sleep-stages-explained.html` (has breadcrumb, likes, TOC, s
 | 22 | wind-down-routine.html | The Perfect Wind-Down Routine: 60 Minutes to Better Sleep | Lifestyle | Mar 2025 |
 | 23 | sleep-disorders-overview.html | Common Sleep Disorders: When Bad Sleep Isn't Just Bad Habits | Education | Mar 2025 |
 | 24 | bedroom-tech-sleep.html | The Best (and Worst) Bedroom Tech for Sleep in 2025 | Product Review | Mar 2025 |
-| 25 | shift-work-sleep.html | Surviving Shift Work: How to Sleep When the World Is Awake | Special Topics | Mar 2025 |
+| 25 | shift-work-shift.html | Shift Work and Sleep: How to Survive Night Shifts | Special Topics | May 2026 |
 | 26 | couples-sleep-problems.html | Sleeping With a Partner: Solutions for Common Couple Sleep Problems | Special Topics | Mar 2025 |
 | 27 | best-sleep-masks.html | 7 Best Sleep Masks in 2026 (Tested for Full Blackout) | Product Review | Jan 2026 |
 | 28 | best-cooling-mattress-pads.html | Best Cooling Mattress Pads for Hot Sleepers (Tested 2026) | Product Review | Feb 2026 |
