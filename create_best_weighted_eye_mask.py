@@ -279,12 +279,12 @@ html = r'''<!DOCTYPE html>
       <span class="badge">Best for Side Sleepers</span>
       <h3>#3 — Manta Sleep Weighted Mask</h3>
       <div class="specs">
-        <span class="spec">Weight: 60g (eye cups only)</span>
+        <span class="spec">Weight: about 0.68 lb (308 g), whole mask, per Manta</span>
         <span class="spec">Design: Modular eye cups on adjustable strap</span>
         <span class="spec">Eye Contact: Zero pressure on eyeballs</span>
         <span class="spec">Strap: Fully adjustable</span>
       </div>
-      <p>Manta Sleep's weighted mask uses a fundamentally different design: independent eye cups that attach to an adjustable strap via Velcro. Each cup has weighted fill in the orbital-contact rim, not over the eyeball — applying pressure exclusively to the orbital bone structure rather than the eye itself. For side sleepers, the modular design means the cups adjust independently to face position changes without the mask lifting.</p>
+      <p>Manta Sleep's weighted mask uses a fundamentally different design: independent eye cups that attach to an adjustable strap via Velcro. The weight comes from glass microbeads, and the cups are meant to keep direct pressure off the eyelids, per Manta. For side sleepers, the modular design means the cups adjust independently to face position changes without the mask lifting.</p>
       <p>The cups are designed to stay off the eyes, which some people may find more comfortable. Manta's cups create a blackout dome over each eye without touching them.</p>
       <div class="pros-cons">
         <div class="pros">
@@ -293,13 +293,11 @@ html = r'''<!DOCTYPE html>
             <li>Modular cups adjust to side sleeping</li>
             <li>Cups designed not to touch the eyes</li>
             <li>Complete blackout dome per eye</li>
-            <li>Weighted rim rests on the orbital bone</li>
           </ul>
         </div>
         <div class="cons">
           <h4>CONS</h4>
           <ul>
-            <li>Lighter weight, gentler pressure</li>
             <li>Higher price for modular design</li>
           </ul>
         </div>
@@ -492,7 +490,7 @@ html = r'''<!DOCTYPE html>
 
     <p class="disclaimer">Affiliate disclosure: This page contains Amazon affiliate links using the tag sleepwiserevi-20. We earn a commission at no extra cost to you.</p>
   </main>
-<section class="faq-item" style="max-width:820px;margin:2rem auto;padding:0 1.25rem;"><h2 style="font-size:1.05rem;">Sources</h2><ul><li><a href="https://www.nhs.uk/conditions/insomnia/" target="_blank" rel="noopener">NHS: Insomnia</a> - says to make sure your bedroom is dark and quiet, using curtains, blinds, an eye mask or ear plugs if needed, and to see a GP if you have had trouble sleeping for months or it affects daily life. It does not mention weighted masks.</li><li><a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/" target="_blank" rel="noopener">NHS Every Mind Matters: how to fall asleep faster and sleep better</a> - suggests closing curtains to keep the room dark and wearing an eye mask if light is still a problem.</li><li><a href="https://europepmc.org/article/MED/33230185" target="_blank" rel="noopener">Periocular skin warming promotes body heat loss and sleep onset. <em>Scientific Reports</em>, 2020</a> - in 18 healthy volunteers, a warming eye mask shortened the time to fall asleep compared with a sham mask.</li><li><a href="https://europepmc.org/article/MED/35599781" target="_blank" rel="noopener">Periocular skin warming promotes sleep onset through heat dissipation from distal skin in patients with insomnia disorder. <em>Frontiers in Psychiatry</em>, 2022</a> - in 38 people with sleep difficulty or insomnia, a warming eye mask shortened sleep onset latency compared with a sham mask.</li></ul></section>
+<section class="faq-item" style="max-width:820px;margin:2rem auto;padding:0 1.25rem;"><h2 style="font-size:1.05rem;">Sources</h2><ul><li><a href="https://www.nhs.uk/conditions/insomnia/" target="_blank" rel="noopener">NHS: Insomnia</a> - says to make sure your bedroom is dark and quiet, using curtains, blinds, an eye mask or ear plugs if needed, and to see a GP if you have had trouble sleeping for months or it affects daily life. It does not mention weighted masks.</li><li><a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/" target="_blank" rel="noopener">NHS Every Mind Matters: how to fall asleep faster and sleep better</a> - suggests closing curtains to keep the room dark and wearing an eye mask if light is still a problem.</li><li><a href="https://europepmc.org/article/MED/33230185" target="_blank" rel="noopener">Periocular skin warming promotes body heat loss and sleep onset. <em>Scientific Reports</em>, 2020</a> - in 18 healthy volunteers, a warming eye mask shortened the time to fall asleep compared with a sham mask.</li><li><a href="https://europepmc.org/article/MED/35599781" target="_blank" rel="noopener">Periocular skin warming promotes sleep onset through heat dissipation from distal skin in patients with insomnia disorder. <em>Frontiers in Psychiatry</em>, 2022</a> - in 38 people with sleep difficulty or insomnia, a warming eye mask shortened sleep onset latency compared with a sham mask.</li><li><a href="https://mantasleep.com/blogs/sleep/manta-sleep-mask-vs-manta-weighted-mask" target="_blank" rel="noopener">Manta: Manta SLEEP Mask vs. Manta WEIGHTED Mask</a> - the maker says the weighted mask weighs about 0.68 lbs with eye cups, uses evenly distributed glass microbeads, and is designed not to put direct pressure on the eyelids.</li></ul></section>
   <section class="related-guides" style="background:var(--card,#111e33);border-top:2px solid var(--border,#1e3a5f);padding:2rem 1.25rem;margin-top:2rem;">
   <div style="max-width:820px;margin:0 auto;">
     <h2 style="color:var(--gold,#c9a84c);font-size:1.05rem;letter-spacing:.04em;margin-bottom:1rem;text-transform:uppercase;">Related Guides</h2>
