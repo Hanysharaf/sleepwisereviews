@@ -534,7 +534,7 @@ html = """<!DOCTYPE html>
     <h2 class="section-title">Frequently Asked Questions</h2>
     <div class="faq-item">
       <h3>How heavy should a weighted blanket be?</h3>
-      <p>The standard recommendation is 10% of your body weight, plus 1-2 lbs. For a 150 lb person, that's a 17 lb blanket. However, this is a guideline — some people prefer lighter (7-8% of body weight) and some heavier. Children should use significantly lighter blankets. Never exceed 15% of body weight.</p>
+      <p>The standard recommendation is 10% of your body weight, plus 1-2 lbs. For a 150 lb person, that's a 17 lb blanket. However, this is a guideline — some people prefer lighter (7-8% of body weight) and some heavier. Children should use significantly lighter blankets and only with adult supervision. Never exceed 15% of body weight.</p>
     </div>
     <div class="faq-item">
       <h3>Do weighted blankets actually help with anxiety?</h3>
@@ -562,7 +562,7 @@ html = """<!DOCTYPE html>
 </div>
 
 <footer>
-  <p>&copy; 2025 SleepWise Reviews &mdash; <a href="/pages/privacy-policy.html">Privacy Policy</a> &mdash; <a href="/pages/about.html">About</a></p>
+  <p>&copy; 2026 SleepWise Reviews &mdash; <a href="/pages/privacy-policy.html">Privacy Policy</a> &mdash; <a href="/pages/about.html">About</a></p>
   <p style="margin-top:8px;font-size:.78rem;">Amazon Associates Disclosure: As an Amazon Associate we earn from qualifying purchases.</p>
 </footer>
 </body>

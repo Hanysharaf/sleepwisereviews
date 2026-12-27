@@ -21,7 +21,7 @@ html = f"""<!DOCTYPE html>
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Best Mattress for Charcot-Marie-Tooth Disease (2026) &mdash; 7 Picks | SleepWiseReviews",
-  "description": "Expert-reviewed mattress picks for Charcot-Marie-Tooth disease focusing on AFO brace accommodation, foot drop positioning, bony prominence pressure relief for high arches and hammertoes, hand weakness wrist alignment, and reduced ability to reposition during sleep.",
+  "description": "Mattress picks for Charcot-Marie-Tooth disease focusing on AFO brace accommodation, foot drop positioning, bony prominence pressure relief for high arches and hammertoes, hand weakness wrist alignment, and reduced ability to reposition during sleep.",
   "author": {{"@type": "Organization", "name": "SleepWiseReviews"}},
   "publisher": {{"@type": "Organization", "name": "SleepWiseReviews", "logo": {{"@type": "ImageObject", "url": "https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished": "2026-05-26",

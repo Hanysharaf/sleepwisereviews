@@ -169,7 +169,7 @@ html = f"""<!DOCTYPE html>
     </nav>
 
     <h1>Best Lumbar Support Pillows for Sleep 2026</h1>
-    <p class="meta">Updated May 2026 &nbsp;|&nbsp; 7 picks &nbsp;|&nbsp; Expert-reviewed by SleepWise Reviews</p>
+    <p class="meta">Updated May 2026 &nbsp;|&nbsp; 7 picks</p>
 
     <div class="affiliate-note">
       Some links are affiliate links. We earn a commission at no extra cost to you. All products independently researched.

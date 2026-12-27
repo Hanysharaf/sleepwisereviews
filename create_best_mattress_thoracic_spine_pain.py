@@ -27,7 +27,7 @@ HTML = """\
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Best Mattress for Thoracic Spine Pain (2026) &mdash; 7 Picks | SleepWiseReviews",
-  "description": "Expert-reviewed mattress picks for thoracic spine pain focusing on T1&ndash;T12 anatomy, kyphosis management during sleep, rib cage pressure on the mattress surface, thoracic facet joint loading, Scheuermann&rsquo;s disease, and thoracic extension mechanics.",
+  "description": "Mattress picks for thoracic spine pain focusing on T1&ndash;T12 anatomy, kyphosis management during sleep, rib cage pressure on the mattress surface, thoracic facet joint loading, Scheuermann&rsquo;s disease, and thoracic extension mechanics.",
   "author": {"@type": "Organization", "name": "SleepWiseReviews"},
   "publisher": {"@type": "Organization", "name": "SleepWiseReviews", "logo": {"@type": "ImageObject", "url": "https://sleepwisereviews.com/assets/logo.png"}},
   "datePublished": "2026-05-26",

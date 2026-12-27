@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for hypermobile Ehlers-Danlos syndrome (hEDS) focusing on joint subluxation prevention during sleep, proprioception loss requiring firm positional support, POTS co-management through slow repositioning support, and skin mechanosensitivity. Distinct from classical EDS (skin fragility and scarring) and general EDS guides.",
+  "description":"Mattress picks for hypermobile Ehlers-Danlos syndrome (hEDS) focusing on joint subluxation prevention during sleep, proprioception loss requiring firm positional support, POTS co-management through slow repositioning support, and skin mechanosensitivity. Distinct from classical EDS (skin fragility and scarring) and general EDS guides.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for chronic venous insufficiency (CVI) focusing on leg elevation, edema reduction, varicose vein pressure relief, and venous return optimization during sleep.",
+  "description":"Mattress picks for chronic venous insufficiency (CVI) focusing on leg elevation, edema reduction, varicose vein pressure relief, and venous return optimization during sleep.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

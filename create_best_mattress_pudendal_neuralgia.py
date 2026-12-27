@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for pudendal neuralgia focusing on ischial tuberosity pressure elimination, perineal offloading, hip elevation for back sleep, and full avoidance of prone positioning.",
+  "description":"Mattress picks for pudendal neuralgia focusing on ischial tuberosity pressure elimination, perineal offloading, hip elevation for back sleep, and full avoidance of prone positioning.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

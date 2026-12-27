@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for shin splints (medial tibial stress syndrome, MTSS) &mdash; tibial periosteum inflammation from repetitive loading &mdash; with guidance on reducing tibial periosteum pressure from bedding weight and prone positioning, protecting the shin during lateral sleeping, managing ankle dorsiflexion during sleep that pulls the tibial fascia, supporting leg elevation to reduce nocturnal inflammation, and morning stiffness differentiation from tibial stress fracture (bone), compartment syndrome (pressure-vascular), and peripheral neuropathy.",
+  "description":"Mattress picks for shin splints (medial tibial stress syndrome, MTSS) &mdash; tibial periosteum inflammation from repetitive loading &mdash; with guidance on reducing tibial periosteum pressure from bedding weight and prone positioning, protecting the shin during lateral sleeping, managing ankle dorsiflexion during sleep that pulls the tibial fascia, supporting leg elevation to reduce nocturnal inflammation, and morning stiffness differentiation from tibial stress fracture (bone), compartment syndrome (pressure-vascular), and peripheral neuropathy.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

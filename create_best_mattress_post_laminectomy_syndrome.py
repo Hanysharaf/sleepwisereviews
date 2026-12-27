@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for post-laminectomy syndrome (FBSS) focusing on epidural fibrosis positioning, spinal instability management, and chronic pain sleep optimization after failed back surgery.",
+  "description":"Mattress picks for post-laminectomy syndrome (FBSS) focusing on epidural fibrosis positioning, spinal instability management, and chronic pain sleep optimization after failed back surgery.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

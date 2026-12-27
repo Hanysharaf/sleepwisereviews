@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for myasthenia gravis focusing on head/neck support for neuromuscular weakness, respiratory positioning, fatigue management, and post-thymectomy recovery.",
+  "description":"Mattress picks for myasthenia gravis focusing on head/neck support for neuromuscular weakness, respiratory positioning, fatigue management, and post-thymectomy recovery.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

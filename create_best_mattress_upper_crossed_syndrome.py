@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for upper crossed syndrome (UCS) &mdash; the postural imbalance pattern of tight pectorals, upper trapezius, and SCM paired with inhibited deep neck flexors, lower trapezius, and serratus anterior, causing forward head posture, rounded shoulders, and cervicothoracic junction pain &mdash; with specific sleep guidance on pillow height for cervical neutral, mattress shoulder depression for lateral spinal alignment, prone sleep avoidance, and morning stiffness pattern &mdash; distinct from cervical radiculopathy nerve compression, thoracic outlet syndrome vascular and nerve compression, and general non-specific neck pain.",
+  "description":"Mattress picks for upper crossed syndrome (UCS) &mdash; the postural imbalance pattern of tight pectorals, upper trapezius, and SCM paired with inhibited deep neck flexors, lower trapezius, and serratus anterior, causing forward head posture, rounded shoulders, and cervicothoracic junction pain &mdash; with specific sleep guidance on pillow height for cervical neutral, mattress shoulder depression for lateral spinal alignment, prone sleep avoidance, and morning stiffness pattern &mdash; distinct from cervical radiculopathy nerve compression, thoracic outlet syndrome vascular and nerve compression, and general non-specific neck pain.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

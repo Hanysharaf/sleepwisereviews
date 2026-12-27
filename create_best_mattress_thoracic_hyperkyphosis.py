@@ -21,7 +21,7 @@ html = f"""<!DOCTYPE html>
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Best Mattress for Thoracic Hyperkyphosis (2026) &mdash; 7 Picks | SleepWiseReviews",
-  "description": "Expert-reviewed mattress picks for thoracic hyperkyphosis focusing on surface contouring behind the shoulder blades, neck-thoracic alignment, rib cage expansion in sleep, and avoiding flat-spine posture that worsens kyphotic pain.",
+  "description": "Mattress picks for thoracic hyperkyphosis focusing on surface contouring behind the shoulder blades, neck-thoracic alignment, rib cage expansion in sleep, and avoiding flat-spine posture that worsens kyphotic pain.",
   "author": {{"@type": "Organization", "name": "SleepWiseReviews"}},
   "publisher": {{"@type": "Organization", "name": "SleepWiseReviews", "logo": {{"@type": "ImageObject", "url": "https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished": "2026-05-26",

@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for lipedema focusing on the chronic fat tissue disorder causing bilateral, symmetrical leg heaviness, tenderness, and bruising &mdash; distinct from lymphedema (protein-rich fluid, possibly unilateral), obesity (BMI-correlated fat distribution), and venous insufficiency. Sleep-specific concerns include side-sleeping bilateral leg compression, foam sinkage creating pressure on tender fat tissue, leg elevation for inflammation reduction, and avoiding mattress surfaces that trap heat around legs.",
+  "description":"Mattress picks for lipedema focusing on the chronic fat tissue disorder causing bilateral, symmetrical leg heaviness, tenderness, and bruising &mdash; distinct from lymphedema (protein-rich fluid, possibly unilateral), obesity (BMI-correlated fat distribution), and venous insufficiency. Sleep-specific concerns include side-sleeping bilateral leg compression, foam sinkage creating pressure on tender fat tissue, leg elevation for inflammation reduction, and avoiding mattress surfaces that trap heat around legs.",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",

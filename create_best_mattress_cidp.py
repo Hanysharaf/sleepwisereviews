@@ -15,7 +15,7 @@ html = f"""<!DOCTYPE html>
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"{title}",
-  "description":"Expert-reviewed mattress picks for CIDP (Chronic Inflammatory Demyelinating Polyneuropathy) focusing on progressive proximal and distal limb weakness that reduces repositioning ability, pressure injury risk from immobility, sensory loss requiring visual mattress surface feedback, respiratory muscle involvement in severe cases requiring head elevation, and heat sensitivity from demyelination &mdash; distinct from Guillain-Barr&eacute; syndrome (acute, post-infectious), MS (CNS demyelination), and small fiber neuropathy (purely sensory).",
+  "description":"Mattress picks for CIDP (Chronic Inflammatory Demyelinating Polyneuropathy) focusing on progressive proximal and distal limb weakness that reduces repositioning ability, pressure injury risk from immobility, sensory loss requiring visual mattress surface feedback, respiratory muscle involvement in severe cases requiring head elevation, and heat sensitivity from demyelination &mdash; distinct from Guillain-Barr&eacute; syndrome (acute, post-infectious), MS (CNS demyelination), and small fiber neuropathy (purely sensory).",
   "author":{{"@type":"Organization","name":"SleepWiseReviews"}},
   "publisher":{{"@type":"Organization","name":"SleepWiseReviews","logo":{{"@type":"ImageObject","url":"https://sleepwisereviews.com/assets/logo.png"}}}},
   "datePublished":"2026-05-26",
