@@ -381,8 +381,8 @@ NEW_PINS = [
     "hashtags": ["summersleep", "heatandsleep", "sleepinheat", "coolingsleep"]
   },
   {
-    "title": "Winter Sleep Tips: Dark Mornings and Shorter Days",
-    "description": "Less light = more melatonin = harder to wake up and lower mood. Light therapy lamps solve this in 2 weeks. The winter sleep protocol that keeps your clock stable.",
+    "title": "Winter Sleep: Stay Warm and Safe",
+    "description": "How warm to keep your home, space heater and electric blanket safety, colds and winter mood, with sources.",
     "link": "https://sleepwisereviews.com/posts/winter-sleep-guide.html",
     "image_url": "https://images.unsplash.com/photo-1511131341194-24e2eeeebb09?w=800",
     "hashtags": ["wintersleep", "lighttherapy", "sad", "seasonalsleep"]
