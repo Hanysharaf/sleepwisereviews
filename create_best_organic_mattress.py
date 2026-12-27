@@ -591,7 +591,7 @@ html = '''<!DOCTYPE html>
 </div>
 
 <footer class="site-footer">
-  <p>SleepWise Reviews &copy; 2025 -- Independent sleep product research</p>
+  <p>SleepWise Reviews &copy; 2026 -- Independent sleep product research</p>
   <p style="margin-top:0.5rem;">
     <a href="https://sleepwisereviews.com">Home</a>
     <a href="https://sleepwisereviews.com/posts/index.html">All Reviews</a>

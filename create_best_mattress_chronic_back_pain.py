@@ -441,7 +441,7 @@ html = """<!DOCTYPE html>
 
 </div>
 <footer>
-  <p>&copy; 2025 SleepWise Reviews &mdash; <a href="https://sleepwisereviews.com">Home</a> &mdash; <a href="https://sleepwisereviews.com/posts/index.html">All Reviews</a></p>
+  <p>&copy; 2026 SleepWise Reviews &mdash; <a href="https://sleepwisereviews.com">Home</a> &mdash; <a href="https://sleepwisereviews.com/posts/index.html">All Reviews</a></p>
 </footer>
 </body>
 </html>"""

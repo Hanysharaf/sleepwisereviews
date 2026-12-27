@@ -599,7 +599,7 @@ html = '''<!DOCTYPE html>
 </main>
 
 <footer>
-  <p>&copy; 2025 SleepWise Reviews &mdash; <a href="/posts/">All Articles</a> &mdash; <a href="/">Home</a></p>
+  <p>&copy; 2026 SleepWise Reviews &mdash; <a href="/posts/">All Articles</a> &mdash; <a href="/">Home</a></p>
   <p style="margin-top:0.5rem;">Amazon Associate disclosure: we earn from qualifying purchases.</p>
 </footer>
 </body>

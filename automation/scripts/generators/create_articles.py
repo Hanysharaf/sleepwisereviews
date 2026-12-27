@@ -1016,7 +1016,7 @@ def generate_article_html(article):
       </div>
     </div>
     <div class="footer-bottom">
-      <div>© 2025 SleepWiseReviews. All rights reserved.</div>
+      <div>© 2026 SleepWiseReviews. All rights reserved.</div>
       <div class="affiliate-disc">SleepWiseReviews is a participant in the Amazon Services LLC Associates Program.</div>
     </div>
   </footer>
