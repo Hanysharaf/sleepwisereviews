@@ -6,15 +6,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Diabetes 2025 — 7 Picks for Diabetic Neuropathy, Foot Pressure &amp; Sleep</title>
-<meta name="description" content="Best mattresses for diabetes 2025. 7 expert picks addressing diabetic neuropathy, foot ulcer prevention, nocturnal hypoglycemia wake events, peripheral edema, and sleep apnea overlap.">
+<title>Best Mattress for Diabetes — 7 Picks for Diabetic Neuropathy, Foot Pressure &amp; Sleep</title>
+<meta name="description" content="Best mattresses for diabetes. 7 expert picks addressing diabetic neuropathy, foot ulcer prevention, nocturnal hypoglycemia wake events, peripheral edema, and sleep apnea overlap.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-diabetes.html">
-<meta property="og:title" content="Best Mattress for Diabetes 2025 — 7 Picks for Diabetic Sleep">
+<meta property="og:title" content="Best Mattress for Diabetes — 7 Picks for Diabetic Sleep">
 <meta property="og:description" content="Diabetes disrupts sleep through neuropathy, nocturia, hypoglycemic episodes, and sleep apnea. These 7 mattresses address foot pressure relief, heel ulcer prevention, and nighttime exit ease.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-diabetes.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Diabetes 2025">
+<meta name="twitter:title" content="Best Mattress for Diabetes">
 <meta name="twitter:description" content="7 mattress picks for diabetic sleep — foot pressure relief, neuropathy, nocturia exits, hypoglycemia wake events.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Diabetes 2025",
+      "headline": "Best Mattress for Diabetes",
       "description": "Expert mattress picks for people with diabetes: diabetic neuropathy, foot pressure ulcer prevention, nocturnal hypoglycemia, peripheral edema, and sleep apnea overlap.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-diabetes.html",
       "datePublished": "2026-05-25",
@@ -41,7 +41,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Diabetes 2025",
+      "name": "Best Mattresses for Diabetes",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Purple Restore Hybrid Soft — Best Overall for Diabetes"},
         {"@type": "ListItem", "position": 2, "name": "Casper Wave Hybrid — Best Foot & Leg Pressure Relief"},
@@ -149,7 +149,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <body>
 <header>
   <span class="badge">Health Conditions</span>
-  <h1>Best Mattress for Diabetes 2025</h1>
+  <h1>Best Mattress for Diabetes</h1>
   <p class="subtitle">7 expert picks for T1DM and T2DM &mdash; diabetic neuropathy pressure relief, foot ulcer prevention, nocturia exit ease, nocturnal hypoglycemia, and the sleep-glucose bidirectional relationship.</p>
   <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 </header>

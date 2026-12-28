@@ -6,15 +6,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Restless Legs Syndrome (RLS) 2025 — 7 Picks for Willis-Ekbom Relief</title>
-<meta name="description" content="Best mattresses for restless legs syndrome (RLS/Willis-Ekbom disease) in 2025. 7 expert picks for motion isolation, cooling, and edge support — so leg urges stop waking your partner.">
+<title>Best Mattress for Restless Legs Syndrome (RLS) — 7 Picks for Willis-Ekbom Relief</title>
+<meta name="description" content="Best mattresses for restless legs syndrome (RLS/Willis-Ekbom disease). 7 expert picks for motion isolation, cooling, and edge support — so leg urges stop waking your partner.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-restless-legs.html">
-<meta property="og:title" content="Best Mattress for Restless Legs Syndrome 2025 — 7 Picks">
+<meta property="og:title" content="Best Mattress for Restless Legs Syndrome — 7 Picks">
 <meta property="og:description" content="RLS disrupts sleep for 7-10% of adults. These 7 mattresses reduce partner disruption, stay cool when symptoms peak, and make nighttime leg movements easier.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-restless-legs.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Restless Legs Syndrome 2025">
+<meta name="twitter:title" content="Best Mattress for Restless Legs Syndrome">
 <meta name="twitter:description" content="7 mattress picks for RLS — motion isolation, cooling, adjustable-base compatibility.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Restless Legs Syndrome (RLS) 2025",
+      "headline": "Best Mattress for Restless Legs Syndrome (RLS)",
       "description": "Expert picks for RLS/Willis-Ekbom disease — motion isolation, cooling, edge support, and adjustable-base compatibility.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-restless-legs.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Restless Legs Syndrome 2025",
+      "name": "Best Mattresses for Restless Legs Syndrome",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Nectar Premier — Best Overall for RLS"},
         {"@type": "ListItem", "position": 2, "name": "Purple Restore Hybrid — Best for Cooling RLS"},
@@ -149,7 +149,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <body>
 <header>
   <span class="badge">Health Conditions</span>
-  <h1>Best Mattress for Restless Legs Syndrome (RLS) 2025</h1>
+  <h1>Best Mattress for Restless Legs Syndrome (RLS)</h1>
   <p class="subtitle">7 expert picks for Willis-Ekbom disease — motion isolation so your partner isn't disrupted, cooling as symptoms peak, and edge support for nighttime exits.</p>
   <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 </header>

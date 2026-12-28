@@ -3,15 +3,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Couples 2025 — Motion Isolation, Edge Support, and Shared Comfort</title>
+<title>Best Mattress for Couples — Motion Isolation, Edge Support, and Shared Comfort</title>
 <meta name="description" content="The best mattress for couples must satisfy two people with different sleep needs. We ranked 7 top picks for motion isolation, edge support, temperature regulation, and value — so both partners sleep well.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-couples.html">
-<meta property="og:title" content="Best Mattress for Couples 2025 — Motion Isolation, Edge Support, and Shared Comfort">
+<meta property="og:title" content="Best Mattress for Couples — Motion Isolation, Edge Support, and Shared Comfort">
 <meta property="og:description" content="7 top mattress picks for couples — motion isolation, edge support, cooling, and value for two people sharing a bed.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-couples.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Couples 2025">
+<meta name="twitter:title" content="Best Mattress for Couples">
 <meta name="twitter:description" content="7 mattresses for couples — motion isolation, edge support, and comfort for two.">
 <script type="application/ld+json">
 {
@@ -19,7 +19,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Couples 2025",
+      "headline": "Best Mattress for Couples",
       "description": "Expert guide to the best mattresses for couples covering motion isolation, edge support, temperature, and value.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-couples.html",
       "datePublished": "2025-01-01",
@@ -143,7 +143,7 @@ html = """<!DOCTYPE html>
 <div class="container">
 
 <span class="badge">Sleep Positions</span>
-<h1>Best Mattress for Couples 2025 — Motion Isolation, Edge Support, and Shared Comfort</h1>
+<h1>Best Mattress for Couples — Motion Isolation, Edge Support, and Shared Comfort</h1>
 <p class="subtitle">Choosing a mattress as a couple means satisfying two people who probably have different weights, sleep positions, temperature preferences, and pain points. These 7 picks are selected specifically because they handle the complexity of shared sleep — not just because they perform well for a single sleeper.</p>
 
 <div class="toc">

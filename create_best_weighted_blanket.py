@@ -4,17 +4,17 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Weighted Blanket 2025: Top 7 for Anxiety, Sleep & Relaxation</title>
+<title>Best Weighted Blanket 2026: Top 7 for Anxiety, Sleep & Relaxation</title>
 <meta name="description" content="Weighted blankets reduce anxiety and improve sleep quality through deep pressure stimulation. We reviewed the 7 best weighted blankets for adults and kids.">
-<meta name="keywords" content="best weighted blanket, weighted blanket for anxiety, weighted blanket for sleep, best weighted blanket 2025, gravity blanket, cooling weighted blanket">
+<meta name="keywords" content="best weighted blanket, weighted blanket for anxiety, weighted blanket for sleep, best weighted blanket, gravity blanket, cooling weighted blanket">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-weighted-blanket.html">
-<meta property="og:title" content="Best Weighted Blanket 2025: Top 7 for Anxiety, Sleep & Relaxation">
+<meta property="og:title" content="Best Weighted Blanket 2026: Top 7 for Anxiety, Sleep & Relaxation">
 <meta property="og:description" content="We reviewed 7 weighted blankets for anxiety relief, sleep improvement, and deep pressure stimulation. Find your match.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-weighted-blanket.html">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Weighted Blanket 2025: Top 7 for Anxiety, Sleep & Relaxation">
+<meta name="twitter:title" content="Best Weighted Blanket 2026: Top 7 for Anxiety, Sleep & Relaxation">
 <meta name="twitter:description" content="We reviewed 7 weighted blankets. Find the best for anxiety, hot sleepers, kids, and couples.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Weighted Blanket 2025: Top 7 for Anxiety, Sleep & Relaxation",
+      "headline": "Best Weighted Blanket 2026: Top 7 for Anxiety, Sleep & Relaxation",
       "description": "We reviewed the 7 best weighted blankets for anxiety relief, sleep improvement, and deep pressure stimulation.",
       "author": {"@type": "Organization", "name": "SleepWise Reviews"},
       "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Weighted Blankets 2025",
+      "name": "Best Weighted Blankets 2026",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Bearaby Cotton Napper"},
         {"@type": "ListItem", "position": 2, "name": "Gravity Blanket Original"},
@@ -167,8 +167,8 @@ html = """<!DOCTYPE html>
 </header>
 
 <section class="hero">
-  <div class="badge">2025 Expert Review</div>
-  <h1>Best Weighted Blanket 2025: Top 7 for Anxiety, Sleep & Relaxation</h1>
+  <div class="badge">Expert Review</div>
+  <h1>Best Weighted Blanket 2026: Top 7 for Anxiety, Sleep & Relaxation</h1>
   <p>Weighted blankets use deep pressure stimulation to calm anxiety and improve sleep quality. We tested 7 options across cotton, glass bead, and cooling designs.</p>
   <div class="meta">
     <span>7 Blankets Reviewed</span>

@@ -3,17 +3,17 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Mattress for Lower Back Pain Side Sleepers 2025 — 7 Top Picks</title>
+  <title>Best Mattress for Lower Back Pain Side Sleepers — 7 Top Picks</title>
   <meta name="description" content="Lower back pain plus side sleeping is a specific problem: you need shoulder pressure relief AND lumbar support simultaneously. 7 mattresses ranked for this exact combination. Helix, Saatva, Purple tested.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-lower-back-pain-side-sleepers.html">
-  <meta property="og:title" content="Best Mattress for Lower Back Pain Side Sleepers 2025 — 7 Top Picks">
+  <meta property="og:title" content="Best Mattress for Lower Back Pain Side Sleepers — 7 Top Picks">
   <meta property="og:description" content="Lower back pain plus side sleeping is a specific problem: you need shoulder pressure relief AND lumbar support simultaneously. 7 mattresses ranked for this exact combination.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-lower-back-pain-side-sleepers.html">
   <meta property="og:site_name" content="SleepWise Reviews">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Mattress for Lower Back Pain Side Sleepers 2025 — 7 Top Picks">
+  <meta name="twitter:title" content="Best Mattress for Lower Back Pain Side Sleepers — 7 Top Picks">
   <meta name="twitter:description" content="Lower back pain plus side sleeping is a specific problem: you need shoulder pressure relief AND lumbar support simultaneously. 7 mattresses ranked for this exact combination.">
   <script type="application/ld+json">
   {
@@ -21,7 +21,7 @@ html = '''<!DOCTYPE html>
     "@graph": [
       {
         "@type": "Article",
-        "headline": "Best Mattress for Lower Back Pain Side Sleepers 2025 — 7 Top Picks",
+        "headline": "Best Mattress for Lower Back Pain Side Sleepers — 7 Top Picks",
         "description": "Lower back pain plus side sleeping requires shoulder pressure relief AND lumbar support simultaneously. 7 mattresses ranked for this exact combination with clinical research backing.",
         "author": {"@type": "Organization", "name": "SleepWise Reviews"},
         "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -34,12 +34,12 @@ html = '''<!DOCTYPE html>
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com/"},
           {"@type": "ListItem", "position": 2, "name": "All Articles", "item": "https://sleepwisereviews.com/posts/"},
-          {"@type": "ListItem", "position": 3, "name": "Best Mattress for Lower Back Pain Side Sleepers 2025", "item": "https://sleepwisereviews.com/posts/best-mattress-lower-back-pain-side-sleepers.html"}
+          {"@type": "ListItem", "position": 3, "name": "Best Mattress for Lower Back Pain Side Sleepers", "item": "https://sleepwisereviews.com/posts/best-mattress-lower-back-pain-side-sleepers.html"}
         ]
       },
       {
         "@type": "ItemList",
-        "name": "Best Mattresses for Lower Back Pain Side Sleepers 2025",
+        "name": "Best Mattresses for Lower Back Pain Side Sleepers",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Helix Midnight Luxe"},
           {"@type": "ListItem", "position": 2, "name": "Saatva Classic Luxury Firm"},
@@ -170,7 +170,7 @@ html = '''<!DOCTYPE html>
 
 <div class="hero">
   <div class="badge">Health Conditions</div>
-  <h1>Best Mattress for Lower Back Pain Side Sleepers 2025 — 7 Top Picks</h1>
+  <h1>Best Mattress for Lower Back Pain Side Sleepers — 7 Top Picks</h1>
   <p>Side sleeping with lower back pain is a dual problem: your shoulder needs to sink in, but your lumbar spine needs support. Too soft and your hip sags. Too firm and your shoulder pushes your spine into lateral curve. These 7 picks solve both at once.</p>
   <div class="hero-meta">
     <span>&#9733; 7 Products Reviewed</span>

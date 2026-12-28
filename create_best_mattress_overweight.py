@@ -3,15 +3,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Overweight and Heavy Sleepers 2025 — Top Picks for 200-400+ lbs</title>
+<title>Best Mattress for Overweight and Heavy Sleepers — Top Picks for 200-400+ lbs</title>
 <meta name="description" content="Heavier sleepers compress standard mattresses faster and need firmer, more durable support. We tested 7 top mattresses rated for 250-400+ lbs — durability, edge support, pressure relief, and cooling for heavy sleepers.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-overweight.html">
-<meta property="og:title" content="Best Mattress for Overweight and Heavy Sleepers 2025">
+<meta property="og:title" content="Best Mattress for Overweight and Heavy Sleepers">
 <meta property="og:description" content="7 mattresses for heavy sleepers — durability, support, and comfort for 200-400+ lbs.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-overweight.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Heavy Sleepers 2025">
+<meta name="twitter:title" content="Best Mattress for Heavy Sleepers">
 <meta name="twitter:description" content="7 top mattresses for overweight sleepers — built for durability, support, and real comfort at 200-400+ lbs.">
 <script type="application/ld+json">
 {
@@ -19,7 +19,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Overweight and Heavy Sleepers 2025",
+      "headline": "Best Mattress for Overweight and Heavy Sleepers",
       "description": "Mattress picks for heavier sleepers focusing on durability, support, and edge integrity.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-overweight.html",
       "datePublished": "2025-01-01",
@@ -148,7 +148,7 @@ html = """<!DOCTYPE html>
 <div class="container">
 
 <span class="badge">Life Stages</span>
-<h1>Best Mattress for Overweight and Heavy Sleepers 2025 — Top Picks for 200-400+ lbs</h1>
+<h1>Best Mattress for Overweight and Heavy Sleepers — Top Picks for 200-400+ lbs</h1>
 <p class="subtitle">Standard mattresses are rated for average body weight. Heavier sleepers compress foam more deeply, stress coil systems harder, and wear through perimeter support faster. These 7 picks are specifically selected for durability, support integrity, and real comfort at 200-400+ lbs.</p>
 
 <div class="toc">

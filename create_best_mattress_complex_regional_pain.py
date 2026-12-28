@@ -4,14 +4,14 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for CRPS (2025): 7 Picks for Complex Regional Pain Syndrome &amp; Allodynia Sleep</title>
+<title>Best Mattress for CRPS: 7 Picks for Complex Regional Pain Syndrome &amp; Allodynia Sleep</title>
 <meta name="description" content="Best mattresses for CRPS/RSD: allodynia contact sensitivity, sympathetically-maintained pain, temperature dysregulation, and extreme sleep disruption. 7 expert picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-complex-regional-pain.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Mattress for CRPS (2025): Complex Regional Pain Syndrome &amp; Allodynia Sleep",
+  "headline": "Best Mattress for CRPS: Complex Regional Pain Syndrome &amp; Allodynia Sleep",
   "description": "7 mattress picks for CRPS/RSD addressing allodynia contact sensitivity, sympathetically-maintained pain, temperature dysregulation, and extreme sleep disruption.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -132,7 +132,7 @@ nav.breadcrumb span{color:var(--gold)}
 <div class="container">
 <nav class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">All Posts</a> &rsaquo; <span>Best Mattress for CRPS</span></nav>
 
-<h1>Best Mattress for CRPS (2025): 7 Picks for Complex Regional Pain Syndrome &amp; Allodynia Sleep</h1>
+<h1>Best Mattress for CRPS: 7 Picks for Complex Regional Pain Syndrome &amp; Allodynia Sleep</h1>
 <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 
 <p class="intro">Complex regional pain syndrome (CRPS) creates the most extreme sleep challenge of any musculoskeletal condition because the mattress surface itself becomes a pain trigger. Allodynia &mdash; pain from normally non-painful touch &mdash; makes every point of mattress contact a potential pain stimulus, while CRPS autonomic temperature dysregulation means heat-trapping or cold surfaces amplify symptoms. The right mattress minimizes interface pressure to sub-allodynic thresholds, maintains thermal neutrality, and supports the motorized positioning needed to avoid the manual manipulation that triggers allodynic episodes. These 7 picks are selected for the distinct pain physiology of CRPS Type I, Type II, and CRPS-related sleep catastrophizing.</p>

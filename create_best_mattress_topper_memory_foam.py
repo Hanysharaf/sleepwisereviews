@@ -7,13 +7,13 @@ html = r'''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Best Memory Foam Mattress Toppers 2025 — Pressure Relief That Transforms Your Mattress</title>
+<title>Best Memory Foam Mattress Toppers — Pressure Relief That Transforms Your Mattress</title>
 <meta name="description" content="The best memory foam mattress toppers reviewed for pressure relief, cooling, and durability. From budget gel-infused to premium TEMPUR — find the right 2 or 3-inch topper.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-topper-memory-foam.html">
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
-<meta property="og:title" content="Best Memory Foam Mattress Toppers 2025 — Pressure Relief That Transforms Your Mattress">
+<meta property="og:title" content="Best Memory Foam Mattress Toppers — Pressure Relief That Transforms Your Mattress">
 <meta property="og:description" content="The best memory foam mattress toppers reviewed for pressure relief, cooling, and durability. From budget gel-infused to premium TEMPUR.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-topper-memory-foam.html">
 <meta property="og:site_name" content="SleepWiseReviews">
@@ -24,7 +24,7 @@ html = r'''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Memory Foam Mattress Toppers 2025">
+<meta name="twitter:title" content="Best Memory Foam Mattress Toppers">
 <meta name="twitter:description" content="Pressure relief that transforms an aging mattress. Seven memory foam toppers reviewed for sink, support, heat, and durability.">
 <meta name="twitter:image" content="https://sleepwisereviews.com/assets/images/best-mattress-topper-memory-foam.jpg">
 
@@ -34,7 +34,7 @@ html = r'''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Memory Foam Mattress Toppers 2025",
+      "headline": "Best Memory Foam Mattress Toppers",
       "description": "The best memory foam mattress toppers reviewed for pressure relief, cooling, and durability.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-topper-memory-foam.html",
       "datePublished": "2025-05-25",
@@ -47,12 +47,12 @@ html = r'''<!DOCTYPE html>
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
         {"@type": "ListItem", "position": 2, "name": "Mattresses & Bedding", "item": "https://sleepwisereviews.com/posts/index.html"},
-        {"@type": "ListItem", "position": 3, "name": "Best Memory Foam Mattress Toppers 2025", "item": "https://sleepwisereviews.com/posts/best-mattress-topper-memory-foam.html"}
+        {"@type": "ListItem", "position": 3, "name": "Best Memory Foam Mattress Toppers", "item": "https://sleepwisereviews.com/posts/best-mattress-topper-memory-foam.html"}
       ]
     },
     {
       "@type": "ItemList",
-      "name": "Best Memory Foam Mattress Toppers 2025",
+      "name": "Best Memory Foam Mattress Toppers",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Tempur-Pedic TEMPUR-Adapt Topper"},
         {"@type": "ListItem", "position": 2, "name": "Lucid 3-Inch Gel Memory Foam Topper"},
@@ -176,7 +176,7 @@ main{max-width:900px;margin:0 auto;padding:36px 20px 60px}
 </header>
 
 <div class="hero">
-  <h1>Best <span>Memory Foam Mattress Toppers</span> 2025</h1>
+  <h1>Best <span>Memory Foam Mattress Toppers</span></h1>
   <p class="sub">Pressure relief that transforms an aging mattress. Seven options reviewed for sink, support, heat retention, and durability — from budget gel-infused to premium TEMPUR.</p>
   <div class="meta">
     <span>7 Toppers Reviewed</span>

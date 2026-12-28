@@ -363,9 +363,9 @@ html = f"""<!DOCTYPE html>
 <ul class="related-links">
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
-<li><a href="/posts/best-mattress-restless-sleeper.html">Best Mattress for Restless Sleepers 2025 — Motion Isolation &amp; Partner-Friendly Picks</a></li>
+<li><a href="/posts/best-mattress-restless-sleeper.html">Best Mattress for Restless Sleepers - Motion Isolation</a></li>
 <li><a href="/posts/best-mattress-night-terrors.html">Best Mattress for Night Terrors (Sleep Terror Disorder) 2026</a></li>
-<li><a href="/posts/best-mattress-shift-workers.html">Best Mattress for Shift Workers 2025</a></li>
+<li><a href="/posts/best-mattress-shift-workers.html">Best Mattress for Shift Workers - Day Sleeping</a></li>
 </ul>
 </div>
 <footer>

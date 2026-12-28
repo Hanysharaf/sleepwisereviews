@@ -4,14 +4,14 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Bursitis (2025): 7 Picks for Shoulder, Hip &amp; Knee Bursa Pain During Sleep</title>
+<title>Best Mattress for Bursitis (2026): 7 Picks for Shoulder, Hip &amp; Knee Bursa Pain During Sleep</title>
 <meta name="description" content="Best mattresses for bursitis: shoulder subacromial, hip trochanteric, and knee prepatellar bursa pressure relief, side-sleep positioning, and inflammation management. 7 expert picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-bursitis.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Mattress for Bursitis (2025)",
+  "headline": "Best Mattress for Bursitis (2026)",
   "description": "7 mattress picks for bursitis addressing shoulder, hip, and knee bursa pressure relief, side-sleep positioning, and inflammation management during sleep.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwiserevi-20"},
@@ -132,7 +132,7 @@ nav.breadcrumb span{color:var(--gold)}
 <div class="container">
 <nav class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">All Posts</a> &rsaquo; <span>Best Mattress for Bursitis</span></nav>
 
-<h1>Best Mattress for Bursitis (2025): 7 Picks for Shoulder, Hip &amp; Knee Bursa Pain During Sleep</h1>
+<h1>Best Mattress for Bursitis (2026): 7 Picks for Shoulder, Hip &amp; Knee Bursa Pain During Sleep</h1>
 <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 
 <p class="intro">Bursitis pain is directly worsened by mattress surface contact &mdash; the inflamed bursa sits between a bony prominence and the sleep surface, and direct compression during the 6-8 hour sleep window concentrates inflammatory fluid under mechanical pressure. The shoulder subacromial bursa, hip trochanteric bursa, and knee prepatellar bursa are the three most sleep-disruptive bursitis locations. These 7 picks are selected for sub-capillary pressure relief at bony prominences, ergonomic positioning support, and the ability to maintain joint neutrality throughout the night.</p>
@@ -273,7 +273,7 @@ nav.breadcrumb span{color:var(--gold)}
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
 <li><a href="/posts/best-mattress-morton-neuroma.html">Best Mattress for Morton&#39;s Neuroma 2026: 7 Picks to Relieve Forefoot Nerve Pressure at Night</a></li>
-<li><a href="/posts/best-mattress-petite-side-sleepers.html">Best Mattress for Petite Side Sleepers 2025 — 7 Top Picks Under 130 lbs</a></li>
+<li><a href="/posts/best-mattress-petite-side-sleepers.html">Best Mattress for Petite Side Sleepers: 7 Top Picks</a></li>
 <li><a href="/posts/best-mattress-polymyalgia-rheumatica.html">Best Mattress for Polymyalgia Rheumatica (2026): 7 Picks for Shoulder/Hip Girdle Pain &amp; Morning Stiffness</a></li>
 </ul>
 
