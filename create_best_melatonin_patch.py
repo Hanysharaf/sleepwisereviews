@@ -1,5 +1,4 @@
 """Generate posts/best-melatonin-patch.html"""
-raise SystemExit('posts/best-melatonin-patch.html is edited by hand since 2026-12-28; running this would restore old text')
 import os
 
 out = r"""<!DOCTYPE html>
