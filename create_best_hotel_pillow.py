@@ -118,7 +118,7 @@ HTML = r"""<!DOCTYPE html>
         "name": "How often should you replace your pillow?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Follow the care and replacement guidance on the label. A simple test is to fold the pillow in half: if it does not spring back, it may be worn out. Sleep Foundation says most experts recommend replacing pillows every 1 to 2 years."
+          "text": "Follow the care and replacement guidance on the label. For down and feather pillows, a simple test is to fold the pillow in half: if it does not spring back, it may be worn out. Sleep Foundation says most experts recommend replacing pillows every 1 to 2 years."
         }
       },
       {
@@ -175,6 +175,8 @@ HTML = r"""<!DOCTYPE html>
     .faq-item { margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; }
     .faq-item:last-child { border-bottom: none; }
     .faq-item h3 { color: var(--gold); margin-bottom: 0.5rem; font-size: 1rem; }
+    section.faq-item a { color: #c9a84c; }
+    section.faq-item ul { padding-left: 1.1rem; }
     .related-box { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; margin: 3rem 0 1rem; }
     .related-box h3 { color: var(--gold); margin-bottom: 1rem; font-size: 1rem; }
     .related-box ul { list-style: none; }
@@ -236,12 +238,11 @@ HTML = r"""<!DOCTYPE html>
       <div class="verdict-tag">Editor's Pick</div>
       <h3>Pacific Coast Touch of Down Pillow</h3>
       <div class="price">~$89&ndash;$119 (Queen) | Available in Standard / Queen / King</div>
-      <p>This Pacific Coast pillow is sold as a hotel-style pillow. The outer shell is filled with 550 FP white goose down, while the inner baffle contains a mix of down and feather for structure. We have not verified these specs. Available in soft, medium, and firm. We could not verify which hotels use it.</p>
+      <p>This Pacific Coast pillow is sold as a hotel-style pillow. A Pacific Coast spec sheet lists an outer chamber of 550 fill power gray duck down blended with 30% Lyocell, an inner chamber of duck feathers, and medium density. Retail versions may differ (some listings say goose down), so check the label. We could not verify which hotels use it.</p>
       <div class="pros-cons">
         <div class="pros"><ul>
           <li>Hotel-style pillow</li>
-          <li>550 FP white goose down</li>
-          <li>Multiple firmness options</li>
+          <li>550 fill power down (check the type on the label)</li>
           <li>Machine washable</li>
         </ul></div>
         <div class="cons"><ul>
@@ -354,11 +355,11 @@ HTML = r"""<!DOCTYPE html>
       <div class="rank">#7 &mdash; Best Premium Down (Hilton Experience)</div>
       <h3>Hilton Hotel Pillow by Pacific Coast</h3>
       <div class="price">~$79&ndash;$109 (Queen) | Soft / Firm</div>
-      <p>A Pacific Coast pillow sold under the Hilton name: 550 FP white goose down with a cotton shell marketed as hypo-allergenic (but not allergy-free). Check the listing for where it is sold. We could not verify which hotels use it.</p>
+      <p>A Pacific Coast pillow sold under the Hilton name, with a cotton shell marketed as hypo-allergenic (but not allergy-free). We have not verified its fill. Check the listing for where it is sold. We could not verify which hotels use it.</p>
       <div class="pros-cons">
         <div class="pros"><ul>
           <li>Sold under the Hilton name</li>
-          <li>550 FP goose down</li>
+          <li>Down fill (check the listing)</li>
           <li>Stackable &mdash; buy one soft + one firm</li>
           <li>Machine washable on delicate</li>
         </ul></div>
@@ -385,7 +386,7 @@ HTML = r"""<!DOCTYPE html>
     </div>
     <div class="faq-item">
       <h3>How often should you replace your pillow?</h3>
-      <p>Follow the care and replacement guidance on the label. A simple test is to fold the pillow in half: if it does not spring back, it may be worn out. Sleep Foundation says most experts recommend replacing pillows every 1 to 2 years.</p>
+      <p>Follow the care and replacement guidance on the label. For down and feather pillows, a simple test is to fold the pillow in half: if it does not spring back, it may be worn out. Sleep Foundation says most experts recommend replacing pillows every 1 to 2 years.</p>
     </div>
     <div class="faq-item">
       <h3>What thread count do hotel pillowcases use?</h3>
@@ -403,7 +404,7 @@ HTML = r"""<!DOCTYPE html>
       </ul>
     </div>
   </main>
-<section class="faq-item" style="max-width:820px;margin:2rem auto;padding:0 1.25rem;"><h2 style="font-size:1.05rem;">Sources</h2><ul><li><a href="https://www.standardtextile.com/">Standard Textile website</a> - lists pillows among its bedding products and has a hospitality and hotels section. Its home page does not name Marriott, Sheraton or Westin.</li><li><a href="https://www.sleepfoundation.org/best-pillows/how-often-should-you-replace-your-pillows">Sleep Foundation: how often should you replace your pillows?</a> - says most experts recommend replacing pillows every 1 to 2 years, and gives the fold test for down and feather pillows.</li></ul><p style="font-size:.85rem;">We did not find sources we could read on which hotels use which pillows or on thread count, so those claims were removed. The fill power guide is a general guide that we have not sourced.</p></section>
+<section class="faq-item" style="max-width:820px;margin:2rem auto;padding:0 1.25rem;"><h2 style="font-size:1.05rem;">Sources</h2><ul><li><a href="https://www.standardtextile.com/">Standard Textile website</a> - lists pillows among its bedding products and has a hospitality and hotels section. Its home page does not name Marriott, Sheraton or Westin.</li><li><a href="https://www.sleepfoundation.org/best-pillows/how-often-should-you-replace-your-pillows">Sleep Foundation: how often should you replace your pillows?</a> - says most experts recommend replacing pillows every 1 to 2 years, and gives the fold test for down and feather pillows.</li><li><a href="https://argo.webstaurantstore.com/documents/specsheets/32725605kg_55-08-12-19go_pcf_touchofdown_final.pdf">Pacific Coast Touch of Down Pillow spec sheet (copy on webstaurantstore.com)</a> - lists an outer chamber of 70% gray duck down, 550 fill power, with 30% Lyocell, an inner chamber of gray duck feathers, and medium density.</li></ul><p style="font-size:.85rem;">We did not find sources we could read on which hotels use which pillows or on thread count, so those claims were removed. The fill power guide is a general guide that we have not sourced.</p></section>
   <footer>
     <p>&copy; 2025&ndash;2026 <a href="../">SleepWise Reviews</a> &middot; Evidence-based sleep guidance</p>
     <p class="ig-follow-cta">Follow us on Instagram <a href="https://www.instagram.com/sleepwise.reviews" target="_blank" rel="noopener noreferrer">@sleepwise.reviews</a></p>
