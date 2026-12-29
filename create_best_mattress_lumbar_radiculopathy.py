@@ -488,6 +488,8 @@ html = '''<!DOCTYPE html>
 
 import os
 output_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'posts', 'best-mattress-lumbar-radiculopathy.html')
+if os.path.exists(output_path):
+    raise SystemExit("Not written: %s exists and was edited by hand. This old template would overwrite it." % output_path)
 with open(output_path, 'w', encoding='utf-8') as f:
     f.write(html)
 
