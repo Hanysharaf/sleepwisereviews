@@ -1,4 +1,5 @@
 """Generate posts/best-massage-gun-sleep.html"""
+raise SystemExit('posts/best-massage-gun-sleep.html is edited by hand since 2026-12-28; running this would restore old text')
 import os
 
 OUT = os.path.join(os.path.dirname(__file__), 'posts', 'best-massage-gun-sleep.html')

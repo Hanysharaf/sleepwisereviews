@@ -3,13 +3,13 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Scoliosis 2025: 7 Tested for Curved Spine Support</title>
+<title>Best Mattress for Scoliosis: 7 Tested for Curved Spine Support</title>
 <meta name="description" content="Scoliosis creates uneven pressure distribution that most mattresses cannot handle. We tested 7 mattresses for spinal support, pressure relief, and side-specific cushioning. Our top pick: Saatva Classic.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-scoliosis.html">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Best Mattress for Scoliosis 2025: 7 Tested for Curved Spine Support">
+<meta property="og:title" content="Best Mattress for Scoliosis: 7 Tested for Curved Spine Support">
 <meta property="og:description" content="Scoliosis shifts pressure unevenly. 7 mattresses ranked for adaptive support, pressure relief on the convex side, and spinal alignment.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-scoliosis.html">
 <meta property="og:type" content="article">
@@ -17,7 +17,7 @@ html = '''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Scoliosis 2025: 7 Tested for Curved Spine Support">
+<meta name="twitter:title" content="Best Mattress for Scoliosis: 7 Tested for Curved Spine Support">
 <meta name="twitter:description" content="Scoliosis needs adaptive support, not uniform firmness. 7 mattresses ranked for asymmetric pressure distribution and spinal support.">
 
 <!-- JSON-LD Structured Data -->
@@ -27,7 +27,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Scoliosis 2025: 7 Tested for Curved Spine Support",
+      "headline": "Best Mattress for Scoliosis: 7 Tested for Curved Spine Support",
       "description": "Scoliosis creates uneven pressure distribution that most mattresses cannot handle. 7 tested for spinal support, pressure relief, and side-specific cushioning.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-scoliosis.html",
       "datePublished": "2025-05-01",
@@ -45,7 +45,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Scoliosis 2025",
+      "name": "Best Mattresses for Scoliosis",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic Luxury Firm", "url": "https://www.amazon.com/s?k=Saatva+Classic+luxury+firm+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Helix Midnight Luxe", "url": "https://www.amazon.com/s?k=Helix+Midnight+Luxe+mattress&tag=sleepwiserevi-20"},
@@ -206,7 +206,7 @@ html = '''<!DOCTYPE html>
 
 <section class="hero">
   <div class="hero-badge">Health Conditions</div>
-  <h1>Best Mattress for Scoliosis 2025: 7 Tested for Curved Spine Support</h1>
+  <h1>Best Mattress for Scoliosis: 7 Tested for Curved Spine Support</h1>
   <p class="sub">Scoliosis creates asymmetric pressure that a one-size-fits-all mattress cannot handle. These 7 were evaluated for adaptive support, pressure distribution, and spinal alignment.</p>
   <div class="hero-meta">
     <span>7 Products Reviewed</span>

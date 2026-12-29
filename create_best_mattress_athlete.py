@@ -6,15 +6,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Athletes 2025 — 7 Picks for Recovery, DOMS &amp; Sleep Performance</title>
-<meta name="description" content="Best mattresses for athletes in 2025. 7 expert picks for muscle recovery, DOMS relief, heat dissipation, and growth hormone sleep optimization. The Stanford sleep data explained.">
+<title>Best Mattress for Athletes — 7 Picks for Recovery, DOMS &amp; Sleep Performance</title>
+<meta name="description" content="Best mattresses for athletes. 7 expert picks for muscle recovery, DOMS relief, heat dissipation, and growth hormone sleep optimization. The Stanford sleep data explained.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-athlete.html">
-<meta property="og:title" content="Best Mattress for Athletes 2025 — 7 Picks for Sleep Recovery">
+<meta property="og:title" content="Best Mattress for Athletes — 7 Picks for Sleep Recovery">
 <meta property="og:description" content="Sleep is where athletes recover. These 7 mattresses optimize pressure relief for DOMS, cooling for high-BMR bodies, and deep NREM for growth hormone release.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-athlete.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Athletes 2025">
+<meta name="twitter:title" content="Best Mattress for Athletes">
 <meta name="twitter:description" content="7 mattress picks for athletic recovery — DOMS pressure relief, cooling, deep sleep optimization, sport-specific body support.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Athletes 2025",
+      "headline": "Best Mattress for Athletes",
       "description": "Expert mattress picks for athletic recovery: DOMS pressure relief, heat dissipation for high-BMR bodies, and deep NREM sleep optimization for growth hormone release.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-athlete.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Athletes 2025",
+      "name": "Best Mattresses for Athletes",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Purple Restore Hybrid Soft — Best Overall for Athletes"},
         {"@type": "ListItem", "position": 2, "name": "Tempur-Pedic TEMPUR-breeze — Best Recovery Cooling + DOMS Relief"},
@@ -148,7 +148,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <body>
 <header>
   <span class="badge">Performance</span>
-  <h1>Best Mattress for Athletes 2025</h1>
+  <h1>Best Mattress for Athletes</h1>
   <p class="subtitle">7 expert picks for sports recovery &mdash; DOMS pressure relief, cooling for high-BMR bodies, and deep NREM sleep for growth hormone release. The Stanford performance data, applied to mattress choice.</p>
   <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 </header>

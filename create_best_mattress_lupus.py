@@ -6,15 +6,15 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Lupus 2025 — 7 Picks for SLE Joint Pain, Fatigue &amp; Flares | SleepWise Reviews</title>
+<title>Best Mattress for Lupus — 7 Picks for SLE Joint Pain, Fatigue &amp; Flares | SleepWise Reviews</title>
 <meta name="description" content="7 mattresses for lupus (SLE) — pressure relief for joint pain, motion isolation for disrupted sleep, and cooling for temperature dysregulation. Flare phase guide included.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-lupus.html">
-<meta property="og:title" content="Best Mattress for Lupus 2025 — 7 Picks for SLE Joint Pain, Fatigue &amp; Flares">
+<meta property="og:title" content="Best Mattress for Lupus — 7 Picks for SLE Joint Pain, Fatigue &amp; Flares">
 <meta property="og:description" content="7 mattresses for lupus — pressure relief, motion isolation, cooling, edge support for fatigue. Includes flare vs remission phase guide.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-lupus.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Lupus 2025 — 7 Picks for SLE">
+<meta name="twitter:title" content="Best Mattress for Lupus — 7 Picks for SLE">
 <meta name="twitter:description" content="7 mattresses for lupus — joint pain, fatigue, flare phase guide, cooling for temperature dysregulation.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Lupus 2025 — 7 Picks for SLE Joint Pain, Fatigue and Flares",
+      "headline": "Best Mattress for Lupus — 7 Picks for SLE Joint Pain, Fatigue and Flares",
       "description": "7 mattresses for lupus (SLE) with flare phase guide, symptom cluster priority table, and sleep position recommendations.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-lupus.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Lupus 2025",
+      "name": "Best Mattresses for Lupus",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Purple Restore Hybrid Soft", "url": "https://www.amazon.com/s?k=Purple+Restore+Hybrid+Soft+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Tempur-Pedic TEMPUR-ProAdapt Soft", "url": "https://www.amazon.com/s?k=Tempur-Pedic+TEMPUR-ProAdapt+Soft+mattress&tag=sleepwiserevi-20"},
@@ -151,7 +151,7 @@ footer a{color:var(--gold);text-decoration:none}
 
 <div class="hero">
   <span class="cat-badge">Health Conditions</span>
-  <h1>Best Mattress for Lupus 2025 &mdash; 7 Picks for SLE Joint Pain, Fatigue &amp; Flares</h1>
+  <h1>Best Mattress for Lupus &mdash; 7 Picks for SLE Joint Pain, Fatigue &amp; Flares</h1>
   <p class="subtitle">Pressure relief for inflamed joints, motion isolation for disrupted sleep, cooling for temperature dysregulation. Flare vs remission phase guide included.</p>
 
   <div class="toc">

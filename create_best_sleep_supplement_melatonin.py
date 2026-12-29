@@ -7,13 +7,13 @@ html = r'''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Best Melatonin Supplements 2025 — Dosage Guide and Top Picks by Use Case</title>
+<title>Best Melatonin Supplements — Dosage Guide and Top Picks by Use Case</title>
 <meta name="description" content="The best melatonin supplements reviewed by dose, form, and use case. Low-dose options, time-release formulas, gummies, and fast-dissolve — matched to your sleep problem.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-sleep-supplement-melatonin.html">
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
-<meta property="og:title" content="Best Melatonin Supplements 2025 — Dosage Guide and Top Picks by Use Case">
+<meta property="og:title" content="Best Melatonin Supplements — Dosage Guide and Top Picks by Use Case">
 <meta property="og:description" content="Low-dose options, time-release formulas, gummies, and fast-dissolve melatonin reviewed. Dosage science and use-case matching included.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-sleep-supplement-melatonin.html">
 <meta property="og:site_name" content="SleepWiseReviews">
@@ -24,7 +24,7 @@ html = r'''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Melatonin Supplements 2025">
+<meta name="twitter:title" content="Best Melatonin Supplements">
 <meta name="twitter:description" content="The complete melatonin guide: which dose actually works, which format fits your use case, and seven supplements reviewed by quality and science.">
 <meta name="twitter:image" content="https://sleepwisereviews.com/assets/images/best-sleep-supplement-melatonin.jpg">
 
@@ -34,7 +34,7 @@ html = r'''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Melatonin Supplements 2025",
+      "headline": "Best Melatonin Supplements",
       "description": "The best melatonin supplements reviewed by dose, form, and use case.",
       "url": "https://sleepwisereviews.com/posts/best-sleep-supplement-melatonin.html",
       "datePublished": "2025-05-25",
@@ -47,12 +47,12 @@ html = r'''<!DOCTYPE html>
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
         {"@type": "ListItem", "position": 2, "name": "Supplements", "item": "https://sleepwisereviews.com/posts/index.html"},
-        {"@type": "ListItem", "position": 3, "name": "Best Melatonin Supplements 2025", "item": "https://sleepwisereviews.com/posts/best-sleep-supplement-melatonin.html"}
+        {"@type": "ListItem", "position": 3, "name": "Best Melatonin Supplements", "item": "https://sleepwisereviews.com/posts/best-sleep-supplement-melatonin.html"}
       ]
     },
     {
       "@type": "ItemList",
-      "name": "Best Melatonin Supplements 2025",
+      "name": "Best Melatonin Supplements",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Natrol Melatonin 5mg Time Release"},
         {"@type": "ListItem", "position": 2, "name": "Life Extension Melatonin 300mcg"},
@@ -183,7 +183,7 @@ tr:hover td{background:rgba(201,168,76,.05)}
 </header>
 
 <div class="hero">
-  <h1>Best <span>Melatonin Supplements</span> 2025</h1>
+  <h1>Best <span>Melatonin Supplements</span></h1>
   <p class="sub">The complete guide to melatonin: which dose actually works, which format fits your use case, and seven supplements reviewed by quality, purity, and real-world effectiveness.</p>
   <div class="meta">
     <span>7 Supplements Reviewed</span>

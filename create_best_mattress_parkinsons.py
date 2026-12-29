@@ -6,15 +6,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Parkinson's Disease 2025 — 7 Picks for Rigidity, RBD &amp; Safe Exit</title>
-<meta name="description" content="Best mattresses for Parkinson's disease 2025. 7 expert picks addressing rigidity, REM sleep behavior disorder, tremor, and safe nighttime exit. Caregiver guide included.">
+<title>Best Mattress for Parkinson's Disease — 7 Picks for Rigidity, RBD &amp; Safe Exit</title>
+<meta name="description" content="Best mattresses for Parkinson's disease. 7 expert picks addressing rigidity, REM sleep behavior disorder, tremor, and safe nighttime exit. Caregiver guide included.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-parkinsons.html">
-<meta property="og:title" content="Best Mattress for Parkinson's Disease 2025 — 7 Picks">
+<meta property="og:title" content="Best Mattress for Parkinson's Disease — 7 Picks">
 <meta property="og:description" content="PD affects turning, REM sleep, and safe exit. These 7 mattresses help with rigidity, RBD protection, and caregiver access.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-parkinsons.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Parkinson's Disease 2025">
+<meta name="twitter:title" content="Best Mattress for Parkinson's Disease">
 <meta name="twitter:description" content="7 mattress picks for PD — rigidity, REM behavior disorder, tremor, safe nighttime exit.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Parkinson's Disease 2025",
+      "headline": "Best Mattress for Parkinson's Disease",
       "description": "Expert picks addressing PD rigidity, REM sleep behavior disorder (RBD), tremor, and safe nighttime exits for patients and caregivers.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-parkinsons.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Parkinson's Disease 2025",
+      "name": "Best Mattresses for Parkinson's Disease",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic Medium-Firm — Best Overall for Parkinson's"},
         {"@type": "ListItem", "position": 2, "name": "WinkBed Medium-Firm — Best for Turning Ease (Rigidity)"},
@@ -149,7 +149,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <body>
 <header>
   <span class="badge">Health Conditions</span>
-  <h1>Best Mattress for Parkinson&rsquo;s Disease 2025</h1>
+  <h1>Best Mattress for Parkinson&rsquo;s Disease</h1>
   <p class="subtitle">7 expert picks for PD rigidity, REM sleep behavior disorder, tremor, and safe nighttime exit &mdash; for patients and caregivers.</p>
   <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 </header>

@@ -3,22 +3,22 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Full Size Mattress 2025 — 7 Top-Rated Full Mattresses Tested</title>
+  <title>Best Full Size Mattress — 7 Top-Rated Full Mattresses Tested</title>
   <meta name="description" content="Full size mattresses reviewed for couples, solo sleepers, and guest rooms. 7 top picks ranked by support, cooling, and value. Saatva, Nectar, Casper, Purple, and more — with trial periods and price comparisons.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-full-size-mattress.html">
-  <meta property="og:title" content="Best Full Size Mattress 2025 — 7 Top-Rated Full Mattresses Tested">
+  <meta property="og:title" content="Best Full Size Mattress — 7 Top-Rated Full Mattresses Tested">
   <meta property="og:description" content="Full size mattresses reviewed for couples, solo sleepers, and guest rooms. 7 top picks ranked by support, cooling, and value.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-full-size-mattress.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="SleepWise Reviews">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Full Size Mattress 2025">
+  <meta name="twitter:title" content="Best Full Size Mattress">
   <meta name="twitter:description" content="7 full size mattresses ranked by support, cooling, and value for every sleeper type.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Best Full Size Mattress 2025 — 7 Top-Rated Full Mattresses Tested",
+    "headline": "Best Full Size Mattress — 7 Top-Rated Full Mattresses Tested",
     "description": "Full size mattresses reviewed for couples, solo sleepers, and guest rooms. 7 top picks ranked by support, cooling, and value.",
     "url": "https://sleepwisereviews.com/posts/best-full-size-mattress.html",
     "datePublished": "2026-05-25",
@@ -42,7 +42,7 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Best Full Size Mattresses 2025",
+    "name": "Best Full Size Mattresses",
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Saatva Classic Full", "url": "https://www.amazon.com/s?k=Saatva+Classic+full+size+mattress&tag=sleepwiserevi-20"},
@@ -176,7 +176,7 @@ html = '''<!DOCTYPE html>
 
 <div class="hero">
   <div class="badge">Mattresses &amp; Bedding</div>
-  <h1>Best Full Size Mattress 2025 — 7 Top-Rated Full Mattresses Tested</h1>
+  <h1>Best Full Size Mattress — 7 Top-Rated Full Mattresses Tested</h1>
   <p class="sub">Full mattresses for solo sleepers, couples, and guest rooms. We ranked 7 top picks by support, pressure relief, cooling, and long-term value — with prices, trial periods, and who each one suits best.</p>
   <div class="meta">
     <span>By SleepWise Reviews</span>

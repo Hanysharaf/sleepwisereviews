@@ -6,15 +6,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Knee Replacement Recovery 2025 — 7 Picks for TKA &amp; PKA</title>
-<meta name="description" content="Best mattresses for knee replacement recovery 2025. 7 expert picks for TKA and PKA recovery: leg elevation, safe bed exit with walker, positioning guide by recovery phase, and DVT prevention.">
+<title>Best Mattress for Knee Replacement Recovery — 7 Picks for TKA &amp; PKA</title>
+<meta name="description" content="Best mattresses for knee replacement recovery. 7 expert picks for TKA and PKA recovery: leg elevation, safe bed exit with walker, positioning guide by recovery phase, and DVT prevention.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-knee-replacement.html">
-<meta property="og:title" content="Best Mattress for Knee Replacement Recovery 2025 — 7 Picks">
+<meta property="og:title" content="Best Mattress for Knee Replacement Recovery — 7 Picks">
 <meta property="og:description" content="Total knee replacement recovery demands specific mattress features: elevation capability, safe walker exit, soft leg cushioning, and motion isolation. These 7 picks address each recovery phase.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-knee-replacement.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Knee Replacement Recovery 2025">
+<meta name="twitter:title" content="Best Mattress for Knee Replacement Recovery">
 <meta name="twitter:description" content="7 mattress picks for knee replacement: elevation, walker exit, recovery phases, DVT positioning guide.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Knee Replacement Recovery 2025",
+      "headline": "Best Mattress for Knee Replacement Recovery",
       "description": "Expert mattress picks for TKA and PKA recovery: leg elevation, safe bed exit with walker, positioning guide by recovery phase, and DVT prevention.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-knee-replacement.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Knee Replacement Recovery 2025",
+      "name": "Best Mattresses for Knee Replacement Recovery",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic Medium-Firm — Best Overall for TKA Recovery"},
         {"@type": "ListItem", "position": 2, "name": "WinkBed Medium — Best Edge Support for Walker Users"},
@@ -150,7 +150,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <body>
 <header>
   <span class="badge">Recovery</span>
-  <h1>Best Mattress for Knee Replacement Recovery 2025</h1>
+  <h1>Best Mattress for Knee Replacement Recovery</h1>
   <p class="subtitle">7 expert picks for TKA and PKA recovery &mdash; leg elevation for swelling, safe walker exit, recovery phase guide, and positioning to prevent flexion contracture.</p>
   <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 </header>

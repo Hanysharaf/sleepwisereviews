@@ -3,13 +3,13 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Arthritis 2025: 7 Tested for Joint Pain Relief</title>
+<title>Best Mattress for Arthritis: 7 Tested for Joint Pain Relief</title>
 <meta name="description" content="Arthritis pain spikes on the wrong mattress. We tested 7 mattresses for joint pressure relief, inflammation support, and ease of movement. Our top pick: Saatva Classic.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-arthritis.html">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Best Mattress for Arthritis 2025: 7 Tested for Joint Pain Relief">
+<meta property="og:title" content="Best Mattress for Arthritis: 7 Tested for Joint Pain Relief">
 <meta property="og:description" content="Arthritis pain spikes on the wrong mattress. 7 tested options ranked for pressure relief, joint support, and ease of movement. Expert picks inside.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-arthritis.html">
 <meta property="og:type" content="article">
@@ -17,7 +17,7 @@ html = '''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Arthritis 2025: 7 Tested for Joint Pain Relief">
+<meta name="twitter:title" content="Best Mattress for Arthritis: 7 Tested for Joint Pain Relief">
 <meta name="twitter:description" content="Arthritis pain worsens on poor surfaces. 7 mattresses ranked for joint pain relief, pressure distribution, and inflammation support.">
 
 <!-- JSON-LD Structured Data -->
@@ -27,7 +27,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Arthritis 2025: 7 Tested for Joint Pain Relief",
+      "headline": "Best Mattress for Arthritis: 7 Tested for Joint Pain Relief",
       "description": "Arthritis pain spikes on the wrong mattress. We tested 7 mattresses for joint pressure relief, inflammation support, and ease of movement.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-arthritis.html",
       "datePublished": "2025-05-01",
@@ -45,7 +45,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Arthritis 2025",
+      "name": "Best Mattresses for Arthritis",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic Luxury Firm", "url": "https://www.amazon.com/s?k=Saatva+Classic+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Tempur-Pedic TEMPUR-ProAdapt Soft", "url": "https://www.amazon.com/s?k=Tempur-Pedic+ProAdapt+Soft+mattress&tag=sleepwiserevi-20"},
@@ -208,7 +208,7 @@ html = '''<!DOCTYPE html>
 
 <section class="hero">
   <div class="hero-badge">Health Conditions</div>
-  <h1>Best Mattress for Arthritis 2025: 7 Tested for Joint Pain Relief</h1>
+  <h1>Best Mattress for Arthritis: 7 Tested for Joint Pain Relief</h1>
   <p class="sub">The wrong mattress turns joint pain into a nightly crisis. These 7 were evaluated on pressure distribution, joint support, and ease of repositioning.</p>
   <div class="hero-meta">
     <span>7 Products Reviewed</span>

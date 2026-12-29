@@ -4,17 +4,17 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Innerspring Mattress 2025: Top 7 Traditional Coil Beds Reviewed</title>
+<title>Best Innerspring Mattress: Top 7 Traditional Coil Beds Reviewed</title>
 <meta name="description" content="Looking for the best innerspring mattress? We reviewed 7 top coil mattresses for support, bounce, and durability. Find the right one for your sleep style and budget.">
-<meta name="keywords" content="best innerspring mattress, top coil mattress, innerspring mattress review, traditional mattress, best spring mattress 2025">
+<meta name="keywords" content="best innerspring mattress, top coil mattress, innerspring mattress review, traditional mattress, best spring mattress">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-innerspring-mattress.html">
-<meta property="og:title" content="Best Innerspring Mattress 2025: Top 7 Traditional Coil Beds Reviewed">
+<meta property="og:title" content="Best Innerspring Mattress: Top 7 Traditional Coil Beds Reviewed">
 <meta property="og:description" content="Looking for the best innerspring mattress? We reviewed 7 top coil mattresses for support, bounce, and durability.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-innerspring-mattress.html">
 <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Innerspring Mattress 2025: Top 7 Traditional Coil Beds Reviewed">
+<meta name="twitter:title" content="Best Innerspring Mattress: Top 7 Traditional Coil Beds Reviewed">
 <meta name="twitter:description" content="We tested 7 innerspring mattresses. Here are the top picks for support, cooling, and traditional bounce.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Innerspring Mattress 2025: Top 7 Traditional Coil Beds Reviewed",
+      "headline": "Best Innerspring Mattress: Top 7 Traditional Coil Beds Reviewed",
       "description": "We reviewed the best innerspring mattresses for support, bounce, cooling, and durability across all sleep styles and budgets.",
       "author": {"@type": "Organization", "name": "SleepWise Reviews"},
       "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Innerspring Mattresses 2025",
+      "name": "Best Innerspring Mattresses",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic"},
         {"@type": "ListItem", "position": 2, "name": "WinkBed"},
@@ -168,8 +168,8 @@ html = """<!DOCTYPE html>
 </header>
 
 <section class="hero">
-  <div class="badge">2025 Expert Review</div>
-  <h1>Best Innerspring Mattress 2025: Top 7 Traditional Coil Beds Reviewed</h1>
+  <div class="badge">Expert Review</div>
+  <h1>Best Innerspring Mattress: Top 7 Traditional Coil Beds Reviewed</h1>
   <p>We tested bounce, support, cooling, and durability across 7 coil mattresses. Here are the ones worth buying.</p>
   <div class="meta">
     <span>7 Mattresses Reviewed</span>

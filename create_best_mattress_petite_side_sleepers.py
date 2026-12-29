@@ -3,17 +3,17 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Mattress for Petite Side Sleepers 2025 — 7 Top Picks Under 130 lbs</title>
+  <title>Best Mattress for Petite Side Sleepers — 7 Top Picks Under 130 lbs</title>
   <meta name="description" content="Petite side sleepers (under 130 lbs) sink too far into most mattresses, losing spinal alignment. 7 mattresses ranked for lighter body pressure relief, shoulder contouring, and proper hip support. Helix, Nectar, Casper tested.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-petite-side-sleepers.html">
-  <meta property="og:title" content="Best Mattress for Petite Side Sleepers 2025 — 7 Top Picks Under 130 lbs">
+  <meta property="og:title" content="Best Mattress for Petite Side Sleepers — 7 Top Picks Under 130 lbs">
   <meta property="og:description" content="Petite side sleepers (under 130 lbs) sink too far into most mattresses, losing spinal alignment. 7 mattresses ranked for lighter body pressure relief, shoulder contouring, and hip support.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-petite-side-sleepers.html">
   <meta property="og:site_name" content="SleepWise Reviews">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Mattress for Petite Side Sleepers 2025 — 7 Top Picks Under 130 lbs">
+  <meta name="twitter:title" content="Best Mattress for Petite Side Sleepers — 7 Top Picks Under 130 lbs">
   <meta name="twitter:description" content="Petite side sleepers (under 130 lbs) sink too far into most mattresses, losing spinal alignment. 7 mattresses ranked for lighter body pressure relief, shoulder contouring, and hip support.">
   <script type="application/ld+json">
   {
@@ -21,7 +21,7 @@ html = '''<!DOCTYPE html>
     "@graph": [
       {
         "@type": "Article",
-        "headline": "Best Mattress for Petite Side Sleepers 2025 — 7 Top Picks Under 130 lbs",
+        "headline": "Best Mattress for Petite Side Sleepers — 7 Top Picks Under 130 lbs",
         "description": "Petite side sleepers (under 130 lbs) sink too far into most mattresses, losing spinal alignment. 7 mattresses ranked for lighter body pressure relief, shoulder contouring, and proper hip support.",
         "author": {"@type": "Organization", "name": "SleepWise Reviews"},
         "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -34,12 +34,12 @@ html = '''<!DOCTYPE html>
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com/"},
           {"@type": "ListItem", "position": 2, "name": "All Articles", "item": "https://sleepwisereviews.com/posts/"},
-          {"@type": "ListItem", "position": 3, "name": "Best Mattress for Petite Side Sleepers 2025", "item": "https://sleepwisereviews.com/posts/best-mattress-petite-side-sleepers.html"}
+          {"@type": "ListItem", "position": 3, "name": "Best Mattress for Petite Side Sleepers", "item": "https://sleepwisereviews.com/posts/best-mattress-petite-side-sleepers.html"}
         ]
       },
       {
         "@type": "ItemList",
-        "name": "Best Mattresses for Petite Side Sleepers 2025",
+        "name": "Best Mattresses for Petite Side Sleepers",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Helix Midnight"},
           {"@type": "ListItem", "position": 2, "name": "Nectar Premier Memory Foam"},
@@ -168,7 +168,7 @@ html = '''<!DOCTYPE html>
 
 <div class="hero">
   <div class="badge">Mattresses &amp; Bedding</div>
-  <h1>Best Mattress for Petite Side Sleepers 2025 — 7 Top Picks Under 130 lbs</h1>
+  <h1>Best Mattress for Petite Side Sleepers — 7 Top Picks Under 130 lbs</h1>
   <p>Most mattresses are designed for average weight. If you weigh under 130 lbs and sleep on your side, the same mattress will feel firmer and give less pressure relief at your shoulder and hip. These 7 picks are calibrated for lighter bodies.</p>
   <div class="hero-meta">
     <span>&#9733; 7 Products Reviewed</span>

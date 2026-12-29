@@ -10,14 +10,14 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Wrist Fracture Recovery (2025): 7 Picks for Cast &amp; Splint Sleep</title>
+<title>Best Mattress for Wrist Fracture Recovery: 7 Picks for Cast &amp; Splint Sleep</title>
 <meta name="description" content="Best mattresses for wrist fracture recovery: cast and splint accommodation, forearm elevation for edema, CRPS risk reduction, and a 6-12 week healing timeline guide. 7 expert picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-wrist-fracture-recovery.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Mattress for Wrist Fracture Recovery (2025)",
+  "headline": "Best Mattress for Wrist Fracture Recovery",
   "description": "7 mattress picks for wrist fracture recovery addressing cast and splint accommodation on mattress surfaces, forearm elevation for edema reduction, CRPS risk, and a 6-12 week healing timeline.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -157,7 +157,7 @@ nav.breadcrumb span{color:var(--gold)}
 <nav class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">All Posts</a> &rsaquo; <span>Best Mattress for Wrist Fracture Recovery</span></nav>
 
 <span class="cat-badge" style="background:#dc2626">Health</span>
-<h1>Best Mattress for Wrist Fracture Recovery (2025): 7 Picks for Cast &amp; Splint Sleep</h1>
+<h1>Best Mattress for Wrist Fracture Recovery: 7 Picks for Cast &amp; Splint Sleep</h1>
 <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks &bull; Wrist fracture recovery</p>
 
 <p class="intro">A wrist fracture changes every hour of your night. The cast is rigid and abrasive on soft surfaces. The fractured forearm needs to stay elevated to control edema &mdash; but most mattresses are flat, and most pillows collapse within an hour. The two most common fracture patterns &mdash; Colles (dorsal displacement, falling on an outstretched hand) and Smith (volar displacement, falling on a flexed wrist) &mdash; each have a position of comfort during sleep that must be respected: the fractured wrist cannot be pushed into hyperextension or hyperflexion by the mattress surface, a pillow edge, or body weight during overnight rolling. And underpinning all of this is a real medical risk that sets wrist fractures apart from most orthopedic injuries: Complex Regional Pain Syndrome (CRPS), which is seeded in the weeks immediately following fracture by inadequate edema control and sympathetic system dysregulation during sleep. These 7 picks address the specific biomechanics of wrist fracture sleep: cast-surface accommodation, forearm elevation architecture, position stability to prevent harmful wrist angles, and a recovery strategy across the 6-12 week healing arc. <strong>Note:</strong> this guide is specific to wrist bone fractures with cast or splint immobilization. For wrist tendon pain without fracture, see our <a href="best-mattress-carpal-tunnel-syndrome.html">carpal tunnel syndrome guide</a>. For post-surgical shoulder or arm recovery, see our <a href="best-mattress-shoulder-pain.html">shoulder pain guide</a>.</p>

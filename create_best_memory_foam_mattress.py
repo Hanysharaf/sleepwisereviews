@@ -3,23 +3,23 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Memory Foam Mattress 2025: 7 Top Picks Tested for Pressure Relief | SleepWise Reviews</title>
-  <meta name="description" content="We tested 7 memory foam mattresses for 2025. Casper, Nectar, Tempur, Purple compared by pressure relief, temperature, and motion isolation. Top picks for every budget.">
+  <title>Best Memory Foam Mattress: 7 Top Picks Tested for Pressure Relief | SleepWise Reviews</title>
+  <meta name="description" content="We tested 7 memory foam mattresses. Casper, Nectar, Tempur, Purple compared by pressure relief, temperature, and motion isolation. Top picks for every budget.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-memory-foam-mattress.html">
-  <meta property="og:title" content="Best Memory Foam Mattress 2025: 7 Top Picks Tested for Pressure Relief">
-  <meta property="og:description" content="We tested 7 memory foam mattresses for 2025. Casper, Nectar, Tempur, Purple compared by pressure relief, temperature, and motion isolation.">
+  <meta property="og:title" content="Best Memory Foam Mattress: 7 Top Picks Tested for Pressure Relief">
+  <meta property="og:description" content="We tested 7 memory foam mattresses. Casper, Nectar, Tempur, Purple compared by pressure relief, temperature, and motion isolation.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-memory-foam-mattress.html">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Memory Foam Mattress 2025: 7 Top Picks Tested for Pressure Relief">
-  <meta name="twitter:description" content="We tested 7 memory foam mattresses for 2025. Casper, Nectar, Tempur, Purple compared by pressure relief, temperature, and motion isolation.">
+  <meta name="twitter:title" content="Best Memory Foam Mattress: 7 Top Picks Tested for Pressure Relief">
+  <meta name="twitter:description" content="We tested 7 memory foam mattresses. Casper, Nectar, Tempur, Purple compared by pressure relief, temperature, and motion isolation.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Best Memory Foam Mattress 2025: 7 Top Picks Tested for Pressure Relief",
-    "description": "We tested 7 memory foam mattresses for 2025. Casper, Nectar, Tempur, Purple compared by pressure relief, temperature, and motion isolation. Top picks for every budget.",
+    "headline": "Best Memory Foam Mattress: 7 Top Picks Tested for Pressure Relief",
+    "description": "We tested 7 memory foam mattresses. Casper, Nectar, Tempur, Purple compared by pressure relief, temperature, and motion isolation. Top picks for every budget.",
     "url": "https://sleepwisereviews.com/posts/best-memory-foam-mattress.html",
     "datePublished": "2025-05-25",
     "dateModified": "2025-05-25",
@@ -34,7 +34,7 @@ html = '''<!DOCTYPE html>
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
       {"@type": "ListItem", "position": 2, "name": "Mattresses and Bedding", "item": "https://sleepwisereviews.com/posts/index.html#mattresses"},
-      {"@type": "ListItem", "position": 3, "name": "Best Memory Foam Mattress 2025", "item": "https://sleepwisereviews.com/posts/best-memory-foam-mattress.html"}
+      {"@type": "ListItem", "position": 3, "name": "Best Memory Foam Mattress", "item": "https://sleepwisereviews.com/posts/best-memory-foam-mattress.html"}
     ]
   }
   </script>
@@ -42,7 +42,7 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Best Memory Foam Mattresses 2025",
+    "name": "Best Memory Foam Mattresses",
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Tempur-Pedic TEMPUR-Adapt"},
@@ -170,12 +170,12 @@ html = '''<!DOCTYPE html>
 <div class="breadcrumb">
   <a href="https://sleepwisereviews.com">Home</a> &rsaquo;
   <a href="https://sleepwisereviews.com/posts/index.html">Reviews</a> &rsaquo;
-  Best Memory Foam Mattress 2025
+  Best Memory Foam Mattress
 </div>
 
 <div class="hero">
   <div class="badge">Mattress Materials</div>
-  <h1>Best Memory Foam Mattress 2025: 7 Top Picks Tested for Pressure Relief</h1>
+  <h1>Best Memory Foam Mattress: 7 Top Picks Tested for Pressure Relief</h1>
   <p class="subtitle">Casper, Nectar, Tempur, Purple -- we rank 7 memory foam mattresses by pressure relief, sleep temperature, motion isolation, and value.</p>
   <div class="meta">
     <span>Updated May 2025</span>
@@ -529,7 +529,7 @@ html = '''<!DOCTYPE html>
 
   <h2>Related Guides</h2>
   <p>
-    <a href="https://sleepwisereviews.com/posts/best-latex-mattress.html" style="color:var(--gold);">Best Latex Mattress 2025</a> &nbsp;|&nbsp;
+    <a href="https://sleepwisereviews.com/posts/best-latex-mattress.html" style="color:var(--gold);">Best Latex Mattress: Natural Comfort &amp; Durability</a> &nbsp;|&nbsp;
     <a href="https://sleepwisereviews.com/posts/best-mattress-back-sleepers.html" style="color:var(--gold);">Best Mattress for Back Sleepers</a> &nbsp;|&nbsp;
     <a href="https://sleepwisereviews.com/posts/best-mattress-under-1000.html" style="color:var(--gold);">Best Mattress Under $1,000</a>
   </p>

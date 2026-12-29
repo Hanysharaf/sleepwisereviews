@@ -6,15 +6,15 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Multiple Sclerosis 2025 &mdash; 7 Picks for MS Spasticity, Heat Sensitivity &amp; Fatigue | SleepWise Reviews</title>
+<title>Best Mattress for Multiple Sclerosis &mdash; 7 Picks for MS Spasticity, Heat Sensitivity &amp; Fatigue | SleepWise Reviews</title>
 <meta name="description" content="7 mattresses for multiple sclerosis (MS) -- cooling for Uhthoff's phenomenon, pressure relief for spasticity, edge support for mobility. MS symptom guide included.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-multiple-sclerosis.html">
-<meta property="og:title" content="Best Mattress for Multiple Sclerosis 2025 &mdash; 7 Picks for MS Spasticity, Heat Sensitivity &amp; Fatigue">
+<meta property="og:title" content="Best Mattress for Multiple Sclerosis &mdash; 7 Picks for MS Spasticity, Heat Sensitivity &amp; Fatigue">
 <meta property="og:description" content="7 mattresses for MS -- cooling for Uhthoff's phenomenon, spasticity relief, edge support for mobility limitations. Heat sensitivity guide included.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-multiple-sclerosis.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Multiple Sclerosis 2025 -- 7 Picks for MS">
+<meta name="twitter:title" content="Best Mattress for Multiple Sclerosis -- 7 Picks for MS">
 <meta name="twitter:description" content="7 mattresses for MS -- cooling for Uhthoff's, spasticity relief, edge support. Heat sensitivity guide inside.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Multiple Sclerosis 2025 -- 7 Picks for MS Spasticity, Heat Sensitivity and Fatigue",
+      "headline": "Best Mattress for Multiple Sclerosis -- 7 Picks for MS Spasticity, Heat Sensitivity and Fatigue",
       "description": "7 mattresses for multiple sclerosis with Uhthoff's phenomenon cooling guide, spasticity surface recommendations, and mobility-stage table.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-multiple-sclerosis.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Multiple Sclerosis 2025",
+      "name": "Best Mattresses for Multiple Sclerosis",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Purple Restore Hybrid Soft", "url": "https://www.amazon.com/s?k=Purple+Restore+Hybrid+Soft+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Saatva Classic Plush Soft", "url": "https://www.amazon.com/s?k=Saatva+Classic+Plush+Soft+mattress&tag=sleepwiserevi-20"},
@@ -151,7 +151,7 @@ footer a{color:var(--gold);text-decoration:none}
 
 <div class="hero">
   <span class="cat-badge">Health Conditions</span>
-  <h1>Best Mattress for Multiple Sclerosis 2025 &mdash; 7 Picks for MS Spasticity, Heat Sensitivity &amp; Fatigue</h1>
+  <h1>Best Mattress for Multiple Sclerosis &mdash; 7 Picks for MS Spasticity, Heat Sensitivity &amp; Fatigue</h1>
   <p class="subtitle">Cooling to prevent Uhthoff&rsquo;s phenomenon, pressure relief for spasticity, edge support for mobility limitations. MS symptom guide and heat sensitivity table included.</p>
 
   <div class="toc">

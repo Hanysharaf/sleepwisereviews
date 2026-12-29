@@ -363,7 +363,7 @@ html = f"""<!DOCTYPE html>
 <ul class="related-links">
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
-<li><a href="/posts/best-mattress-topper.html">Best Mattress Topper 2025: 7 Picks to Fix Your Mattress Without Replacing It</a></li>
+<li><a href="/posts/best-mattress-topper.html">Best Mattress Topper: 7 Picks to Fix Your Mattress</a></li>
 <li><a href="/posts/best-mattress-multiple-chemical-sensitivity.html">Best Mattress for Multiple Chemical Sensitivity (2026): 7 VOC-Free Picks</a></li>
 <li><a href="/posts/best-mattress-burning-mouth-syndrome.html">Best Mattress for Burning Mouth Syndrome</a></li>
 </ul>

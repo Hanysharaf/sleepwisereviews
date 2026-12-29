@@ -3,22 +3,22 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Cooling Mattress for Hot Sleepers 2025 — 7 Mattresses That Stay Cool All Night</title>
+  <title>Best Cooling Mattress for Hot Sleepers — 7 Mattresses That Stay Cool All Night</title>
   <meta name="description" content="Hot sleepers tested 7 cooling mattresses ranked by temperature regulation, gel infusions, airflow, and phase change materials. Purple, Casper, Saatva, Bear, and Helix cooling options compared — with night-sweat performance data.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-cooling-mattress-hot-sleepers.html">
-  <meta property="og:title" content="Best Cooling Mattress for Hot Sleepers 2025 — 7 Options Tested">
+  <meta property="og:title" content="Best Cooling Mattress for Hot Sleepers — 7 Options Tested">
   <meta property="og:description" content="7 cooling mattresses ranked by temperature regulation and night-sweat performance. Purple, Casper, Bear, Saatva tested.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-cooling-mattress-hot-sleepers.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="SleepWise Reviews">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Cooling Mattress for Hot Sleepers 2025">
+  <meta name="twitter:title" content="Best Cooling Mattress for Hot Sleepers">
   <meta name="twitter:description" content="7 mattresses tested for temperature regulation, airflow, and night-sweat performance.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Best Cooling Mattress for Hot Sleepers 2025 — 7 Mattresses That Stay Cool All Night",
+    "headline": "Best Cooling Mattress for Hot Sleepers — 7 Mattresses That Stay Cool All Night",
     "description": "Hot sleepers tested 7 cooling mattresses ranked by temperature regulation, gel infusions, airflow, and phase change materials.",
     "url": "https://sleepwisereviews.com/posts/best-cooling-mattress-hot-sleepers.html",
     "datePublished": "2026-05-25",
@@ -42,7 +42,7 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Best Cooling Mattresses for Hot Sleepers 2025",
+    "name": "Best Cooling Mattresses for Hot Sleepers",
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Purple Restore Hybrid", "url": "https://www.amazon.com/s?k=Purple+Restore+Hybrid+cooling+mattress&tag=sleepwiserevi-20"},
@@ -180,7 +180,7 @@ html = '''<!DOCTYPE html>
 
 <div class="hero">
   <div class="badge">Mattresses &amp; Bedding</div>
-  <h1>Best Cooling Mattress for Hot Sleepers 2025 — 7 Mattresses That Stay Cool All Night</h1>
+  <h1>Best Cooling Mattress for Hot Sleepers — 7 Mattresses That Stay Cool All Night</h1>
   <p class="sub">Waking up sweating ruins sleep quality as severely as insomnia. We tested 7 mattresses specifically for temperature regulation — ranking by airflow technology, gel infusions, phase change materials, and real overnight performance data.</p>
   <div class="meta">
     <span>By SleepWise Reviews</span>

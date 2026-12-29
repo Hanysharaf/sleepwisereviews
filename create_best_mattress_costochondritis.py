@@ -4,14 +4,14 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Costochondritis (2025): 7 Picks for Chest Wall Inflammation &amp; Rib Pain Sleep</title>
+<title>Best Mattress for Costochondritis (2026): 7 Picks for Chest Wall Inflammation &amp; Rib Pain Sleep</title>
 <meta name="description" content="Best mattresses for costochondritis: chest wall inflammation, rib cage pressure during sleep, anxiety overlap, COVID-sequelae costochondritis, and positioning for chest pain relief. 7 expert picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-costochondritis.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Mattress for Costochondritis (2025)",
+  "headline": "Best Mattress for Costochondritis (2026)",
   "description": "7 mattress picks for costochondritis addressing chest wall inflammation, rib cage pressure during sleep, anxiety overlap, COVID-sequelae, and positioning for chest pain relief.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -132,7 +132,7 @@ nav.breadcrumb span{color:var(--gold)}
 <div class="container">
 <nav class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">All Posts</a> &rsaquo; <span>Best Mattress for Costochondritis</span></nav>
 
-<h1>Best Mattress for Costochondritis (2025): 7 Picks for Chest Wall Inflammation &amp; Rib Pain Sleep</h1>
+<h1>Best Mattress for Costochondritis (2026): 7 Picks for Chest Wall Inflammation &amp; Rib Pain Sleep</h1>
 <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 
 <p class="intro">Costochondritis &mdash; inflammation of the cartilage connecting the ribs to the sternum &mdash; creates a sleep challenge that most mattress guides ignore entirely: the side sleeping position that most people prefer concentrates body weight directly on the lateral rib cage and compressed costochondral junctions, amplifying the exact pain that costochondritis patients most need to avoid. Back sleeping with slight head elevation decompresses the chest wall but requires a mattress that supports thoracic spinal neutrality without allowing the thorax to sag. Post-COVID costochondritis, anxiety-mediated chest tension, and fibromyalgia-costochondritis overlap add further complexity. These 7 picks address the specific chest wall biomechanics of costochondritis sleep.</p>
@@ -273,7 +273,7 @@ nav.breadcrumb span{color:var(--gold)}
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
 <li><a href="/posts/best-mattress-post-mastectomy.html">Best Mattress for Post-Mastectomy Recovery (2026): 7 Picks for Chest Wall &amp; Reconstruction Sleep</a></li>
-<li><a href="/posts/best-mattress-scoliosis.html">Best Mattress for Scoliosis 2025: 7 Reviewed for Curved Spine Support</a></li>
+<li><a href="/posts/best-mattress-scoliosis.html">Best Mattress for Scoliosis: Curved Spine Support</a></li>
 <li><a href="/posts/best-mattress-iliotibial-band-syndrome.html">Best Mattress for IT Band Syndrome 2026: 7 Picks to Relieve Lateral Knee Pain</a></li>
 </ul>
 

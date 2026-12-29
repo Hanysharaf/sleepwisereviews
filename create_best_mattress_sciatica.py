@@ -6,15 +6,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Sciatica 2025 — 7 Picks for L4-L5-S1 Nerve Pain Relief</title>
-<meta name="description" content="Best mattresses for sciatica 2025. 7 expert picks for L4-L5-S1 nerve root compression, piriformis syndrome, and radiating leg pain. Sleeping position guide and what to avoid.">
+<title>Best Mattress for Sciatica — 7 Picks for L4-L5-S1 Nerve Pain Relief</title>
+<meta name="description" content="Best mattresses for sciatica. 7 expert picks for L4-L5-S1 nerve root compression, piriformis syndrome, and radiating leg pain. Sleeping position guide and what to avoid.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-sciatica.html">
-<meta property="og:title" content="Best Mattress for Sciatica 2025 — 7 Picks for Nerve Pain Relief">
+<meta property="og:title" content="Best Mattress for Sciatica — 7 Picks for Nerve Pain Relief">
 <meta property="og:description" content="Sciatica is nerve pain, not muscle pain. These 7 mattresses address L4-L5-S1 compression, piriformis entrapment, and radiating leg pain with targeted support and spinal decompression.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-sciatica.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Sciatica 2025">
+<meta name="twitter:title" content="Best Mattress for Sciatica">
 <meta name="twitter:description" content="7 mattress picks for sciatica — nerve decompression, piriformis relief, L4-L5-S1 support, sleeping position guide.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Sciatica 2025",
+      "headline": "Best Mattress for Sciatica",
       "description": "Expert mattress picks for sciatica: L4-L5-S1 nerve root compression, piriformis entrapment, and radiating leg pain. Sleeping position guide and what to avoid.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-sciatica.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Sciatica 2025",
+      "name": "Best Mattresses for Sciatica",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic Plush Soft — Best Overall for Sciatica"},
         {"@type": "ListItem", "position": 2, "name": "Casper Wave Hybrid — Best Zoned Spinal Decompression"},
@@ -150,7 +150,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <body>
 <header>
   <span class="badge">Health Conditions</span>
-  <h1>Best Mattress for Sciatica 2025</h1>
+  <h1>Best Mattress for Sciatica</h1>
   <p class="subtitle">7 expert picks for L4-L5-S1 nerve root compression and piriformis syndrome &mdash; spinal decompression positioning, hip pressure relief, and a complete sleeping position guide.</p>
   <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 </header>

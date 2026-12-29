@@ -398,7 +398,7 @@ footer a{{color:var(--muted)}}
   </div>
 </div>
 <ul class="related-links">
-<li><a href="/posts/best-mattress-ehlers-danlos.html">Best Mattress for Ehlers-Danlos Syndrome 2025 &mdash; 7 Picks for hEDS Joint Instability &amp; Hypermobility</a></li>
+<li><a href="/posts/best-mattress-ehlers-danlos.html">Best Mattress for Ehlers-Danlos Syndrome: 7 Picks</a></li>
 </ul>
 
 <footer>
