@@ -59,7 +59,7 @@ HTML = r"""<!DOCTYPE html>
   },
   "url": "https://sleepwisereviews.com/posts/best-hotel-pillow.html",
   "datePublished": "2026-05-25",
-  "dateModified": "2026-05-25",
+  "dateModified": "2026-12-29",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://sleepwisereviews.com/posts/best-hotel-pillow.html"
@@ -118,7 +118,7 @@ HTML = r"""<!DOCTYPE html>
         "name": "How often should you replace your pillow?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Follow the care and replacement guidance on the label. A simple test is to fold the pillow in half: if it does not spring back, it may be worn out. We could not find a source for fixed replacement intervals."
+          "text": "Follow the care and replacement guidance on the label. A simple test is to fold the pillow in half: if it does not spring back, it may be worn out. Sleep Foundation says most experts recommend replacing pillows every 1 to 2 years."
         }
       },
       {
@@ -314,7 +314,7 @@ HTML = r"""<!DOCTYPE html>
       <div class="rank">#5 &mdash; Best Down Alternative Hotel Pillow</div>
       <h3>Parachute Down Alternative Pillow</h3>
       <div class="price">~$79 (Standard/Queen) | Soft / Medium / Firm</div>
-      <p>Parachute's down alternative is a non-down option. The microfiber fill uses a cluster-fiber construction. The 300 thread count percale shell is OEKO-TEX certified. Available in three loft options, letting you dial in the support level without any feathers or down concerns.</p>
+      <p>Parachute's down alternative is a non-down option. The microfiber fill uses a cluster-fiber construction. The shell is OEKO-TEX certified. Available in three loft options, letting you dial in the support level without any feathers or down concerns.</p>
       <div class="pros-cons">
         <div class="pros"><ul>
           <li>Non-down option</li>
@@ -385,7 +385,7 @@ HTML = r"""<!DOCTYPE html>
     </div>
     <div class="faq-item">
       <h3>How often should you replace your pillow?</h3>
-      <p>Follow the care and replacement guidance on the label. A simple test is to fold the pillow in half: if it does not spring back, it may be worn out. We could not find a source for fixed replacement intervals.</p>
+      <p>Follow the care and replacement guidance on the label. A simple test is to fold the pillow in half: if it does not spring back, it may be worn out. Sleep Foundation says most experts recommend replacing pillows every 1 to 2 years.</p>
     </div>
     <div class="faq-item">
       <h3>What thread count do hotel pillowcases use?</h3>
@@ -403,7 +403,7 @@ HTML = r"""<!DOCTYPE html>
       </ul>
     </div>
   </main>
-<section class="faq-item" style="max-width:820px;margin:2rem auto;padding:0 1.25rem;"><h2 style="font-size:1.05rem;">Sources</h2><ul><li><a href="https://www.standardtextile.com/" target="_blank" rel="noopener">Standard Textile website</a> - lists pillows among its bedding products and has a hospitality and hotels section. Its home page does not name Marriott, Sheraton or Westin.</li></ul><p style="font-size:.85rem;">We did not find sources we could read on which hotels use which pillows, thread count or replacement intervals, so those claims were removed. The fill power guide is a general guide that we have not sourced.</p></section>
+<section class="faq-item" style="max-width:820px;margin:2rem auto;padding:0 1.25rem;"><h2 style="font-size:1.05rem;">Sources</h2><ul><li><a href="https://www.standardtextile.com/" target="_blank" rel="noopener">Standard Textile website</a> - lists pillows among its bedding products and has a hospitality and hotels section. Its home page does not name Marriott, Sheraton or Westin.</li><li><a href="https://www.sleepfoundation.org/best-pillows/how-often-should-you-replace-your-pillows" target="_blank" rel="noopener">Sleep Foundation: how often should you replace your pillows?</a> - says most experts recommend replacing pillows every 1 to 2 years, and gives the fold test for down and feather pillows.</li></ul><p style="font-size:.85rem;">We did not find sources we could read on which hotels use which pillows or on thread count, so those claims were removed. The fill power guide is a general guide that we have not sourced.</p></section>
   <footer>
     <p>&copy; 2025&ndash;2026 <a href="../">SleepWise Reviews</a> &middot; Evidence-based sleep guidance</p>
     <p class="ig-follow-cta">Follow us on Instagram <a href="https://www.instagram.com/sleepwise.reviews" target="_blank" rel="noopener noreferrer">@sleepwise.reviews</a></p>
