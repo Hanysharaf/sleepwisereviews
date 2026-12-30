@@ -15,7 +15,7 @@ html = '''<!DOCTYPE html>
 <meta property="og:site_name" content="SleepWise Reviews">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Best Pillows for Side Sleepers with Shoulder Pain 2026">
-<meta name="twitter:description" content="Expert-ranked pillows for shoulder pain in side sleepers -- correct loft, pressure relief, and alignment-focused designs.">
+<meta name="twitter:description" content="Pillows for shoulder pain in side sleepers -- correct loft, pressure relief, and alignment-focused designs.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -164,29 +164,29 @@ footer a{color:var(--muted)}
 
 <div class="hero">
   <h1>Best Pillows for <span>Side Sleepers with Shoulder Pain</span> (2026)</h1>
-  <p>A pillow that&rsquo;s wrong for your shoulder width holds you in sustained torque all night. These seven pillows are ranked specifically for side-sleeper shoulder pain relief.</p>
+  <p>A pillow that&rsquo;s wrong for your shoulder width holds you in sustained torque all night. Treat these seven pillows as comfort choices, not treatments.</p>
   <div class="hero-meta">
     <span>&#128338; Updated May 2026</span>
-    <span>&#127981; 7 pillows tested</span>
+    <span>&#127981; 7 pillows listed</span>
     <span>&#9733; Shoulder pain focus</span>
   </div>
 </div>
 
 <div class="container">
   <div class="affiliate-disclosure">
-    <strong>Affiliate disclosure:</strong> SleepWise Reviews earns a commission on qualifying purchases at no extra cost to you. Our editorial picks are based on testing and research, not advertiser relationships. This guide does not substitute medical advice.
+    <strong>Affiliate disclosure:</strong> SleepWise Reviews earns a commission on qualifying purchases at no extra cost to you. Our editorial picks are not paid for by brands. Specifications are listed only where we could confirm them on the maker's page. This guide does not substitute medical advice.
   </div>
 
   <div class="toc">
     <h2>Quick Navigation</h2>
     <ol>
-      <li><a href="#eli-elm">Eli &amp; Elm Side Sleeper &mdash; Best Overall (Shoulder Cutout)</a></li>
-      <li><a href="#coop">Coop Home Goods Original &mdash; Best Adjustable</a></li>
-      <li><a href="#epabo">EPABO Contour Foam &mdash; Best Ergonomic Contour</a></li>
-      <li><a href="#purple">Purple Harmony &mdash; Best Pressure Relief</a></li>
-      <li><a href="#tempurpedic">Tempur-Pedic TEMPUR-Cloud &mdash; Best Memory Foam</a></li>
-      <li><a href="#uttu">UTTU Sandwich &mdash; Best Adjustable Height</a></li>
-      <li><a href="#budget">Amazon Basics Contour &mdash; Best Budget</a></li>
+      <li><a href="#eli-elm">Eli &amp; Elm Side Sleeper &mdash; Shoulder Cutout</a></li>
+      <li><a href="#coop">Coop Home Goods Original &mdash; Adjustable Fill</a></li>
+      <li><a href="#epabo">EPABO Contour Foam &mdash; Contoured Foam</a></li>
+      <li><a href="#purple">Purple Harmony &mdash; Grid and Latex</a></li>
+      <li><a href="#tempurpedic">Tempur-Pedic TEMPUR-Cloud &mdash; Memory Foam</a></li>
+      <li><a href="#uttu">UTTU Sandwich &mdash; Sandwich Design</a></li>
+      <li><a href="#budget">Amazon Basics Contour</a></li>
       <li><a href="#science">Why Shoulder Pain Happens at Night</a></li>
       <li><a href="#buying-guide">Buying Guide: Loft, Firmness &amp; Design</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -195,16 +195,11 @@ footer a{color:var(--muted)}
 
   <!-- Product 1 -->
   <div class="product-card" id="eli-elm">
-    <div class="rank-badge">#1 Best Overall</div>
+    <div class="rank-badge">Shoulder Cutout</div>
     <div class="product-header">
       <div class="product-title">
         <h3>Eli &amp; Elm Side Sleeper Pillow</h3>
-        <div class="verdict">Best Overall &mdash; U-shaped shoulder cutout eliminates joint compression</div>
-      </div>
-      <div class="rating-box">
-        <div class="score">9.5</div>
-        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <div class="label">Expert Score</div>
+        <div class="verdict">U-shaped shoulder cutout</div>
       </div>
     </div>
     <div class="spec-chips">
@@ -241,16 +236,11 @@ footer a{color:var(--muted)}
 
   <!-- Product 2 -->
   <div class="product-card" id="coop">
-    <div class="rank-badge">#2 Best Adjustable</div>
+    <div class="rank-badge">Adjustable Fill</div>
     <div class="product-header">
       <div class="product-title">
         <h3>Coop Home Goods Original Adjustable Pillow</h3>
-        <div class="verdict">Best Adjustable &mdash; Remove or add fill until loft matches your shoulder width exactly</div>
-      </div>
-      <div class="rating-box">
-        <div class="score">9.1</div>
-        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <div class="label">Expert Score</div>
+        <div class="verdict">Adjustable Fill &mdash; Remove or add fill to change the loft</div>
       </div>
     </div>
     <div class="spec-chips">
@@ -286,16 +276,11 @@ footer a{color:var(--muted)}
 
   <!-- Product 3 -->
   <div class="product-card" id="epabo">
-    <div class="rank-badge">#3 Best Ergonomic Contour</div>
+    <div class="rank-badge">Contoured Foam</div>
     <div class="product-header">
       <div class="product-title">
         <h3>EPABO Contour Memory Foam Pillow</h3>
-        <div class="verdict">Best Ergonomic Contour &mdash; Cervical wave design cradles head and neck for side sleepers</div>
-      </div>
-      <div class="rating-box">
-        <div class="score">8.8</div>
-        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
-        <div class="label">Expert Score</div>
+        <div class="verdict">Contoured Foam &mdash; Contoured memory foam shape</div>
       </div>
     </div>
     <div class="spec-chips">
@@ -331,16 +316,11 @@ footer a{color:var(--muted)}
 
   <!-- Product 4 -->
   <div class="product-card" id="purple">
-    <div class="rank-badge">#4 Best Pressure Relief</div>
+    <div class="rank-badge">Grid and Latex</div>
     <div class="product-header">
       <div class="product-title">
         <h3>Purple Harmony Pillow</h3>
-        <div class="verdict">Best Pressure Relief &mdash; Grid technology distributes head weight without pressure points</div>
-      </div>
-      <div class="rating-box">
-        <div class="score">8.5</div>
-        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
-        <div class="label">Expert Score</div>
+        <div class="verdict">Grid layer over latex</div>
       </div>
     </div>
     <div class="spec-chips">
@@ -376,16 +356,11 @@ footer a{color:var(--muted)}
 
   <!-- Product 5 -->
   <div class="product-card" id="tempurpedic">
-    <div class="rank-badge">#5 Best Memory Foam</div>
+    <div class="rank-badge">Memory Foam</div>
     <div class="product-header">
       <div class="product-title">
         <h3>Tempur-Pedic TEMPUR-Cloud Pillow</h3>
-        <div class="verdict">Best Memory Foam &mdash; TEMPUR material conforms precisely to neck and head contour</div>
-      </div>
-      <div class="rating-box">
-        <div class="score">8.2</div>
-        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
-        <div class="label">Expert Score</div>
+        <div class="verdict">Memory Foam &mdash; TEMPUR material shapes to the neck and head</div>
       </div>
     </div>
     <div class="spec-chips">
@@ -420,16 +395,11 @@ footer a{color:var(--muted)}
 
   <!-- Product 6 -->
   <div class="product-card" id="uttu">
-    <div class="rank-badge">#6 Best Adjustable Height</div>
+    <div class="rank-badge">Sandwich Design</div>
     <div class="product-header">
       <div class="product-title">
         <h3>UTTU Sandwich Pillow</h3>
-        <div class="verdict">Best Adjustable Height &mdash; Remove the middle layer for two distinct height options</div>
-      </div>
-      <div class="rating-box">
-        <div class="score">8.0</div>
-        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
-        <div class="label">Expert Score</div>
+        <div class="verdict">Sandwich Design</div>
       </div>
     </div>
     <div class="spec-chips">
@@ -464,16 +434,11 @@ footer a{color:var(--muted)}
 
   <!-- Product 7 -->
   <div class="product-card" id="budget">
-    <div class="rank-badge">#7 Best Budget</div>
+    <div class="rank-badge">Contoured Foam</div>
     <div class="product-header">
       <div class="product-title">
         <h3>Amazon Basics Memory Foam Contour Pillow</h3>
-        <div class="verdict">Best Budget &mdash; Contoured foam at entry pricing, adequate for mild shoulder pain</div>
-      </div>
-      <div class="rating-box">
-        <div class="score">7.4</div>
-        <div class="stars">&#9733;&#9733;&#9733;&#9734;&#9734;</div>
-        <div class="label">Expert Score</div>
+        <div class="verdict">Contoured memory foam</div>
       </div>
     </div>
     <div class="spec-chips">
@@ -513,23 +478,23 @@ footer a{color:var(--muted)}
         <th>Pillow</th>
         <th>Design</th>
         <th>Adjustable</th>
-        <th>Score</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td class="gold">Eli &amp; Elm</td><td>Shoulder cutout</td><td>Yes (fill)</td><td>9.5</td></tr>
-      <tr><td class="gold">Coop Home Goods</td><td>Shredded fill</td><td>Yes (fill)</td><td>9.1</td></tr>
-      <tr><td class="gold">EPABO Contour</td><td>Cervical wave (2 lobes)</td><td>No</td><td>8.8</td></tr>
-      <tr><td class="gold">Purple Harmony</td><td>Grid + latex</td><td>No</td><td>8.5</td></tr>
-      <tr><td class="gold">TEMPUR-Cloud</td><td>Solid TEMPUR foam</td><td>No (size choice)</td><td>8.2</td></tr>
-      <tr><td class="gold">UTTU Sandwich</td><td>Removable layer</td><td>Binary</td><td>8.0</td></tr>
-      <tr><td class="gold">Amazon Basics Contour</td><td>Basic contour wave</td><td>No</td><td>7.4</td></tr>
+      <tr><td class="gold">Eli &amp; Elm</td><td>Shoulder cutout</td><td>Yes (fill)</td></tr>
+      <tr><td class="gold">Coop Home Goods</td><td>Shredded fill</td><td>Yes (fill)</td></tr>
+      <tr><td class="gold">EPABO Contour</td><td>Cervical wave (2 lobes)</td><td>No</td></tr>
+      <tr><td class="gold">Purple Harmony</td><td>Grid + latex</td><td>No</td></tr>
+      <tr><td class="gold">TEMPUR-Cloud</td><td>Solid TEMPUR foam</td><td>No (size choice)</td></tr>
+      <tr><td class="gold">UTTU Sandwich</td><td>Removable layer</td><td>Binary</td></tr>
+      <tr><td class="gold">Amazon Basics Contour</td><td>Basic contour wave</td><td>No</td></tr>
     </tbody>
   </table>
 
   <!-- Science Box -->
   <div class="science-box" id="science">
     <h2>&#128300; Why Shoulder Pain Happens at Night</h2>
+    <p><strong>When to get help:</strong> Pain or discomfort in one or both arms or shoulders can be a symptom of a heart attack (<a href="https://www.cdc.gov/heart-disease/about/heart-attack.html">CDC</a>). If you notice the symptoms of a heart attack in yourself or someone else, call 911 immediately.</p>
     <p><strong>The physics of side sleeping:</strong> When you lie on your side, your shoulder bears a significant portion of your upper body weight. The shoulder joint &mdash; a ball-and-socket with the smallest socket of any major joint &mdash; is inherently unstable and dependent on the rotator cuff muscles for stability. Sustained compression during sleep reduces blood flow to these muscles and tendons, particularly problematic for already-inflamed tissue from bursitis, impingement, or rotator cuff tears.</p>
     <p><strong>The pillow-alignment problem:</strong> A pillow that&rsquo;s too high causes the head to tilt upward (toward the ceiling), rotating the cervical spine and pulling the trapezius and levator scapulae muscles that attach near the shoulder. This sustained tension, held for 6-8 hours, creates myofascial pain that radiates into the shoulder complex. A pillow too low drops the head toward the mattress, compressing the upper shoulder joint from above. Either scenario produces morning shoulder pain regardless of the shoulder&rsquo;s underlying condition.</p>
     <p><strong>Neutral spine as the goal:</strong> The correct pillow loft creates a position where the spine forms a straight horizontal line from the sacrum through the lumbar, thoracic, and cervical vertebrae. At this position, rotator cuff muscles are at their resting length and shoulder joint capsule pressure is minimized. Getting this right requires knowing your shoulder width, mattress firmness (softer mattresses allow the shoulder to sink, requiring less pillow loft), and dominant sleep position.</p>
@@ -595,6 +560,9 @@ footer a{color:var(--muted)}
 </body>
 </html>'''
 
+import os
+if os.path.exists('posts/best-pillow-for-side-sleepers-shoulder-pain.html'):
+    raise SystemExit("Not written: %s exists and was edited by hand. This old template would overwrite it." % 'posts/best-pillow-for-side-sleepers-shoulder-pain.html')
 with open('posts/best-pillow-for-side-sleepers-shoulder-pain.html', 'w', encoding='utf-8') as f:
     f.write(html)
 print('Written: posts/best-pillow-for-side-sleepers-shoulder-pain.html')

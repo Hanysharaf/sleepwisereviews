@@ -164,7 +164,7 @@ html = f'''<!DOCTYPE html>
 
     <!-- Product 1 -->
     <div class="product-card">
-      <span class="badge">#1 Best Overall</span>
+      <span class="badge">Luxury Firm Option</span>
       <h3>Saatva Classic (Luxury Firm)</h3>
       <div class="specs">
         <span class="spec-chip">Luxury Firm (6/10)</span>
@@ -202,7 +202,7 @@ html = f'''<!DOCTYPE html>
 
     <!-- Product 2 -->
     <div class="product-card">
-      <span class="badge">#2 Best for Arthritis</span>
+      <span class="badge">Zoned Hybrid</span>
       <h3>Helix Midnight Luxe</h3>
       <div class="specs">
         <span class="spec-chip">Zoned lumbar coils</span>
@@ -239,7 +239,7 @@ html = f'''<!DOCTYPE html>
 
     <!-- Product 3 -->
     <div class="product-card">
-      <span class="badge">#3 Best Pressure Relief</span>
+      <span class="badge">GelFlex Grid Hybrid</span>
       <h3>Purple RestorePlus</h3>
       <div class="specs">
         <span class="spec-chip">GelFlex Grid 3-inch layer</span>
@@ -282,7 +282,7 @@ html = f'''<!DOCTYPE html>
 
     <!-- Product 4 -->
     <div class="product-card">
-      <span class="badge">#4 Best Foam for Back Pain</span>
+      <span class="badge">Memory Foam</span>
       <h3>Nectar Premier Memory Foam</h3>
       <div class="specs">
         <span class="spec-chip">Copper-infused cooling layer</span>
@@ -319,7 +319,7 @@ html = f'''<!DOCTYPE html>
 
     <!-- Product 5 -->
     <div class="product-card">
-      <span class="badge">#5 Best Natural/Organic</span>
+      <span class="badge">Avocado Green</span>
       <h3>Avocado Green Mattress</h3>
       <div class="specs">
         <span class="spec-chip">GOLS organic latex</span>
@@ -357,7 +357,7 @@ html = f'''<!DOCTYPE html>
 
     <!-- Product 6 -->
     <div class="product-card">
-      <span class="badge">#6 Best Adjustable Firmness</span>
+      <span class="badge">Smart Bed</span>
       <h3>Sleep Number i8 Smart Bed</h3>
       <div class="specs">
         <span class="spec-chip">Dual-zone air chamber</span>
@@ -395,7 +395,7 @@ html = f'''<!DOCTYPE html>
 
     <!-- Product 7 -->
     <div class="product-card">
-      <span class="badge">#7 Best Deep Conforming</span>
+      <span class="badge">TEMPUR Foam</span>
       <h3>Tempur-Pedic TEMPUR-Adapt</h3>
       <div class="specs">
         <span class="spec-chip">TEMPUR material (denser than standard memory foam)</span>
@@ -431,7 +431,7 @@ html = f'''<!DOCTYPE html>
 
     <div class="verdict-box">
       <h2>Bottom Line</h2>
-      <p><strong>Best overall:</strong> Saatva Classic Luxury Firm for lumbar support, white glove delivery, and lifetime warranty. <strong>Best for arthritis:</strong> Helix Midnight Luxe for zoned joint relief. <strong>Best pressure relief:</strong> Purple RestorePlus for clinical-grade zero-pressure performance. <strong>Best organic:</strong> Avocado Green for certified-clean materials and 25-year longevity. <strong>Best adjustable:</strong> Sleep Number i8 for seniors whose needs shift with condition or treatment changes.</p>
+      <p><strong>Zoned hybrid:</strong> Helix Midnight Luxe. <strong>Grid layer:</strong> Purple RestorePlus.</p>
     </div>
 
     <h2>Frequently Asked Questions</h2>
@@ -472,6 +472,8 @@ html = f'''<!DOCTYPE html>
 
 import os
 out = os.path.join(os.path.dirname(__file__), 'posts', f'{slug}.html')
+if os.path.exists(out):
+    raise SystemExit("Not written: %s exists and was edited by hand. This old template would overwrite it." % out)
 with open(out, 'w', encoding='utf-8') as f:
     f.write(html)
 print(f'Written: {out}')
