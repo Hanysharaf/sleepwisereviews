@@ -56,7 +56,7 @@ out = r"""<!DOCTYPE html>
         "name": "How much magnesium glycinate should I take for sleep?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We could not find a source for a best dose of magnesium for sleep. The NHS says supplements of 400 mg or less a day are unlikely to cause harm and that more than 400 mg short term can cause diarrhoea. Follow the product label, and ask a GP or pharmacist if you take medicines or have a health condition."
+          "text": "We could not find a source for a best dose of magnesium for sleep. The NHS says supplements of 400 mg or less a day are unlikely to cause harm and that more than 400 mg short term can cause diarrhoea. The US upper limit for magnesium from supplements is lower: 350 mg a day for adults. Follow the product label, and ask a GP or pharmacist if you take medicines or have a health condition."
         }
       },
       {
@@ -256,8 +256,8 @@ out = r"""<!DOCTYPE html>
         <span class="tag">Marketed as hypoallergenic</span>
         <span class="tag">~$0.55/serving</span>
       </div>
-      <p>Pure Encapsulations markets its products as hypoallergenic and free from wheat, gluten, egg, peanuts, tree nuts, dairy, soy, artificial colors, sweeteners, and preservatives.</p>
-      <p>The 120 mg elemental dose per serving is on the lower end, so you would need more capsules to reach 200 mg. This also allows for more flexible dosing.</p>
+      <p>Pure Encapsulations markets its products as hypoallergenic and free from wheat, gluten, egg, peanuts, artificial colors, sweeteners, and preservatives.</p>
+      <p>The 120 mg elemental dose per serving is on the lower than the Thorne and NOW Foods servings listed here.</p>
       <div class="pros-cons">
         <div class="pros">
           <h3>Pros</h3>
@@ -269,7 +269,7 @@ out = r"""<!DOCTYPE html>
         <div class="cons">
           <h3>Cons</h3>
           <ul class="cross">
-            <li>Need more capsules to reach target dose</li>
+            <li>Less elemental magnesium per serving than Thorne or NOW</li>
             <li>Premium price point</li>
           </ul>
         </div>
@@ -325,7 +325,7 @@ out = r"""<!DOCTYPE html>
         <div class="cons">
           <h3>Cons</h3>
           <ul class="cross">
-            <li>Need more capsules per 200 mg</li>
+            <li>Less elemental magnesium per serving than Thorne or NOW</li>
             <li>Less widely available than NOW or Thorne</li>
           </ul>
         </div>
@@ -371,7 +371,7 @@ out = r"""<!DOCTYPE html>
         <span class="tag">~$0.35/serving</span>
       </div>
       <p>Natural Vitality Calm is technically magnesium citrate (formed when the carbonate reacts with citric acid in water), not glycinate — but it is included because of its widespread use for sleep and its powder format, which allows easy half-dosing. The fizzing powder format has a ritual quality that some people may like as part of a bedtime routine.</p>
-      <p>The NHS says more than 400 mg of magnesium for a short time can cause diarrhoea. We could not find a source comparing citrate with glycinate. The 325 mg elemental dose is on the high end — most new users should start with half a serving. Not recommended if you have IBS or sensitive digestion.</p>
+      <p>The NHS says more than 400 mg of magnesium for a short time can cause diarrhoea. We could not find a source comparing citrate with glycinate. The 325 mg elemental dose is on the high end — most new users should start with half a serving.</p>
       <div class="pros-cons">
         <div class="pros">
           <h3>Pros</h3>
@@ -401,7 +401,7 @@ out = r"""<!DOCTYPE html>
       <p><strong>Label dose:</strong> Follow the dose on the product label. We could not find a source for a best dose or time of day for sleep.</p>
       <p><strong>NHS amounts:</strong> The NHS says men aged 19 to 64 need 300 mg of magnesium a day and women 270 mg, from a varied diet. It says supplements of 400 mg or less a day are unlikely to cause harm, that more than 400 mg short term can cause diarrhoea, and that larger amounts could be harmful.</p>
       <p><strong>Upper limit:</strong> The 350 mg/day limit for magnesium from supplements was set by the US Institute of Medicine in 1997 and is based on diarrhea. Note: this is the limit for supplements only, dietary magnesium is not included. The authors of a 2023 review argue the limit should be re-evaluated.</p>
-      <p><strong>Signs of overdose:</strong> Diarrhea, nausea, abdominal cramping. Reduce dose if these occur.</p>
+      <p><strong>Side effects of high doses:</strong> High doses of magnesium from supplements can cause diarrhea, nausea and abdominal cramping.</p>
     </div>
 
     <div class="related-box">
@@ -420,7 +420,7 @@ out = r"""<!DOCTYPE html>
       <h2>Frequently Asked Questions</h2>
       <div class="faq-item">
         <h3>How much magnesium glycinate should I take for sleep?</h3>
-        <p>We could not find a source for a best dose of magnesium for sleep. The NHS says supplements of 400 mg or less a day are unlikely to cause harm and that more than 400 mg short term can cause diarrhoea. Follow the product label, and ask a GP or pharmacist if you take medicines or have a health condition.</p>
+        <p>We could not find a source for a best dose of magnesium for sleep. The NHS says supplements of 400 mg or less a day are unlikely to cause harm and that more than 400 mg short term can cause diarrhoea. The US upper limit for magnesium from supplements is lower: 350 mg a day for adults. Follow the product label, and ask a GP or pharmacist if you take medicines or have a health condition.</p>
       </div>
       <div class="faq-item">
         <h3>What is the difference between magnesium glycinate and magnesium citrate for sleep?</h3>
