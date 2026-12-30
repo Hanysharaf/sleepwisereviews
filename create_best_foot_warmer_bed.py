@@ -184,7 +184,7 @@ HTML = r"""<!DOCTYPE html>
     <h2>The 7 Best Foot Warmers for Bed</h2>
 
     <div class="product-card">
-      <div class="rank">#1 &mdash; Best Overall</div>
+      <div class="rank">Heated Foot Warmer</div>
       <div class="verdict-tag">Editor's Pick</div>
       <h3>Sunbeam Heated Foot Warmer</h3>
       <div class="price">~$39&ndash;$49</div>
@@ -205,7 +205,7 @@ HTML = r"""<!DOCTYPE html>
     </div>
 
     <div class="product-card">
-      <div class="rank">#2 &mdash; Best Medical-Grade</div>
+      <div class="rank">Electric Foot Warmer</div>
       <h3>Beurer Electric Foot Warmer</h3>
       <div class="price">~$59&ndash;$79</div>
       <p>Beurer is a German medical device company known for precise temperature control. Their foot warmer has 3 heat levels with digital precision rather than vague low/medium/high settings. The interior surface temperature stays consistent rather than cycling up and down, which is important for people with Raynaud's syndrome or diabetic foot concerns. Machine washable, EMF-certified low, and built to last much longer than typical consumer heating pads.</p>
@@ -225,7 +225,7 @@ HTML = r"""<!DOCTYPE html>
     </div>
 
     <div class="product-card">
-      <div class="rank">#3 &mdash; Best Heated Socks</div>
+      <div class="rank">Heated Socks</div>
       <h3>ORORO Heated Socks</h3>
       <div class="price">~$89&ndash;$119</div>
       <p>ORORO's heated socks are battery-powered, rechargeable, and designed for sustained warmth during outdoor activities &mdash; but they're also excellent for cold-feet sleepers who move around at night. Three heat settings with 3-8 hours of battery life depending on setting. The rechargeable battery packs clip to the sock cuffs and can be tucked into the top of the sock during sleep. For people who can't stand the cord of a pad warmer, this is the most practical alternative.</p>
@@ -246,7 +246,7 @@ HTML = r"""<!DOCTYPE html>
     </div>
 
     <div class="product-card">
-      <div class="rank">#4 &mdash; Best Microwavable</div>
+      <div class="rank">Microwavable</div>
       <h3>Moose and Goose Microwavable Foot Warmer</h3>
       <div class="price">~$25&ndash;$35</div>
       <p>The best no-electricity option. Filled with flaxseed, rice, and dried lavender, this microwavable foot warmer provides 1-2 hours of gentle, moist heat. Microwave for 2-3 minutes and slide your feet in. The moist heat is particularly effective for people with sore, arthritic feet in addition to the sleep benefit. No cord, no auto-off concern, and a gentle lavender scent adds aromatherapy to the routine. Ideal for people in rentals or who prefer not to sleep with electronics.</p>
@@ -267,7 +267,7 @@ HTML = r"""<!DOCTYPE html>
     </div>
 
     <div class="product-card">
-      <div class="rank">#5 &mdash; Best with Remote Control</div>
+      <div class="rank">Remote Control</div>
       <h3>Comfier Foot Warmer with Remote</h3>
       <div class="price">~$45&ndash;$59</div>
       <p>Comfier adds a remote control to their foot warmer &mdash; which sounds minor but is genuinely useful. Once you're in bed, you can adjust the heat setting without reaching down to the foot of the bed. 6 heat settings, a timer function (30 min, 1 hr, 90 min, 2 hr), and a plush sherpa lining. One of the few foot warmers designed specifically for in-bed use with comfort-first features like the timer and remote.</p>
@@ -287,7 +287,7 @@ HTML = r"""<!DOCTYPE html>
     </div>
 
     <div class="product-card">
-      <div class="rank">#6 &mdash; Best Foot Warmer with Massage</div>
+      <div class="rank">Foot Warmer with Massage</div>
       <h3>Sharper Image Heated Foot Massager Warmer</h3>
       <div class="price">~$59&ndash;$79</div>
       <p>Combines vibration massage with electric heat in a foot pocket design. The massage element adds muscle relaxation to the thermal benefit, making it particularly effective for people whose restless legs or foot muscle tension contributes to sleep disruption. 5 massage modes, 3 heat settings, and an auto-off timer. Use for 15-20 minutes before sleep to combine thermal vasodilation with muscle relaxation &mdash; a more complete pre-sleep routine for cold-footed, restless-legged sleepers.</p>
@@ -308,7 +308,7 @@ HTML = r"""<!DOCTYPE html>
     </div>
 
     <div class="product-card">
-      <div class="rank">#7 &mdash; Best Blanket-Style Foot Warmer</div>
+      <div class="rank">Blanket-Style Foot Warmer</div>
       <h3>Thermee Micro Flannel Electric Heated Footwarmer</h3>
       <div class="price">~$35&ndash;$45</div>
       <p>A blanket-format electric warmer that wraps around the feet and lower legs rather than a pocket design. Better for people who don't like the enclosed feeling of a pocket warmer, or who have wider feet that don't fit standard pocket models. Micro flannel fabric is exceptionally soft against skin. 5 heat settings, auto-off, and machine washable. Covers more surface area than pocket warmers, which helps people with Raynaud's syndrome who need calf warmth too.</p>
