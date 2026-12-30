@@ -1,4 +1,5 @@
 """Generate posts/best-adjustable-pillow.html"""
+raise SystemExit('posts/best-adjustable-pillow.html is edited by hand since 2026-12-28; running this would restore old text')
 import os, json
 
 slug = "best-adjustable-pillow"

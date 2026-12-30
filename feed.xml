@@ -5,8 +5,16 @@
     <link>https://sleepwisereviews.com/</link>
     <description>Honest reviews and science-backed guides for better sleep.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:48:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:18:55 +0000</lastBuildDate>
     <atom:link href="https://sleepwisereviews.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bedroom Noise vs Sleep: Which Sounds Help, Which Hurt, and Why</title>
+      <link>https://sleepwisereviews.com/posts/bedroom-noise-sleep-sounds.html</link>
+      <description>Not all noise disrupts sleep equally — some sounds actively help. How different noise types affect sleep stages, brain waves, and continuity throughout the night.</description>
+      <pubDate>Mon, 28 Dec 2026 18:18:55 +0000</pubDate>
+      <guid isPermaLink="true">https://sleepwisereviews.com/posts/bedroom-noise-sleep-sounds.html</guid>
+      <enclosure url="https://sleepwisereviews.com/images/pins/bedroom-noise-sleep-sounds.png" length="79325" type="image/png" />
+    </item>
     <item>
       <title>The Ultimate Holiday Gift Guide for Better Sleep 2026</title>
       <link>https://sleepwisereviews.com/posts/holiday-gift-guide-sleep-2026.html</link>
@@ -398,14 +406,6 @@
       <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sleepwisereviews.com/posts/best-mattress-guillain-barre.html</guid>
       <enclosure url="https://sleepwisereviews.com/images/pins/best-mattress-guillain-barre.png" length="74353" type="image/png" />
-    </item>
-    <item>
-      <title>Best Mattress for Gastroparesis (2026): 7 Picks for Left-Side Sleep &amp; HOB Elevation</title>
-      <link>https://sleepwisereviews.com/posts/best-mattress-gastroparesis.html</link>
-      <description>7 mattress picks for gastroparesis -- adjustable base compatibility for head-of-bed elevation, left-side pressure relief, motion isolation &amp; edge support...</description>
-      <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sleepwisereviews.com/posts/best-mattress-gastroparesis.html</guid>
-      <enclosure url="https://sleepwisereviews.com/images/pins/best-mattress-gastroparesis.png" length="69520" type="image/png" />
     </item>
   </channel>
 </rss>
