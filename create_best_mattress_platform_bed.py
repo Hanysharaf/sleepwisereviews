@@ -376,7 +376,7 @@ footer .disclaimer{max-width:700px;margin:.75rem auto 0;line-height:1.6}
       <li><a href="/posts/category/mattresses-bedding.html">&#8594; Mattresses &amp; Bedding</a></li>
       <li><a href="/posts/best-mattress-murphy-bed.html">&#8594; Best Mattress for Murphy Beds 2026 &mdash; 7 Expert Picks</a></li>
       <li><a href="/posts/best-mattress-trundle-bed.html">&#8594; Best Mattress for Trundle Beds 2026 &mdash; 7 Expert Picks</a></li>
-      <li><a href="/posts/best-mattress-teenager.html">&#8594; Best Mattress for Teenagers 2025 &mdash; 7 Picks for Growing Bodies, Bunk Beds &amp; Tight Budgets</a></li>
+      <li><a href="/posts/best-mattress-teenager.html">&#8594; Best Mattress for Teenagers - Growing Bodies</a></li>
     </ul>
   </section>
 </div>

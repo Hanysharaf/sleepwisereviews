@@ -8,14 +8,14 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Rib Fracture Recovery (2025): 7 Picks for Broken Rib Sleep</title>
+<title>Best Mattress for Rib Fracture Recovery: 7 Picks for Broken Rib Sleep</title>
 <meta name="description" content="Best mattresses for rib fracture recovery: lateral pressure management, breathing mechanics during sleep, fracture-site protection, and a 6-8 week recovery timeline guide. 7 expert picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-rib-fracture-recovery.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Mattress for Rib Fracture Recovery (2025)",
+  "headline": "Best Mattress for Rib Fracture Recovery",
   "description": "7 mattress picks for rib fracture recovery addressing lateral thoracic pressure, breathing mechanics during sleep, fracture-site pressure mapping, and a 6-8 week recovery timeline.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -140,7 +140,7 @@ nav.breadcrumb span{color:var(--gold)}
 <nav class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">All Posts</a> &rsaquo; <span>Best Mattress for Rib Fracture Recovery</span></nav>
 
 <span class="cat-badge" style="background:#dc2626">Health</span>
-<h1>Best Mattress for Rib Fracture Recovery (2025): 7 Picks for Broken Rib Sleep</h1>
+<h1>Best Mattress for Rib Fracture Recovery: 7 Picks for Broken Rib Sleep</h1>
 <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks &bull; Rib fracture recovery</p>
 
 <p class="intro">A broken rib turns sleeping into a clinical problem. Every breath moves the fracture site. Side sleeping on the injured side concentrates body weight directly over the broken bone. Side sleeping on the uninjured side lets the fractured segment float freely with each respiratory cycle, grinding fragment ends and generating pain that causes the shallow-breathing reflex &mdash; respiratory splinting &mdash; that leads to pneumonia, the most dangerous complication of rib fractures. Back sleeping is safest but demands a mattress that supports thoracic neutrality without creating posterior rib pressure spikes. These 7 picks address the specific biomechanics of rib fracture sleep: lateral pressure mapping over the fracture site, breathing mechanics in supine versus lateral positions, pillow strategies to protect the injured side, and a recovery timeline strategy across the 6-8 week healing window. <strong>Note:</strong> this guide covers rib bone fractures &mdash; not costochondritis, which is cartilage inflammation at the sternum and a separate condition covered in our <a href="best-mattress-costochondritis.html">costochondritis mattress guide</a>.</p>

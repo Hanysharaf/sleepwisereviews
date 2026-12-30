@@ -33,7 +33,7 @@ anchor = '        <a class="article-card" href="posts/best-firm-mattress.html">'
 new_card = (
     '        <a class="article-card" href="posts/best-queen-size-mattress.html">\n'
     '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-    '          <h3>Best Queen Size Mattress 2025</h3>\n'
+    '          <h3>Best Queen Size Mattress</h3>\n'
     '          <p>The most-bought mattress size tested head-to-head -- 7 queen mattresses ranked for couples, solo sleepers, and value hunters. Saatva, DreamCloud, Purple, Nectar, Helix, Leesa, Casper reviewed.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

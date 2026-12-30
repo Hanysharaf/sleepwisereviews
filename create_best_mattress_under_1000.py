@@ -3,13 +3,13 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress Under $1000 in 2025: 7 Mid-Range Picks Worth Every Dollar</title>
+<title>Best Mattress Under $1000: 7 Mid-Range Picks Worth Every Dollar</title>
 <meta name="description" content="The $500-$1000 range is the sweet spot for mattress quality. You get hybrid construction, quality foam, and long warranties without premium markup. 7 tested picks ranked.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-under-1000.html">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Best Mattress Under $1000 in 2025: 7 Mid-Range Picks Worth Every Dollar">
+<meta property="og:title" content="Best Mattress Under $1000: 7 Mid-Range Picks Worth Every Dollar">
 <meta property="og:description" content="7 mattresses under $1000 ranked by construction quality, support, durability, and value. The sweet spot of the mattress market.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-under-1000.html">
 <meta property="og:type" content="article">
@@ -17,7 +17,7 @@ html = '''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress Under $1000 in 2025: 7 Mid-Range Picks">
+<meta name="twitter:title" content="Best Mattress Under $1000: 7 Mid-Range Picks">
 <meta name="twitter:description" content="The $500-$1000 range is the mattress sweet spot. 7 picks ranked by construction, support, and value. Hybrid options included.">
 
 <!-- JSON-LD Structured Data -->
@@ -27,7 +27,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress Under $1000 in 2025: 7 Mid-Range Picks Worth Every Dollar",
+      "headline": "Best Mattress Under $1000: 7 Mid-Range Picks Worth Every Dollar",
       "description": "The $500-$1000 range is where mattress quality jumps significantly. 7 tested picks ranked by construction, support, and value.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-under-1000.html",
       "datePublished": "2025-05-01",
@@ -45,7 +45,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses Under $1000 in 2025",
+      "name": "Best Mattresses Under $1000",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Nectar Premier", "url": "https://www.amazon.com/s?k=Nectar+Premier+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Helix Midnight", "url": "https://www.amazon.com/s?k=Helix+Midnight+mattress&tag=sleepwiserevi-20"},
@@ -198,7 +198,7 @@ html = '''<!DOCTYPE html>
 
 <section class="hero">
   <div class="hero-badge">Budget Guide</div>
-  <h1>Best Mattress Under $1000 in 2025: 7 Mid-Range Picks Worth Every Dollar</h1>
+  <h1>Best Mattress Under $1000: 7 Mid-Range Picks Worth Every Dollar</h1>
   <p class="sub">The $500-$1000 range is the mattress sweet spot. You gain hybrid construction, quality foam density, and proper warranties without the premium markup of luxury brands. 7 picks ranked.</p>
   <div class="hero-meta">
     <span>7 Products Reviewed</span>

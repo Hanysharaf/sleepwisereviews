@@ -6,15 +6,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Migraines 2025 — 7 Picks for Cervical Alignment &amp; Sleep Triggers</title>
-<meta name="description" content="Best mattresses for migraines 2025. 7 expert picks addressing cervical alignment, sleep-trigger migraines, morning REM attacks, temperature sensitivity, and chemical triggers.">
+<title>Best Mattress for Migraines — 7 Picks for Cervical Alignment &amp; Sleep Triggers</title>
+<meta name="description" content="Best mattresses for migraines. 7 expert picks addressing cervical alignment, sleep-trigger migraines, morning REM attacks, temperature sensitivity, and chemical triggers.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-migraines.html">
-<meta property="og:title" content="Best Mattress for Migraines 2025 — 7 Picks for Sleep-Related Migraine Relief">
+<meta property="og:title" content="Best Mattress for Migraines — 7 Picks for Sleep-Related Migraine Relief">
 <meta property="og:description" content="Sleep disruption triggers migraines. These 7 mattresses optimize cervical alignment to reduce cervicogenic attacks, control temperature triggers, and isolate motion during episodes.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-migraines.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Migraines 2025">
+<meta name="twitter:title" content="Best Mattress for Migraines">
 <meta name="twitter:description" content="7 mattress picks for migraineurs — cervical alignment, temperature control, motion isolation, chemical sensitivity.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Migraines 2025",
+      "headline": "Best Mattress for Migraines",
       "description": "Expert mattress picks for migraineurs: cervical alignment to reduce cervicogenic triggers, temperature control, motion isolation during attacks, and chemical-sensitive options.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-migraines.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Migraines 2025",
+      "name": "Best Mattresses for Migraines",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Helix Midnight Luxe — Best Overall for Migraines"},
         {"@type": "ListItem", "position": 2, "name": "Purple Restore Hybrid — Best for Temperature-Triggered Migraines"},
@@ -148,7 +148,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <body>
 <header>
   <span class="badge">Health Conditions</span>
-  <h1>Best Mattress for Migraines 2025</h1>
+  <h1>Best Mattress for Migraines</h1>
   <p class="subtitle">7 expert picks for migraineurs &mdash; cervical alignment to reduce cervicogenic triggers, temperature control for sleep-related attacks, motion isolation during episodes, and chemical-free options.</p>
   <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 </header>

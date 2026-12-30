@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-queen-size-mattress.h
 new_card = (
     '        <a class="article-card" href="posts/best-pillow-top-mattress.html">\n'
     '          <div class="card-cat">Mattresses &amp; Bedding</div>\n'
-    '          <h3>Best Pillow Top Mattress 2025</h3>\n'
+    '          <h3>Best Pillow Top Mattress</h3>\n'
     '          <p>Cloud-like comfort meets real support -- 7 pillow top mattresses tested for plushness, durability, and sag resistance. Saatva, WinkBed, Beautyrest, and more ranked.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

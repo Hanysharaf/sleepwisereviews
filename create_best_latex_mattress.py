@@ -3,23 +3,23 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Latex Mattress 2025: 7 Tested for Natural Comfort &amp; Durability | SleepWise Reviews</title>
-  <meta name="description" content="We tested 7 latex mattresses for 2025. Dunlop vs Talalay explained, natural vs synthetic comparison, and our top picks for every budget and sleep style.">
+  <title>Best Latex Mattress: 7 Tested for Natural Comfort &amp; Durability | SleepWise Reviews</title>
+  <meta name="description" content="We tested 7 latex mattresses. Dunlop vs Talalay explained, natural vs synthetic comparison, and our top picks for every budget and sleep style.">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-latex-mattress.html">
-  <meta property="og:title" content="Best Latex Mattress 2025: 7 Tested for Natural Comfort &amp; Durability">
-  <meta property="og:description" content="We tested 7 latex mattresses for 2025. Dunlop vs Talalay explained, natural vs synthetic comparison, and our top picks for every budget and sleep style.">
+  <meta property="og:title" content="Best Latex Mattress: 7 Tested for Natural Comfort &amp; Durability">
+  <meta property="og:description" content="We tested 7 latex mattresses. Dunlop vs Talalay explained, natural vs synthetic comparison, and our top picks for every budget and sleep style.">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-latex-mattress.html">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://sleepwisereviews.com/images/og-default.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Latex Mattress 2025: 7 Tested for Natural Comfort &amp; Durability">
-  <meta name="twitter:description" content="We tested 7 latex mattresses for 2025. Dunlop vs Talalay explained, natural vs synthetic comparison, and our top picks for every budget and sleep style.">
+  <meta name="twitter:title" content="Best Latex Mattress: 7 Tested for Natural Comfort &amp; Durability">
+  <meta name="twitter:description" content="We tested 7 latex mattresses. Dunlop vs Talalay explained, natural vs synthetic comparison, and our top picks for every budget and sleep style.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Best Latex Mattress 2025: 7 Tested for Natural Comfort and Durability",
-    "description": "We tested 7 latex mattresses for 2025. Dunlop vs Talalay explained, natural vs synthetic comparison, and our top picks for every budget and sleep style.",
+    "headline": "Best Latex Mattress: 7 Tested for Natural Comfort and Durability",
+    "description": "We tested 7 latex mattresses. Dunlop vs Talalay explained, natural vs synthetic comparison, and our top picks for every budget and sleep style.",
     "url": "https://sleepwisereviews.com/posts/best-latex-mattress.html",
     "datePublished": "2025-05-25",
     "dateModified": "2025-05-25",
@@ -34,7 +34,7 @@ html = '''<!DOCTYPE html>
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com"},
       {"@type": "ListItem", "position": 2, "name": "Mattresses and Bedding", "item": "https://sleepwisereviews.com/posts/index.html#mattresses"},
-      {"@type": "ListItem", "position": 3, "name": "Best Latex Mattress 2025", "item": "https://sleepwisereviews.com/posts/best-latex-mattress.html"}
+      {"@type": "ListItem", "position": 3, "name": "Best Latex Mattress", "item": "https://sleepwisereviews.com/posts/best-latex-mattress.html"}
     ]
   }
   </script>
@@ -42,7 +42,7 @@ html = '''<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Best Latex Mattresses 2025",
+    "name": "Best Latex Mattresses",
     "numberOfItems": 7,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Avocado Green Mattress"},
@@ -170,12 +170,12 @@ html = '''<!DOCTYPE html>
 <div class="breadcrumb">
   <a href="https://sleepwisereviews.com">Home</a> &rsaquo;
   <a href="https://sleepwisereviews.com/posts/index.html">Reviews</a> &rsaquo;
-  Best Latex Mattress 2025
+  Best Latex Mattress
 </div>
 
 <div class="hero">
   <div class="badge">Mattress Materials</div>
-  <h1>Best Latex Mattress 2025: 7 Tested for Natural Comfort &amp; Durability</h1>
+  <h1>Best Latex Mattress: 7 Tested for Natural Comfort &amp; Durability</h1>
   <p class="subtitle">Dunlop vs Talalay, natural vs synthetic, and 7 top picks tested across all sleep positions and budgets.</p>
   <div class="meta">
     <span>Updated May 2025</span>

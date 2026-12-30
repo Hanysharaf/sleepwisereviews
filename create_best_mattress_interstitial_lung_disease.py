@@ -4,14 +4,14 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Interstitial Lung Disease (2025): 7 Picks for ILD, Pulmonary Fibrosis &amp; Breathlessness Sleep</title>
+<title>Best Mattress for Interstitial Lung Disease: 7 Picks for ILD, Pulmonary Fibrosis &amp; Breathlessness Sleep</title>
 <meta name="description" content="Best mattresses for interstitial lung disease: ILD/pulmonary fibrosis breathlessness positioning, oxygen therapy compatibility, IPF nocturnal hypoxia, and cough disruption. 7 expert picks.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-interstitial-lung-disease.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best Mattress for Interstitial Lung Disease (2025)",
+  "headline": "Best Mattress for Interstitial Lung Disease",
   "description": "7 mattress picks for ILD and pulmonary fibrosis addressing breathlessness positioning, oxygen therapy compatibility, IPF nocturnal hypoxia, cough disruption, and breathlessness-related insomnia.",
   "author": {"@type": "Organization", "name": "SleepWise Reviews"},
   "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -132,7 +132,7 @@ nav.breadcrumb span{color:var(--gold)}
 <div class="container">
 <nav class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">All Posts</a> &rsaquo; <span>Best Mattress for Interstitial Lung Disease</span></nav>
 
-<h1>Best Mattress for Interstitial Lung Disease (2025): 7 Picks for ILD, Pulmonary Fibrosis &amp; Breathlessness Sleep</h1>
+<h1>Best Mattress for Interstitial Lung Disease: 7 Picks for ILD, Pulmonary Fibrosis &amp; Breathlessness Sleep</h1>
 <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 
 <p class="intro">Interstitial lung disease (ILD), including idiopathic pulmonary fibrosis (IPF), creates a sleep emergency for the respiratory system: the supine position compresses the already-fibrotic lung bases, reduces functional residual capacity, worsens ventilation-perfusion mismatch, and drops oxygen saturation below 88% in up to 75% of IPF patients. Most ILD patients cannot sleep flat. The mattress choice centers on adjustable positioning capability, sacral and heel pressure relief during semi-recumbent sleeping, oxygen therapy compatibility, and cough management. These 7 picks address the specific respiratory physiology of ILD and pulmonary fibrosis sleep.</p>
@@ -272,9 +272,9 @@ nav.breadcrumb span{color:var(--gold)}
 <ul class="related-links">
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
-<li><a href="/posts/best-mattress-peripheral-artery-disease.html">Best Mattress for Peripheral Artery Disease (2025): 7 Picks for PAD Rest Pain &amp; Leg Positioning</a></li>
+<li><a href="/posts/best-mattress-peripheral-artery-disease.html">Best Mattress for Peripheral Artery Disease: 7 Picks</a></li>
 <li><a href="/posts/best-mattress-pulmonary-hypertension.html">Best Mattress for Pulmonary Hypertension 2026</a></li>
-<li><a href="/posts/best-mattress-sacroiliac-joint-pain.html">Best Mattress for Sacroiliac Joint Pain (2025): 7 Picks for SI Joint Dysfunction &amp; Pelvic Stability Sleep</a></li>
+<li><a href="/posts/best-mattress-sacroiliac-joint-pain.html">Best Mattress for Sacroiliac Joint Pain: 7 Picks</a></li>
 </ul>
 
 </div>

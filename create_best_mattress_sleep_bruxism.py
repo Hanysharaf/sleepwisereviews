@@ -6,15 +6,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Sleep Bruxism 2025 &mdash; 7 Picks to Reduce Jaw Clenching &amp; Grinding</title>
-<meta name="description" content="Best mattresses for sleep bruxism in 2025. 7 expert picks targeting cervical alignment, thermal regulation, and motion isolation &mdash; the three mattress-controlled triggers of nighttime jaw clenching and grinding.">
+<title>Best Mattress for Sleep Bruxism &mdash; 7 Picks to Reduce Jaw Clenching &amp; Grinding</title>
+<meta name="description" content="Best mattresses for sleep bruxism. 7 expert picks targeting cervical alignment, thermal regulation, and motion isolation &mdash; the three mattress-controlled triggers of nighttime jaw clenching and grinding.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-sleep-bruxism.html">
-<meta property="og:title" content="Best Mattress for Sleep Bruxism 2025 &mdash; 7 Picks">
+<meta property="og:title" content="Best Mattress for Sleep Bruxism &mdash; 7 Picks">
 <meta property="og:description" content="Sleep bruxism is a sleep-related movement disorder. Cervical misalignment, heat buildup, and partner disturbance all worsen jaw tension. These 7 mattresses address all three.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-sleep-bruxism.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Sleep Bruxism 2025">
+<meta name="twitter:title" content="Best Mattress for Sleep Bruxism">
 <meta name="twitter:description" content="7 mattress picks for sleep bruxism &mdash; cervical alignment, cooling, motion isolation to reduce jaw clenching.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Sleep Bruxism 2025",
+      "headline": "Best Mattress for Sleep Bruxism",
       "description": "Expert mattress picks for sleep bruxism targeting cervical alignment, thermal regulation, and motion isolation &mdash; the three mattress-controllable triggers of nighttime jaw clenching.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-sleep-bruxism.html",
       "datePublished": "2026-05-26",
@@ -40,7 +40,7 @@ html = """<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Sleep Bruxism 2025",
+      "name": "Best Mattresses for Sleep Bruxism",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic &mdash; Best Overall for Cervical Alignment"},
         {"@type": "ListItem", "position": 2, "name": "Purple Restore Hybrid &mdash; Best for Thermal Regulation"},
@@ -150,7 +150,7 @@ footer a{color:#c9a84c;text-decoration:none}
 <body>
 <header>
   <span class="badge">Health</span>
-  <h1>Best Mattress for Sleep Bruxism 2025</h1>
+  <h1>Best Mattress for Sleep Bruxism</h1>
   <p class="subtitle">7 expert picks targeting cervical alignment, thermal regulation, and motion isolation &mdash; the three mattress-controlled triggers of nighttime jaw clenching and grinding.</p>
   <p class="meta">By SleepWise Reviews &bull; Updated May 2025 &bull; 7 picks</p>
 </header>

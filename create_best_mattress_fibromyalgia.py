@@ -3,13 +3,13 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Fibromyalgia 2025: 7 Tested for Widespread Pain Relief</title>
+<title>Best Mattress for Fibromyalgia: 7 Tested for Widespread Pain Relief</title>
 <meta name="description" content="Fibromyalgia causes full-body pain that spikes on the wrong mattress. We tested 7 mattresses for pressure sensitivity, sleep quality, and full-body support. Our top pick: Purple Restore Hybrid.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-fibromyalgia.html">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Best Mattress for Fibromyalgia 2025: 7 Tested for Widespread Pain Relief">
+<meta property="og:title" content="Best Mattress for Fibromyalgia: 7 Tested for Widespread Pain Relief">
 <meta property="og:description" content="Fibromyalgia pain flares on hard surfaces and heat. 7 mattresses ranked for pressure sensitivity, temperature regulation, and full-body support.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-fibromyalgia.html">
 <meta property="og:type" content="article">
@@ -17,7 +17,7 @@ html = '''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Fibromyalgia 2025: 7 Tested for Widespread Pain Relief">
+<meta name="twitter:title" content="Best Mattress for Fibromyalgia: 7 Tested for Widespread Pain Relief">
 <meta name="twitter:description" content="Fibromyalgia worsens with poor sleep. 7 mattresses ranked for pressure relief, cooling, and full-body support for chronic pain sufferers.">
 
 <!-- JSON-LD Structured Data -->
@@ -27,7 +27,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Fibromyalgia 2025: 7 Tested for Widespread Pain Relief",
+      "headline": "Best Mattress for Fibromyalgia: 7 Tested for Widespread Pain Relief",
       "description": "Fibromyalgia causes full-body pain that spikes on the wrong mattress. 7 tested for pressure sensitivity, sleep quality, and full-body support.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-fibromyalgia.html",
       "datePublished": "2025-05-01",
@@ -45,7 +45,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Fibromyalgia 2025",
+      "name": "Best Mattresses for Fibromyalgia",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Purple Restore Hybrid", "url": "https://www.amazon.com/s?k=Purple+Restore+Hybrid+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Saatva Classic Plush Soft", "url": "https://www.amazon.com/s?k=Saatva+Classic+Plush+Soft+mattress&tag=sleepwiserevi-20"},
@@ -204,7 +204,7 @@ html = '''<!DOCTYPE html>
 
 <section class="hero">
   <div class="hero-badge">Health Conditions</div>
-  <h1>Best Mattress for Fibromyalgia 2025: 7 Tested for Widespread Pain Relief</h1>
+  <h1>Best Mattress for Fibromyalgia: 7 Tested for Widespread Pain Relief</h1>
   <p class="sub">Fibromyalgia amplifies every pressure point. These 7 mattresses were evaluated on pressure sensitivity reduction, temperature regulation, and full-body support.</p>
   <div class="hero-meta">
     <span>7 Products Reviewed</span>

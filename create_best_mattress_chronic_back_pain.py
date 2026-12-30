@@ -3,15 +3,15 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Chronic Back Pain 2025 — Expert Picks for Lasting Relief</title>
+<title>Best Mattress for Chronic Back Pain — Expert Picks for Lasting Relief</title>
 <meta name="description" content="Chronic back pain demands more than a regular mattress. We tested and ranked the 7 best mattresses specifically for chronic sufferers — with expert guidance on support, pressure relief, and long-term comfort.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-chronic-back-pain.html">
-<meta property="og:title" content="Best Mattress for Chronic Back Pain 2025 — Expert Picks for Lasting Relief">
+<meta property="og:title" content="Best Mattress for Chronic Back Pain — Expert Picks for Lasting Relief">
 <meta property="og:description" content="Chronic back pain demands more than a regular mattress. We tested and ranked the 7 best mattresses specifically for chronic sufferers.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-chronic-back-pain.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Chronic Back Pain 2025">
+<meta name="twitter:title" content="Best Mattress for Chronic Back Pain">
 <meta name="twitter:description" content="7 mattresses for chronic back pain sufferers — support, pressure relief, and long-term comfort.">
 <script type="application/ld+json">
 {
@@ -19,7 +19,7 @@ html = """<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Chronic Back Pain 2025",
+      "headline": "Best Mattress for Chronic Back Pain",
       "description": "Mattress recommendations specifically for chronic back pain sufferers.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-chronic-back-pain.html",
       "datePublished": "2025-01-01",
@@ -154,7 +154,7 @@ html = """<!DOCTYPE html>
 <div class="container">
 
 <span class="badge">Health Conditions</span>
-<h1>Best Mattress for Chronic Back Pain 2025 — Expert Picks for Long-Term Relief</h1>
+<h1>Best Mattress for Chronic Back Pain — Expert Picks for Long-Term Relief</h1>
 <p class="subtitle">Chronic back pain is different. It doesn't go away after one night on a better mattress. These picks are built for the long game — consistent spinal support, pressure relief that doesn't collapse over time, and sleep that doesn't leave you stiff every morning.</p>
 
 <div class="toc">

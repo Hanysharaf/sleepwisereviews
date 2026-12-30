@@ -1,3 +1,4 @@
+raise SystemExit('posts/best-cooling-mattress-pad.html is edited by hand since 2026-12-28; running this would restore old text')
 html = '''<!DOCTYPE html>
 <html lang="en">
 <head>

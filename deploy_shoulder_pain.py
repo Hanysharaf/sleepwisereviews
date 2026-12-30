@@ -30,7 +30,7 @@ anchor = '        <a class="article-card" href="posts/best-pillow-top-mattress.h
 card = (
     '        <a class="article-card" href="posts/best-mattress-side-sleeper-shoulder-pain.html">\n'
     '          <div class="card-cat">Health &amp; Sleep</div>\n'
-    '          <h3>Best Mattress for Side Sleepers with Shoulder Pain 2025</h3>\n'
+    '          <h3>Best Mattress for Side Sleepers with Shoulder Pain</h3>\n'
     '          <p>Shoulder pain disrupts sleep for millions. 7 mattresses ranked by pressure relief, zoned support, and shoulder decompression. Helix, Saatva, Purple, Casper tested.</p>\n'
     '          <div class="card-meta"><span>7 Products Reviewed</span><span>May 2025</span></div>\n'
     '        </a>\n'

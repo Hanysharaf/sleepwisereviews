@@ -3,13 +3,13 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Back Sleepers 2025: 7 Tested for Lumbar Support</title>
+<title>Best Mattress for Back Sleepers: 7 Tested for Lumbar Support</title>
 <meta name="description" content="Back sleeping requires lumbar support, not just firmness. We tested 7 mattresses for spinal alignment, lumbar fill, and pressure distribution for back sleepers. Our top pick: Saatva Classic.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-back-sleepers.html">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Best Mattress for Back Sleepers 2025: 7 Tested for Lumbar Support">
+<meta property="og:title" content="Best Mattress for Back Sleepers: 7 Tested for Lumbar Support">
 <meta property="og:description" content="7 mattresses ranked for back sleeping. Lumbar support, spinal alignment, and pressure distribution tested. Top picks for all body types.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-back-sleepers.html">
 <meta property="og:type" content="article">
@@ -17,7 +17,7 @@ html = '''<!DOCTYPE html>
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Back Sleepers 2025: 7 Tested for Lumbar Support">
+<meta name="twitter:title" content="Best Mattress for Back Sleepers: 7 Tested for Lumbar Support">
 <meta name="twitter:description" content="7 mattresses tested for back sleeping. Lumbar support and spinal alignment ranked for light, average, and heavy back sleepers.">
 
 <!-- JSON-LD Structured Data -->
@@ -27,7 +27,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Back Sleepers 2025: 7 Tested for Lumbar Support",
+      "headline": "Best Mattress for Back Sleepers: 7 Tested for Lumbar Support",
       "description": "Back sleeping requires lumbar support, not just firmness. 7 mattresses tested for spinal alignment, lumbar fill, and pressure distribution.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-back-sleepers.html",
       "datePublished": "2025-05-01",
@@ -45,7 +45,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Back Sleepers 2025",
+      "name": "Best Mattresses for Back Sleepers",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Saatva Classic Luxury Firm", "url": "https://www.amazon.com/s?k=Saatva+Classic+luxury+firm+mattress&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "DreamCloud Premier", "url": "https://www.amazon.com/s?k=DreamCloud+Premier+mattress&tag=sleepwiserevi-20"},
@@ -207,7 +207,7 @@ html = '''<!DOCTYPE html>
 
 <section class="hero">
   <div class="hero-badge">Sleep Positions</div>
-  <h1>Best Mattress for Back Sleepers 2025: 7 Tested for Lumbar Support</h1>
+  <h1>Best Mattress for Back Sleepers: 7 Tested for Lumbar Support</h1>
   <p class="sub">Back sleeping demands lumbar support and neutral spine alignment -- not just firmness. These 7 were evaluated on lumbar fill, pressure distribution, and spinal alignment for light, average, and heavy back sleepers.</p>
   <div class="hero-meta">
     <span>7 Products Reviewed</span>

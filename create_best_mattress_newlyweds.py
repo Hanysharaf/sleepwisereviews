@@ -6,15 +6,15 @@ html = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best Mattress for Newlyweds 2025 &mdash; 7 Picks for Your First Bed Together, Wedding Registry &amp; Budget | SleepWise Reviews</title>
+<title>Best Mattress for Newlyweds &mdash; 7 Picks for Your First Bed Together, Wedding Registry &amp; Budget | SleepWise Reviews</title>
 <meta name="description" content="7 mattresses for newlyweds -- motion isolation for different schedules, temperature compromise, Queen vs King guide, wedding registry amounts, and picks for every budget.">
 <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-newlyweds.html">
-<meta property="og:title" content="Best Mattress for Newlyweds 2025 &mdash; 7 Picks for Your First Bed Together">
+<meta property="og:title" content="Best Mattress for Newlyweds &mdash; 7 Picks for Your First Bed Together">
 <meta property="og:description" content="7 mattresses for newlyweds -- motion isolation, temperature compromise, Queen vs King guide, wedding registry tips, every budget covered.">
 <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-newlyweds.html">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best Mattress for Newlyweds 2025 -- 7 Picks for First Bed Together">
+<meta name="twitter:title" content="Best Mattress for Newlyweds -- 7 Picks for First Bed Together">
 <meta name="twitter:description" content="7 mattresses for newlyweds -- motion isolation, temperature compromise, Queen vs King, wedding registry guide.">
 <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@ html = '''<!DOCTYPE html>
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mattress for Newlyweds 2025 -- 7 Picks for Your First Bed Together, Wedding Registry and Budget",
+      "headline": "Best Mattress for Newlyweds -- 7 Picks for Your First Bed Together, Wedding Registry and Budget",
       "description": "7 mattresses for newlyweds with motion isolation guide, temperature compromise solutions, Queen vs King decision table, and wedding registry amounts.",
       "url": "https://sleepwisereviews.com/posts/best-mattress-newlyweds.html",
       "datePublished": "2026-05-25",
@@ -40,7 +40,7 @@ html = '''<!DOCTYPE html>
     },
     {
       "@type": "ItemList",
-      "name": "Best Mattresses for Newlyweds 2025",
+      "name": "Best Mattresses for Newlyweds",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Nectar Premier", "url": "https://www.amazon.com/s?k=Nectar+Premier+mattress+queen&tag=sleepwiserevi-20"},
         {"@type": "ListItem", "position": 2, "name": "Saatva Classic", "url": "https://www.amazon.com/s?k=Saatva+Classic+mattress+queen&tag=sleepwiserevi-20"},
@@ -151,7 +151,7 @@ footer a{color:var(--gold);text-decoration:none}
 
 <div class="hero">
   <span class="cat-badge">Life Stages</span>
-  <h1>Best Mattress for Newlyweds 2025 &mdash; 7 Picks for Your First Bed Together, Wedding Registry &amp; Budget</h1>
+  <h1>Best Mattress for Newlyweds &mdash; 7 Picks for Your First Bed Together, Wedding Registry &amp; Budget</h1>
   <p class="subtitle">Motion isolation for different schedules, temperature compromise for mismatched sleep styles, Queen vs King guide, and wedding registry strategy. The mattress you choose together now will define years of sleep &mdash; get it right.</p>
 
   <div class="toc">
@@ -382,7 +382,7 @@ footer a{color:var(--gold);text-decoration:none}
 <li><a href="/health-conditions.html">Best Mattress by Health Condition: 200+ Clinical Guides</a></li>
 <li><a href="/posts/category/life-stages.html">Life Stages</a></li>
 <li><a href="/posts/best-mattress-rv.html">Best RV Mattress 2026 &mdash; 8 Expert Picks for Short Queen, Full, and More</a></li>
-<li><a href="/posts/best-mattress-teenager.html">Best Mattress for Teenagers 2025 &mdash; 7 Picks for Growing Bodies, Bunk Beds &amp; Tight Budgets</a></li>
+<li><a href="/posts/best-mattress-teenager.html">Best Mattress for Teenagers - Growing Bodies</a></li>
 <li><a href="/posts/best-mattress-tall-person.html">Best Mattress for Tall People (2026): Top 7 Picks for 6'2"+ Sleepers</a></li>
 </ul>
   </div>

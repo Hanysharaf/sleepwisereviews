@@ -3,17 +3,17 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Mattress for Combination Sleepers 2025 — 7 Top Picks for Position Changers</title>
+  <title>Best Mattress for Combination Sleepers — 7 Top Picks for Position Changers</title>
   <meta name="description" content="Combination sleepers change positions throughout the night and need a mattress that works for back, side, and stomach simultaneously. 7 mattresses ranked by responsiveness, motion ease, and multi-position support. Casper, Purple, Saatva tested.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://sleepwisereviews.com/posts/best-mattress-combination-sleepers.html">
-  <meta property="og:title" content="Best Mattress for Combination Sleepers 2025 — 7 Top Picks for Position Changers">
+  <meta property="og:title" content="Best Mattress for Combination Sleepers — 7 Top Picks for Position Changers">
   <meta property="og:description" content="Combination sleepers change positions throughout the night and need a mattress that works for back, side, and stomach simultaneously. 7 mattresses ranked by responsiveness, motion ease, and multi-position support.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://sleepwisereviews.com/posts/best-mattress-combination-sleepers.html">
   <meta property="og:site_name" content="SleepWise Reviews">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Best Mattress for Combination Sleepers 2025 — 7 Top Picks for Position Changers">
+  <meta name="twitter:title" content="Best Mattress for Combination Sleepers — 7 Top Picks for Position Changers">
   <meta name="twitter:description" content="Combination sleepers change positions throughout the night and need a mattress that works for back, side, and stomach simultaneously. 7 mattresses ranked by responsiveness, motion ease, and multi-position support.">
   <script type="application/ld+json">
   {
@@ -21,7 +21,7 @@ html = '''<!DOCTYPE html>
     "@graph": [
       {
         "@type": "Article",
-        "headline": "Best Mattress for Combination Sleepers 2025 — 7 Top Picks for Position Changers",
+        "headline": "Best Mattress for Combination Sleepers — 7 Top Picks for Position Changers",
         "description": "Combination sleepers change positions throughout the night. 7 mattresses ranked by responsiveness, multi-position support, and motion ease for back, side, and stomach sleeping.",
         "author": {"@type": "Organization", "name": "SleepWise Reviews"},
         "publisher": {"@type": "Organization", "name": "SleepWise Reviews", "url": "https://sleepwisereviews.com"},
@@ -34,12 +34,12 @@ html = '''<!DOCTYPE html>
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sleepwisereviews.com/"},
           {"@type": "ListItem", "position": 2, "name": "All Articles", "item": "https://sleepwisereviews.com/posts/"},
-          {"@type": "ListItem", "position": 3, "name": "Best Mattress for Combination Sleepers 2025", "item": "https://sleepwisereviews.com/posts/best-mattress-combination-sleepers.html"}
+          {"@type": "ListItem", "position": 3, "name": "Best Mattress for Combination Sleepers", "item": "https://sleepwisereviews.com/posts/best-mattress-combination-sleepers.html"}
         ]
       },
       {
         "@type": "ItemList",
-        "name": "Best Mattresses for Combination Sleepers 2025",
+        "name": "Best Mattresses for Combination Sleepers",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Casper Wave Hybrid"},
           {"@type": "ListItem", "position": 2, "name": "Purple Restore Hybrid"},
@@ -173,7 +173,7 @@ html = '''<!DOCTYPE html>
 
 <div class="hero">
   <div class="badge">Mattresses &amp; Bedding</div>
-  <h1>Best Mattress for Combination Sleepers 2025 — 7 Top Picks for Position Changers</h1>
+  <h1>Best Mattress for Combination Sleepers — 7 Top Picks for Position Changers</h1>
   <p>If you start on your back, roll to your side, and end on your stomach — you're a combination sleeper. You need a mattress that handles every position without waking you up mid-rotation. These 7 picks are ranked for responsiveness, multi-position support, and ease of movement.</p>
   <div class="hero-meta">
     <span>&#9733; 7 Products Reviewed</span>

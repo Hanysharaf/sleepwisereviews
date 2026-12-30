@@ -363,7 +363,7 @@ html = f"""<!DOCTYPE html>
 <li><a href="/posts/category/health-conditions.html">Health Conditions</a></li>
 <li><a href="/posts/best-mattress-bunion-surgery-recovery.html">Best Mattress for Bunion Surgery Recovery (2026): 7 Picks for Post-Osteotomy Sleep</a></li>
 <li><a href="/posts/best-mattress-piriformis-syndrome.html">Best Mattress for Piriformis Syndrome</a></li>
-<li><a href="/posts/best-mattress-stomach-sleepers-back-pain.html">Best Mattress for Stomach Sleepers with Back Pain 2025 — 7 Firm Picks</a></li>
+<li><a href="/posts/best-mattress-stomach-sleepers-back-pain.html">Best Mattress for Stomach Sleepers with Back Pain</a></li>
 </ul>
 </div>
 <footer>
