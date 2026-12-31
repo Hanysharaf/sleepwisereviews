@@ -227,6 +227,10 @@ def check(full):
                 elif "category" in src or src == "posts/index.html" or src == "health-conditions.html":
                     hub[rel].add(src)
                 seen[rel] += 1
+        for f in re.findall(r'<(?:link|script|img|source)\b[^>]*?\s(?:href|src)="([^"]+)"', p.raw, re.I):
+            kind, rel, _ = resolve(src, f)
+            if kind == "internal" and not (ROOT / rel).exists():
+                r["missing_files"].append([src, f])
     for k in sorted(posts):
         n = len(inbound[k])
         if n == 0:
@@ -258,6 +262,8 @@ def check(full):
     if full:
         titles, descs = defaultdict(list), defaultdict(list)
         dates = git_dates()
+        if not dates:
+            r["not_checked"].append("sitemap dates: shallow clone, run git fetch --unshallow first")
         for k in sorted(live):
             p = pages[k]
             t, d = re.sub(r"\s+", " ", p.title).strip(), (p.desc or "").strip()
@@ -310,7 +316,7 @@ LABELS = [
     ("not_in_sitemap", "Articles missing from the sitemap", 1), ("orphans", "Articles nothing links to", 1),
     ("dead_links_queued", "Links to articles still in the scheduled folder", 1),
     ("old_address", "Links to an old site address", 1), ("links_to_moved_pages", "Links to moved pages", 1),
-    ("dead_jump_links", "Jump links with no target", 0),
+    ("missing_files", "Missing pictures, styles or scripts", 0), ("dead_jump_links", "Jump links with no target", 0),
     ("no_post_links_here", "Articles no other article links to", 0),
     ("under_3_links_in", "Articles with fewer than 3 articles linking in", 0),
     ("under_3_links_out", "Articles linking out to fewer than 3 articles", 0),
@@ -325,7 +331,7 @@ LABELS = [
     ("sitemap_date_older_than_page", "Sitemap date older than the page", 0),
     ("no_outside_source", "Articles with no outside source link", 0),
 ]
-FULL_ONLY = {k for k, _, _ in LABELS[15:]}
+FULL_ONLY = {k for k, _, _ in LABELS[[k for k, _, _ in LABELS].index("no_title"):]}
 
 
 def main():
@@ -358,6 +364,8 @@ def main():
             bad += 1
             for x in rows[:a.show]:
                 print("     ", " | ".join(map(str, x)) if isinstance(x, list) else x)
+    for x in r.get("not_checked", []):
+        print("NOT CHECKED: " + x)
     print("RESULT: %s%s" % ("%d kinds of problem to fix" % bad if bad else "no urgent link problem",
                             "; %d counts got worse" % worse if old else ""))
     if a.json:

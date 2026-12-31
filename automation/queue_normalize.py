@@ -107,14 +107,19 @@ def _drop_unpublished_links(html, filename, posts_dir):
     so its list item goes, and a link inside a sentence keeps its words only."""
     if not posts_dir or not os.path.isdir(posts_dir):
         return html
-    link = r'<a\b[^>]*href="(?:(?:https://sleepwisereviews\.com)?/posts/|\.\./posts/)?([a-z0-9-]+\.html)(?:#[^"]*)?"[^>]*>(.*?)</a>'
+    link = r'<a\b[^>]*href="(?:(?:https://sleepwisereviews\.com)?/posts/|\.\./posts/)?([a-z0-9-]+\.html)(?:#[^"]*)?"[^>]*>((?:(?!</a>).)*)</a>'
 
     def missing(name):
         return name != filename and not os.path.exists(os.path.join(posts_dir, name))
 
+    empty = r"<ul\b[^>]*>\s*</ul>"
+    before = len(re.findall(empty, html))
     html = re.sub(r"[ \t]*<li\b[^>]*>\s*" + link + r"\s*</li>[ \t]*\r?\n?",
                   lambda m: "" if missing(m.group(1)) else m.group(0), html, flags=re.S)
-    return re.sub(link, lambda m: m.group(2) if missing(m.group(1)) else m.group(0), html, flags=re.S)
+    html = re.sub(link, lambda m: m.group(2) if missing(m.group(1)) else m.group(0), html, flags=re.S)
+    if len(re.findall(empty, html)) > before:
+        print("WARNING %s: a link list is empty, every article in it is still unpublished" % filename)
+    return html
 
 
 def normalize_html(html, filename, pages_dir=None):
