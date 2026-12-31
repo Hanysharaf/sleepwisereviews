@@ -3,7 +3,7 @@
 Standard library only. Idempotent: running it twice changes nothing the second time.
 Fixes: category links to pages that do not exist, missing Instagram footer CTA,
 missing Open Graph / Twitter tags, Amazon links without rel="sponsored nofollow",
-Amazon links without the affiliate tag.
+Amazon links without the affiliate tag, links to articles that are not published yet.
 """
 import os
 import re
@@ -102,9 +102,26 @@ def _fix_ig(html):
     return html
 
 
+def _drop_unpublished_links(html, filename, posts_dir):
+    """A queued post may link to another queued post. Until that one is out the link is a 404,
+    so its list item goes, and a link inside a sentence keeps its words only."""
+    if not posts_dir or not os.path.isdir(posts_dir):
+        return html
+    link = r'<a\b[^>]*href="(?:(?:https://sleepwisereviews\.com)?/posts/|\.\./posts/)?([a-z0-9-]+\.html)(?:#[^"]*)?"[^>]*>(.*?)</a>'
+
+    def missing(name):
+        return name != filename and not os.path.exists(os.path.join(posts_dir, name))
+
+    html = re.sub(r"[ \t]*<li\b[^>]*>\s*" + link + r"\s*</li>[ \t]*\r?\n?",
+                  lambda m: "" if missing(m.group(1)) else m.group(0), html, flags=re.S)
+    return re.sub(link, lambda m: m.group(2) if missing(m.group(1)) else m.group(0), html, flags=re.S)
+
+
 def normalize_html(html, filename, pages_dir=None):
     html = _fix_categories(html, pages_dir)
     html = _fix_amazon(html)
     html = _fix_og(html, filename)
     html = _fix_ig(html)
+    if pages_dir:
+        html = _drop_unpublished_links(html, filename, os.path.join(os.path.dirname(os.fspath(pages_dir)), "posts"))
     return html
