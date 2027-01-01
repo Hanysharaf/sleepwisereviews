@@ -102,7 +102,7 @@ def _is_source(url):
     host = (parts.hostname or "").lower()
     if not any(host == d or host.endswith("." + d) for d in SOURCE_DOMAINS):
         return False
-    return parts.path.strip("/").lower() not in SECTION_PATHS and not re.search(r"(^|&)(term|q|query)=", parts.query)
+    return re.sub(r"/index\.html?$", "", parts.path.strip("/").lower()) not in SECTION_PATHS and not re.search(r"(^|&)(term|q|query)=", parts.query)
 
 
 def cites_sources(page):
