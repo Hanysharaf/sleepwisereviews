@@ -246,9 +246,10 @@ def _snapshot(items):
 def update_feed(new_files=(), root=PROJECT_ROOT):
     """Keep the newest 50 posts that cite sources, each with its own pin.
 
-    Items already in the feed keep their title, description, date and guid while
-    their post still qualifies. Posts named in new_files are dated now; other
-    missing posts are added with their datePublished.
+    Items already in the feed keep their date and guid while their post still
+    qualifies; title and description follow the page. Posts named in new_files
+    are dated now; other missing posts are added with their datePublished. A pin
+    image that already exists is not redrawn.
     """
     feed_path = root / "feed.xml"
     ET.register_namespace("atom", ATOM)
@@ -280,11 +281,8 @@ def update_feed(new_files=(), root=PROJECT_ROOT):
     for when, filename, page, item in candidates:
         if len(items) == FEED_LIMIT:
             break
-        if item is None:
-            words = f"{page_heading(page) or page_title(page)} {_description(page)}"
-        else:
-            words = f"{item.findtext('title')} {item.findtext('description')}"
-        if FEED_BLOCKED.search(words):
+        title, description = page_heading(page) or page_title(page), _description(page)
+        if FEED_BLOCKED.search(f"{title} {description}"):
             print(f"  {filename} left out of feed.xml: claim wording in title or description.")
             continue
         try:
@@ -294,6 +292,8 @@ def update_feed(new_files=(), root=PROJECT_ROOT):
             else:
                 # a copy, so that the comparison with the old items stays honest
                 item = copy.deepcopy(item)
+                item.find("title").text = title
+                item.find("description").text = description
                 item.find("enclosure").attrib.update(_enclosure_attributes(pin))
         except Exception as e:
             print(f"  WARN: {filename} left out of feed.xml: {e}")
