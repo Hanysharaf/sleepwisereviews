@@ -93,13 +93,16 @@ def pin_title(page):
 
 
 # ── Sources ───────────────────────────────────────────────────────────────────
+SECTION_PATHS = {"", "pmc", "niosh", "travel", "indoor-air-quality-iaq"}
+
+
 def _is_source(url):
     """A specific page on a source domain, not its home page or a search."""
     parts = urlparse(url)
     host = (parts.hostname or "").lower()
     if not any(host == d or host.endswith("." + d) for d in SOURCE_DOMAINS):
         return False
-    return parts.path not in ("", "/") and not re.search(r"(^|&)(term|q|query)=", parts.query)
+    return parts.path.strip("/").lower() not in SECTION_PATHS and not re.search(r"(^|&)(term|q|query)=", parts.query)
 
 
 def cites_sources(page):
