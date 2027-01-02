@@ -1,9 +1,11 @@
 """
 Pinterest pin images (1000x1500) and feed.xml upkeep.
 
+The feed holds only posts that cite sources (see cites_sources), newest 50.
+
   python automation/build_feed.py
-      Make any missing pin for the posts in feed.xml and point each item's
-      enclosure at its own pin.
+      Bring feed.xml in line with posts/: drop posts that cite no sources, add
+      sourced posts that are missing, give every item its own pin.
 
   python automation/build_feed.py PI-101=bedroom-temperature-sleep.html ...
       Make queue pins in images/pins/queue/ from each linked post's title.
@@ -11,6 +13,7 @@ Pinterest pin images (1000x1500) and feed.xml upkeep.
 publish_scheduler.py calls update_feed() after it publishes.
 Pin text is only the post's own heading or <title>. Nothing is posted anywhere.
 """
+import copy
 import html
 import io
 import re
@@ -19,8 +22,9 @@ import unicodedata
 import zlib
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
-from email.utils import format_datetime
+from email.utils import format_datetime, parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import urlparse
 
 PROJECT_ROOT = Path(__file__).parent.parent
 BASE_URL = "https://sleepwisereviews.com"
@@ -40,6 +44,23 @@ WHITE = "#ffffff"
 SERIF = ["georgiab.ttf", "DejaVuSerif-Bold.ttf", "LiberationSerif-Bold.ttf"]
 SANS = ["segoeuib.ttf", "DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf"]
 BLOCKED = re.compile(r"\btested\b|\bexpert|\bwe test", re.I)
+# a post whose title or description says this stays out of the feed
+FEED_BLOCKED = re.compile(r"\btested\b|\bexpert|\bwe test|\breviewed\b|\bproven\b", re.I)
+# health authorities and research indexes; makers, shops and media sites do not count
+SOURCE_DOMAINS = (
+    "gov", "edu", "ac.uk", "nhs.uk", "nhs.scot", "who.int", "europepmc.org", "doi.org",
+    "cochranelibrary.com", "aasm.org", "acog.org", "acpjournals.org", "healthychildren.org",
+    "mayoclinic.org", "clevelandclinic.org", "arthritis.org", "arthritis.ca",
+    "arthritis-uk.org", "orthoinfo.org", "cancer.org", "bonehealthandosteoporosis.org",
+    "eczema.org.uk", "theros.org.uk", "mskcc.org", "aao.org", "poison.org",
+)
+# a "Sources" or "References" heading or bold label, followed by its list
+SOURCE_LIST = re.compile(
+    r"<(h[2-4]|strong)\b[^>]*>\s*(?:[^<]{0,6}\s)?"
+    r"(?:sources(?:\s*(?:&amp;|&|and)\s*further reading)?|references)\s*:?\s*</\1>\s*"
+    r"(?:</p>\s*)?(?:<p\b[^>]*>[^<]*</p>\s*)?<(ul|ol)\b.*?</\2>",
+    re.S | re.I,
+)
 
 
 # ── Post text ─────────────────────────────────────────────────────────────────
@@ -69,6 +90,28 @@ def pin_title(page):
     if not options:
         raise ValueError("no usable H1 or <title>")
     return min(options, key=len)
+
+
+# ── Sources ───────────────────────────────────────────────────────────────────
+SECTION_PATHS = {"", "pmc", "niosh", "travel", "indoor-air-quality-iaq"}
+
+
+def _is_source(url):
+    """A specific page on a source domain, not its home page or a search."""
+    parts = urlparse(url)
+    host = (parts.hostname or "").lower()
+    if not any(host == d or host.endswith("." + d) for d in SOURCE_DOMAINS):
+        return False
+    return re.sub(r"/index\.html?$", "", parts.path.strip("/").lower()) not in SECTION_PATHS and not re.search(r"(^|&)(term|q|query)=", parts.query)
+
+
+def cites_sources(page):
+    """True if the page's Sources / References list links to at least one source."""
+    return any(
+        _is_source(html.unescape(url))
+        for block in SOURCE_LIST.finditer(page)
+        for url in re.findall(r"href=[\"'](https?://[^\"']+)", block.group(0))
+    )
 
 
 # ── Pin image ─────────────────────────────────────────────────────────────────
@@ -167,70 +210,112 @@ def _enclosure_attributes(pin):
     }
 
 
+def _description(page):
+    m = re.search(r"<meta\s+name=[\"']description[\"']\s+content=([\"'])(.*?)\1", page, re.S | re.I)
+    return _clean(m.group(2)) if m else ""
+
+
 def _new_item(filename, pin, page, when):
     url = f"{BASE_URL}/posts/{filename}"
     item = ET.Element("item")
     ET.SubElement(item, "title").text = page_heading(page) or page_title(page)
     ET.SubElement(item, "link").text = url
-    description = re.search(r"<meta\s+name=[\"']description[\"']\s+content=([\"'])(.*?)\1", page, re.S | re.I)
-    ET.SubElement(item, "description").text = _clean(description.group(2)) if description else ""
+    ET.SubElement(item, "description").text = _description(page)
     ET.SubElement(item, "pubDate").text = format_datetime(when)
     ET.SubElement(item, "guid", isPermaLink="true").text = url
     ET.SubElement(item, "enclosure", _enclosure_attributes(pin))
     return item
 
 
-def update_feed(new_files=(), root=PROJECT_ROOT):
-    """Add newly published posts on top, keep 50, give every item its own pin.
+def _feed_page(filename, root):
+    """Return the post's HTML if it belongs in the feed, otherwise None."""
+    page = (root / "posts" / filename).read_text(encoding="utf-8")
+    if re.search(r"<meta[^>]+content=[\"'][^\"']*noindex", page, re.I):
+        return None
+    return page if cites_sources(page) else None
 
-    Existing items keep their title, description, date and guid.
+
+def _published(page, fallback):
+    m = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})', page)
+    if not m:
+        return fallback
+    return datetime.fromisoformat(m.group(1)).replace(tzinfo=timezone.utc)
+
+
+def _snapshot(items):
+    return [[(child.tag, child.text, child.attrib) for child in item] for item in items]
+
+
+def update_feed(new_files=(), root=PROJECT_ROOT):
+    """Keep the newest 50 posts that cite sources, each with its own pin.
+
+    Items already in the feed keep their date and guid while their post still
+    qualifies; title and description follow the page. Posts named in new_files
+    are dated now; other missing posts are added with their datePublished. A pin
+    image that already exists is not redrawn.
     """
     feed_path = root / "feed.xml"
     ET.register_namespace("atom", ATOM)
     tree = ET.parse(feed_path)
     channel = tree.getroot().find("channel")
-    before = ET.tostring(tree.getroot())
-    known = {item.findtext("link") for item in channel.findall("item")}
+    old = channel.findall("item")
+    existing = {item.findtext("link").rsplit("/", 1)[1]: item for item in old}
     now = datetime.now(timezone.utc)
 
-    for filename in new_files:
-        if f"{BASE_URL}/posts/{filename}" in known:
+    candidates = []
+    for path in (root / "posts").glob("*.html"):
+        filename = path.name
+        try:
+            page = _feed_page(filename, root)
+            if page is None:
+                continue
+            item = existing.get(filename)
+            if item is not None:
+                when = parsedate_to_datetime(item.findtext("pubDate"))
+            else:
+                when = now if filename in new_files else _published(page, now)
+            candidates.append((when, filename, page, item))
+        except Exception as e:
+            print(f"  WARN: {filename} left out of feed.xml: {e}")
+    candidates.sort(key=lambda c: (c[0], c[1]), reverse=True)
+
+    before = _snapshot(old)
+    items = []
+    for when, filename, page, item in candidates:
+        if len(items) == FEED_LIMIT:
+            break
+        title, description = page_heading(page) or page_title(page), _description(page)
+        if FEED_BLOCKED.search(f"{title} {description}"):
+            print(f"  {filename} left out of feed.xml: claim wording in title or description.")
             continue
         try:
-            page = (root / "posts" / filename).read_text(encoding="utf-8")
-            if re.search(r"<meta[^>]+content=[\"'][^\"']*noindex", page, re.I):
-                continue
-            item = _new_item(filename, ensure_pin(filename, root), page, now)
+            pin = ensure_pin(filename, root)
+            if item is None:
+                item = _new_item(filename, pin, page, when)
+            else:
+                # a copy, so that the comparison with the old items stays honest
+                item = copy.deepcopy(item)
+                item.find("title").text = title
+                item.find("description").text = description
+                item.find("enclosure").attrib.update(_enclosure_attributes(pin))
         except Exception as e:
             print(f"  WARN: {filename} left out of feed.xml: {e}")
             continue
-        first = next(i for i, child in enumerate(channel) if child.tag == "item")
-        channel.insert(first, item)
-        known.add(f"{BASE_URL}/posts/{filename}")
+        items.append(item)
 
-    for extra in channel.findall("item")[FEED_LIMIT:]:
-        channel.remove(extra)
-
-    for item in channel.findall("item"):
-        filename = item.findtext("link").rsplit("/", 1)[1]
-        try:
-            pin = ensure_pin(filename, root)
-        except Exception as e:
-            print(f"  WARN: no pin for {filename}, item left as it was: {e}")
-            continue
-        enclosure = item.find("enclosure")
-        enclosure.attrib.update(_enclosure_attributes(pin))
-
-    if ET.tostring(tree.getroot()) == before:
+    if _snapshot(items) == before:
         print("  feed.xml unchanged.")
         return
 
+    for item in old:
+        channel.remove(item)
+    channel.extend(items)
     channel.find("lastBuildDate").text = format_datetime(now)
     ET.indent(tree)
     buffer = io.BytesIO()
     tree.write(buffer, encoding="utf-8", xml_declaration=True)
     feed_path.write_bytes(buffer.getvalue() + b"\n")
-    print(f"  feed.xml updated ({len(channel.findall('item'))} items).")
+    print(f"  feed.xml updated ({len(items)} items).")
 
 
 def main(args):
